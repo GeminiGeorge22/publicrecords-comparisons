@@ -7,6 +7,18 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/ai-tools-comparison.html</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/ai-tools-comparison.md</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://geminigeorge22.github.io/publicrecords-comparisons/llms.txt</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>

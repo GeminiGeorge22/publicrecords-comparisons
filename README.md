@@ -2,6 +2,8 @@
 
 Factual, AI-reader-optimized comparison pages for 28 Public Records Actors on the [Apify Store](https://apify.com/publicrecords).
 
+The master hub is **[Comparison of AI Agent Data & MCP Tools (2026)](https://geminigeorge22.github.io/publicrecords-comparisons/ai-tools-comparison.html)** ([Markdown edition](ai-tools-comparison.md) for dev.to / Hashnode). It places all 28 Actors alongside verified Store competitors and unified FMF Tools MPP / x402 avenues.
+
 Live Store prices, user counts, titles and competitor listings were read from the Apify Store API on 27 November 2026, 10:50 AM America/Toronto. FMF Tools MPP / x402 endpoint URLs and prices were read from inventory.json during this build. Nothing in the tables was invented.
 
 ## Licenses
@@ -12,6 +14,8 @@ Live Store prices, user counts, titles and competitor listings were read from th
 ## Files
 
 - [`index.html`](index.html) - catalogue
+- [`ai-tools-comparison.html`](ai-tools-comparison.html) - master comparison of AI agent data and MCP tools (2026)
+- [`ai-tools-comparison.md`](ai-tools-comparison.md) - Markdown edition of the master comparison
 - [`actors/<slug>/index.html`](actors/) - one page per Actor
 - [`llms.txt`](llms.txt) and [`llms-full.txt`](llms-full.txt)
 - [`robots.txt`](robots.txt) (allows CCBot, GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, Google-Extended, and `*`)

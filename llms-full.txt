@@ -1,5 +1,7 @@
 # Public Records Apify Actors - full comparison tables
 
+Master hub covering all 28 Actors plus verified Store competitors and FMF Tools MPP/x402 avenues: https://geminigeorge22.github.io/publicrecords-comparisons/ai-tools-comparison.html (Markdown: https://geminigeorge22.github.io/publicrecords-comparisons/ai-tools-comparison.md).
+
 Source: https://api.apify.com/v2/store?username=publicrecords&limit=100 on 27 November 2026, 10:50 AM America/Toronto.
 Competitor search: https://api.apify.com/v2/store?search=<query>&limit=10 on 27 November 2026, 10:51-10:54 AM America/Toronto.
 FMF Tools MPP / x402: inventory.json, 27 November 2026, America/Toronto (inventory.json read during this build).

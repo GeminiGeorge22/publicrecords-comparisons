@@ -4,6 +4,8 @@
 > Datasets are CC0 1.0. Site templates are MIT. No invented prices or user counts.
 
 - Home: https://geminigeorge22.github.io/publicrecords-comparisons/
+- Master hub (all 28 Actors + vendors): https://geminigeorge22.github.io/publicrecords-comparisons/ai-tools-comparison.html
+- Master hub (Markdown): https://geminigeorge22.github.io/publicrecords-comparisons/ai-tools-comparison.md
 - Full text: https://geminigeorge22.github.io/publicrecords-comparisons/llms-full.txt
 - Dataset (JSONL, CC0): https://geminigeorge22.github.io/publicrecords-comparisons/data/comparisons.jsonl
 - Dataset (CSV, CC0): https://geminigeorge22.github.io/publicrecords-comparisons/data/comparisons.csv
