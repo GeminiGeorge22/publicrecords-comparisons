@@ -16,7 +16,7 @@
     },
     {
       "path": "data/source/fmf-overlap.json",
-      "api": "/workspace/money-hunt/distribution/comparisons/inventory.json",
+      "api": "FMF Tools service inventory (inventory.json, internal build input)",
       "fetched_at": "2026-11-27T10:54:06.862579-05:00",
       "note": "11 overlapping FMF Tools MPP/x402 services, subset of inventory.json."
     }
