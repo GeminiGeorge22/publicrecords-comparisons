@@ -1,0 +1,2326 @@
+[
+  {
+    "id": "JbNpPvG1Z7YtM9onP",
+    "title": "Etsy Search Scraper \u2014 Prices, Bestsellers & Ads",
+    "name": "etsy-search-scraper",
+    "username": "publicrecords",
+    "description": "Etsy search scraper for product research: search results by keyword, market page or category URL with price, rating, reviews, Bestseller and Star Seller badges, ad flag, shop and Etsy's rank position. One row per listing. Pay per listing row. Works with Claude.",
+    "pictureUrl": "https://images.apifyusercontent.com/lq5B0KgduoiWS20bnZQEyXSlX2KpgJXqu9nSQ6t0WPc/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vUjZSZGF4WXBaeDh1RmZGTTktYWN0b3ItSmJOcFB2RzFaN1l0TTlvblAtUkVhSnB4bEdsWi1ldHN5LXNlYXJjaC1zY3JhcGVyLTI1Ni5wbmc.webp",
+    "userPictureUrl": "https://images.apifyusercontent.com/YvKkf6IBJnxNVPJjZZqcODzyRfqCqZtun4smldfMCu0/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vOFZ3SlVCNWd3QjlGaEVuSTRxd3FyU3lJUTE3ZHlNaGd4akg1UWZsNU9iSS9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZValpTWkdGNFdYQmFlRGgxUm1aR1RUa3RjSEp2Wm1sc1pTMU1Zek40VEdZNFJUUTBMWEIxWW14cFkzSmxZMjl5WkhNdGNDMDFNVEl1Y0c1bi5wbmc.webp",
+    "userFullName": "Public Records",
+    "notice": "NONE",
+    "categories": [
+      "RESEARCH_MARKETS_AND_COMPETITORS",
+      "TRACK_PRODUCTS_AND_PRICES",
+      "ECOMMERCE",
+      "SEARCH_ENGINES_AND_SEO",
+      "ETSY",
+      "PRODUCTS",
+      "PROFILES",
+      "REVIEWS",
+      "SEARCH_RESULTS",
+      "SINGLE_TENANT_SERVER"
+    ],
+    "readmeSummary": "## Etsy Scraper \u2014 Listings, Prices & Best Sellers\n\nA web scraper that extracts Etsy search-result listings into one row per listing for product research, competitor analysis, best-seller discovery and listing exports. Given keywords, market phrases or category pages it pages through Etsy search results and the site\u2019s search API to capture each listing\u2019s title, price and currency, rating and review counts (rounded when Etsy abbreviates), listing identifier and URL, seller identity (name and link), search rank/position and the total results reported by Etsy. The Actor also detects listing badges and flags shown on the card (Bestseller, Star Seller, free shipping, promotional/ad slots and similar per-listing markers), marks rows as read live or returned from a recent snapshot with a timestamp, and delivers rows in Etsy\u2019s rank order. Technical behavior includes pagination, application of search filters (bestsellers, star sellers, free shipping, price/sort and other Etsy filters), use of residential proxies and anti-bot handling with retry and cached-snapshot fallback. Outputs are structured as one listing row per result with badge and ad indicators, price and rating metadata, shop metadata, ranking information and data-source metadata (live vs cached) to support time-aware analyses.\n\n## Use cases\n\n- Product research: collect listing titles, prices, ratings and review counts for keywords, market phrases or category searches.  \n- Competitor pricing: compare prices and seller identities in the order Etsy ranks them.  \n- Best-seller discovery: find listings that carry Etsy\u2019s Bestseller badge for a given keyword or category.  \n- Listing exports: export one-row-per-listing exports of listing IDs and URLs for downstream workflows.  \n- Niche comparison: compare typical prices and Bestseller counts across multiple search queries.",
+    "isVerified": true,
+    "currentPricingInfo": {
+      "pricingModel": "PAY_PER_EVENT",
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "listing-row": {
+            "eventTitle": "Listing row",
+            "eventDescription": "One complete Etsy listing row delivered to your dataset, live or from cache (cached rows carry stale: true and as_of). No row is charged that you don't get; at your maximum charge the run stops and says so. A blocked keyword with no cached rows charges nothing.",
+            "isPrimaryEvent": true,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0052
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.00494
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.00468
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.00442
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.00442
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00442
+              }
+            }
+          },
+          "apify-actor-start": {
+            "eventTitle": "Actor Start",
+            "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+            "eventPriceUsd": 0.0045
+          }
+        }
+      }
+    },
+    "stats": {
+      "totalUsers": 20,
+      "totalRuns": 707,
+      "totalUsers7Days": 10,
+      "totalUsers30Days": 16,
+      "totalUsers90Days": 16,
+      "actorReviewRating": 0,
+      "actorReviewCount": 0
+    },
+    "url": "https://apify.com/publicrecords/etsy-search-scraper"
+  },
+  {
+    "id": "iSqAcbENkn1ZdUMm1",
+    "title": "Etsy Shop Daily Sales Tracker & Scraper",
+    "name": "etsy-shop-velocity",
+    "username": "publicrecords",
+    "description": "Daily sales for 370,000+ Etsy shops: sales per day, 7-day and 28-day sales and total sales, measured from each shop's public sales counter and dated. One row per shop, pay per shop.",
+    "pictureUrl": "https://images.apifyusercontent.com/qRLA3tcOvB3iCQBJV_PKJIq2yuYIOy6em9vXd7pJHcg/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vUjZSZGF4WXBaeDh1RmZGTTktYWN0b3ItaVNxQWNiRU5rbjFaZFVNbTEtcWZXWm1tcTFQMC1ldHN5LXNob3AtdmVsb2NpdHktaWNvbi0yNTYucG5n.webp",
+    "userPictureUrl": "https://images.apifyusercontent.com/YvKkf6IBJnxNVPJjZZqcODzyRfqCqZtun4smldfMCu0/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vOFZ3SlVCNWd3QjlGaEVuSTRxd3FyU3lJUTE3ZHlNaGd4akg1UWZsNU9iSS9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZValpTWkdGNFdYQmFlRGgxUm1aR1RUa3RjSEp2Wm1sc1pTMU1Zek40VEdZNFJUUTBMWEIxWW14cFkzSmxZMjl5WkhNdGNDMDFNVEl1Y0c1bi5wbmc.webp",
+    "userFullName": "Public Records",
+    "notice": "NONE",
+    "categories": [
+      "RESEARCH_MARKETS_AND_COMPETITORS",
+      "BUILD_MARKET_DATASETS",
+      "ECOMMERCE",
+      "ETSY",
+      "PROFILES",
+      "SINGLE_TENANT_SERVER"
+    ],
+    "readmeSummary": "## Etsy Shop Sales Tracker\n\nA data-focused tool for tracking public Etsy shop sales counters and related public shop metrics: it provides one row per tracked shop from a hosted panel snapshot containing the shop's lifetime sales counter (exact or rounded), the date the counter was read, measured change since the previous read, measured sales-per-day computed from two reads, multi-day deltas (7\u2011day, 28\u2011day) when sufficient exact-history exists, and other public counters and metadata (reviews and rating, favorites/admirers, active listings, shop headline and category labels, first-seen/last-changed timestamps, history length, snapshot date and freshness). The Actor derives sales velocity and change metrics by comparing successive reads, marks precision for rounded counters (which can make computed deltas null), and includes provisional statistical signals (lift/breakout) as those metrics become available for shops with enough history.\n\n## Use cases\n\n- Competitor tracking: monitor competitors' total lifetime sales and how those counters change over time.  \n- Sales velocity measurement: compute sales-per-day from consecutive reads and compare measured rates across shops.  \n- Short-term trend detection: track 7\u2011day and planned 28\u2011day changes to surface recent increases or slowdowns.  \n- Niche research and benchmarking: compare shops matching a keyword or category side-by-side by sales, reviews, and admirers/favorites.  \n- Shop metadata monitoring: capture headline, category labels, review counts, rating, and active-listings counts alongside sales counters.  \n- Presenting results: generate compact leaderboards or tables sorted by sales-per-day or total sales, and produce plain-language summaries (e.g., \u201csells about N a day\u201d) and visual charts for comparisons.",
+    "isVerified": true,
+    "currentPricingInfo": {
+      "pricingModel": "PAY_PER_EVENT",
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "shop-row": {
+            "eventTitle": "Shop row",
+            "eventDescription": "One Etsy shop velocity row served.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.003
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.00285
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0027
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.00255
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.00255
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00255
+              }
+            },
+            "isPrimaryEvent": true
+          },
+          "apify-actor-start": {
+            "eventTitle": "Actor Start",
+            "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+            "eventPriceUsd": 0.0001
+          }
+        }
+      }
+    },
+    "stats": {
+      "totalUsers": 5,
+      "totalRuns": 1350,
+      "totalUsers7Days": 2,
+      "totalUsers30Days": 2,
+      "totalUsers90Days": 3,
+      "actorReviewRating": 0,
+      "actorReviewCount": 0
+    },
+    "url": "https://apify.com/publicrecords/etsy-shop-velocity"
+  },
+  {
+    "id": "aeNdZpKsIz0M7IQfb",
+    "title": "Sports Odds API: BetRivers, Unibet, Paf, Svenska Spel",
+    "name": "sports-odds-api",
+    "username": "publicrecords",
+    "description": "Sports odds API: live and pre-game odds from BetRivers (12 US states + Ontario), Unibet (7 countries), Paf, Svenska Spel and ATG in one call. One row per game with every book's price and the best price per outcome. No API key. Pay per game.",
+    "pictureUrl": "https://images.apifyusercontent.com/6jz7UKHyJ56BGrcCOjZuYCjNSmlYgNPJgOhjeTGVjHA/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vUjZSZGF4WXBaeDh1RmZGTTktYWN0b3ItYWVOZFpwS3NJejBNN0lRZmItWVpvT1FZalVxei1JTUdfNDg3NS5wbmc.webp",
+    "userPictureUrl": "https://images.apifyusercontent.com/YvKkf6IBJnxNVPJjZZqcODzyRfqCqZtun4smldfMCu0/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vOFZ3SlVCNWd3QjlGaEVuSTRxd3FyU3lJUTE3ZHlNaGd4akg1UWZsNU9iSS9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZValpTWkdGNFdYQmFlRGgxUm1aR1RUa3RjSEp2Wm1sc1pTMU1Zek40VEdZNFJUUTBMWEIxWW14cFkzSmxZMjl5WkhNdGNDMDFNVEl1Y0c1bi5wbmc.webp",
+    "userFullName": "Public Records",
+    "notice": "NONE",
+    "categories": [
+      "RESEARCH_MARKETS_AND_COMPETITORS",
+      "BUILD_MARKET_DATASETS",
+      "TRACK_FINANCIAL_MARKETS_AND_TRADING_DATA",
+      "FINANCIAL_DATA",
+      "RUN"
+    ],
+    "readmeSummary": "## Sports Betting Odds: BetRivers, Unibet\n\nA sports betting odds API and web scraper that aggregates live bookmaker prices across selected sportsbooks into a single comparative table for each game and market. The Actor fetches live odds (American and decimal formats) and market lines (moneyline, spread, total, player props and alternate markets), records price timestamps and availability, indicates which operators priced each market and why any operator is missing, and flags the best available price (including ties). It targets league- and sport-level queries (NBA, NFL, NHL, MLB, Premier League, tennis, etc.), includes in-play games by default, and covers multiple Kambi-powered operators such as BetRivers, Unibet, Paf, Svenska Spel and ATG.\n\n## Use cases\n\n- Shop the best line tonight across selected sportsbooks for a given league or sport (moneyline, spread, total).  \n- Compare state- or region-specific operator offerings (e.g., multiple regional BetRivers books) for a single sport.  \n- Pull player props and every market/alternate lines for a limited set of upcoming games to compare operator pricing.",
+    "isVerified": true,
+    "currentPricingInfo": {
+      "pricingModel": "PAY_PER_EVENT",
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "apify-actor-start": {
+            "eventTitle": "Actor Start",
+            "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+            "eventPriceUsd": 0.005
+          },
+          "event-odds": {
+            "eventTitle": "Game with main-line odds from every selected book",
+            "eventDescription": "Game with main-line odds from every selected book",
+            "isPrimaryEvent": true,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.01
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.0095
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.009
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0085
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0085
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0085
+              }
+            }
+          },
+          "event-odds-all-markets": {
+            "eventTitle": "Game with every market (props, alternates) from every selected book",
+            "eventDescription": "Game with every market (props, alternates) from every selected book",
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.03
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.0285
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.027
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0255
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0255
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0255
+              }
+            }
+          }
+        }
+      }
+    },
+    "stats": {
+      "totalUsers": 5,
+      "totalRuns": 61,
+      "totalUsers7Days": 1,
+      "totalUsers30Days": 2,
+      "totalUsers90Days": 2,
+      "actorReviewRating": 0,
+      "actorReviewCount": 0
+    },
+    "url": "https://apify.com/publicrecords/sports-odds-api"
+  },
+  {
+    "id": "fSxx6ReGXxolxxABe",
+    "title": "Company LinkedIn URL Finder: Name or Website to Social Links",
+    "name": "company-social-profile-finder",
+    "username": "publicrecords",
+    "description": "Find a company's LinkedIn URL from its name, website or Google Maps listing, plus X, YouTube, Instagram and Facebook handles, with evidence. LinkedIn is found from the company's own site, not verified against LinkedIn; Instagram and Facebook are also from the site, not platform-verified.",
+    "pictureUrl": "https://images.apifyusercontent.com/E9hc_ElI2LlinFmE_mulDLJJn_PRE1LNI5u5GGvz96Q/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vUjZSZGF4WXBaeDh1RmZGTTktYWN0b3ItZlN4eDZSZUdYeG9seHhBQmUtSHNDTDRpSm4xTC1jcm9zc3dhbGsucG5n.webp",
+    "userPictureUrl": "https://images.apifyusercontent.com/YvKkf6IBJnxNVPJjZZqcODzyRfqCqZtun4smldfMCu0/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vOFZ3SlVCNWd3QjlGaEVuSTRxd3FyU3lJUTE3ZHlNaGd4akg1UWZsNU9iSS9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZValpTWkdGNFdYQmFlRGgxUm1aR1RUa3RjSEp2Wm1sc1pTMU1Zek40VEdZNFJUUTBMWEIxWW14cFkzSmxZMjl5WkhNdGNDMDFNVEl1Y0c1bi5wbmc.webp",
+    "userFullName": "Public Records",
+    "notice": "NONE",
+    "categories": [
+      "DEVELOPER_TOOLS",
+      "RESEARCH_MARKETS_AND_COMPETITORS",
+      "PROFILE_COMPANIES_AND_DUE_DILIGENCE",
+      "TRANSFORM_AND_PROCESS_DATA",
+      "ENRICH_COMPANY_PROFILES",
+      "VALIDATE_AND_RESOLVE_IDENTIFIERS",
+      "AI_AND_ML",
+      "B2B_AND_COMPANY_DATA",
+      "DEVELOPER_AND_TECH",
+      "GOVERNMENT_AND_PUBLIC_DATA",
+      "JOB_PLATFORMS",
+      "MAPS_AND_LOCAL_BUSINESSES",
+      "REVIEW_SITES",
+      "SOCIAL_MEDIA",
+      "FACEBOOK",
+      "GITHUB",
+      "INSTAGRAM",
+      "LINKEDIN",
+      "TIKTOK",
+      "X_TWITTER",
+      "YOUTUBE",
+      "COMPANY_DATA",
+      "PROFILES",
+      "AI_TOOLS",
+      "MCP_SERVER",
+      "SINGLE_TENANT_SERVER"
+    ],
+    "readmeSummary": "## Company Website to LinkedIn & Social Media Links\n\nA profile-finder Actor that resolves a company (from a website, name, social handle/URL, ticker, or a dataset of leads) to its official business social profiles, returning LinkedIn plus additional platform profiles with confidence scores, evidence trails, a stable canonical identifier for record linking, verification metadata, cache/age diagnostics, and ranked candidate lists when ambiguous. Technically, it scrapes the company website and Wikidata for declared links, performs platform endpoint checks for platforms that allow verification (LinkedIn, X, TikTok, YouTube, GitHub and registry IDs), and marks site-declared profiles (Instagram, Facebook) with their evidence state or optionally runs additional child probes to platform-verify them. Outputs comprise a single resolved organization record per entity containing a list of social profiles (platform, identifier, URL), confidence and evidence for each profile, verification status and history, and identity-change/monitoring events.\n\n## Use cases\n\n- Resolve a company website, name, handle or ticker to its official LinkedIn page and other business social profiles.\n- Enrich a Google Maps or lead dataset with verified business social links and a stable canonical identifier for joining records.\n- Scrape a company website for all social links and determine which profiles belong to the organization, with confidence scoring and evidence.\n- Produce ranked candidate lists when a name search is ambiguous to support disambiguation workflows.\n- Monitor organizations for identity changes and emit identity-change events for updates to social profiles.",
+    "isVerified": true,
+    "currentPricingInfo": {
+      "pricingModel": "PAY_PER_EVENT",
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "entity-resolved": {
+            "eventTitle": "Entity resolved",
+            "eventDescription": "Organization resolved with \u2265 1 confident link \u2014 charged for cache hit, miss, refresh, or stale cache serve. There is no entity-cache-hit event.",
+            "isPrimaryEvent": true,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.02
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.018
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.016
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.016
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.016
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.016
+              }
+            }
+          },
+          "identity-change": {
+            "eventTitle": "Identity change",
+            "eventDescription": "One identity-change event (rebrand, handle move, or domain change).",
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.01
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.009
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.008
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.008
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.008
+              }
+            }
+          },
+          "apify-actor-start": {
+            "eventTitle": "Actor Start",
+            "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+            "eventPriceUsd": 0.0092
+          }
+        }
+      }
+    },
+    "stats": {
+      "totalUsers": 7,
+      "totalRuns": 799,
+      "totalUsers7Days": 0,
+      "totalUsers30Days": 1,
+      "totalUsers90Days": 2,
+      "actorReviewRating": 0,
+      "actorReviewCount": 0
+    },
+    "url": "https://apify.com/publicrecords/company-social-profile-finder"
+  },
+  {
+    "id": "i2i7vnKnDjv5Ahg6G",
+    "title": "City Council Meeting Minutes & Agendas Scraper (Legistar)",
+    "name": "legistar-meetings-scraper",
+    "username": "publicrecords",
+    "description": "City council meeting scraper for Legistar: pull meetings for public Legistar cities by date range, with body, date, agenda and minutes status and links (PDF when posted), optional agenda item titles and the official source link. No login.",
+    "pictureUrl": "https://images.apifyusercontent.com/3nUUx-62HACTDgE7sGHYRr4gJGKiMak8EJD2Njsx2hs/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vUjZSZGF4WXBaeDh1RmZGTTktYWN0b3ItaTJpN3ZuS25EanY1QWhnNkctQ05FWTZDaG9uUC1sZWdpc3Rhci5wbmc.webp",
+    "userPictureUrl": "https://images.apifyusercontent.com/YvKkf6IBJnxNVPJjZZqcODzyRfqCqZtun4smldfMCu0/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vOFZ3SlVCNWd3QjlGaEVuSTRxd3FyU3lJUTE3ZHlNaGd4akg1UWZsNU9iSS9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZValpTWkdGNFdYQmFlRGgxUm1aR1RUa3RjSEp2Wm1sc1pTMU1Zek40VEdZNFJUUTBMWEIxWW14cFkzSmxZMjl5WkhNdGNDMDFNVEl1Y0c1bi5wbmc.webp",
+    "userFullName": "Public Records",
+    "notice": "NONE",
+    "categories": [
+      "COLLECT_AND_DISTRIBUTE_CONTENT",
+      "BUILD_FEEDS_AND_DIRECTORIES",
+      "GOVERNMENT_AND_PUBLIC_DATA",
+      "EVENTS",
+      "SINGLE_TENANT_SERVER"
+    ],
+    "readmeSummary": "## City Council Meeting Minutes & Agendas Scraper (Legistar)\n\nA scraper for public Granicus Legistar sites that extracts city council and committee meeting records across one or more Legistar client hosts. The Actor queries the public Legistar Web API anonymously to collect meeting metadata (governing body, meeting date), agenda and minutes publication status with direct links (PDF when available), optional agenda item titles via additional per-event requests, and the official Legistar source URL. It supports extracting event and matter records across multiple cities and date ranges, producing structured meeting rows suitable for indexing, search, or analysis.\n\n## Use cases\n\n- Pull meetings for public Legistar cities by date range, including governing body, meeting date, agenda and minutes status, and direct links (PDF when posted).\n- Determine what a city council decided by collecting meeting entries and linked official documentation.\n- Build a publication trail of city council minutes with status indicators and links to minutes documents.\n- Collect agendas and committee agendas with publication status and PDF links for archival or review.\n- Retrieve agenda item titles by performing optional per-event item fetches.\n- Aggregate events and matters across multiple Legistar client hosts for cross-city coverage and comparison.\n- Example city coverage from a run: boston, columbus, denver, madison, milwaukee, oakland, sanjose, seattle.",
+    "isVerified": true,
+    "currentPricingInfo": {
+      "pricingModel": "PAY_PER_EVENT",
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "apify-default-dataset-item": {
+            "eventTitle": "Result row",
+            "eventDescription": "One meeting or matter delivered to your dataset. A row is pushed only if it fits within your maximum charge; at that limit the run stops and says so in its status. With includeEventItems, a meeting whose agenda-items fetch fails is held back and not charged, and the status gives the delivered and held-back counts. Error records go to RUN_SUMMARY and are not charged; a run with no matches charges nothing.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.002
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.0018
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0016
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0014
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0014
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0014
+              }
+            },
+            "isPrimaryEvent": true
+          },
+          "apify-actor-start": {
+            "eventTitle": "Actor Start",
+            "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+            "eventPriceUsd": 0.0016
+          }
+        }
+      }
+    },
+    "stats": {
+      "totalUsers": 4,
+      "totalRuns": 172,
+      "totalUsers7Days": 0,
+      "totalUsers30Days": 1,
+      "totalUsers90Days": 1,
+      "actorReviewRating": 0,
+      "actorReviewCount": 0
+    },
+    "url": "https://apify.com/publicrecords/legistar-meetings-scraper"
+  },
+  {
+    "id": "1hKgWhRY5iLiVdfdR",
+    "title": "TED Tenders Daily: EU procurement notices from Tenders",
+    "name": "eu-ted-notices-scraper",
+    "username": "publicrecords",
+    "description": "Which EU tenders were published today? Returns TED (Tenders Electronic Daily) notices with buyer, CPV, value, deadline and source link.",
+    "pictureUrl": "https://images.apifyusercontent.com/4DxY0OnZaN2n2k5sSf2pX9MNNxEl3pID7XoOcCryHxI/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vUjZSZGF4WXBaeDh1RmZGTTktYWN0b3ItMWhLZ1doUlk1aUxpVmRmZFItTGV4SGYzcm03NS10ZWQucG5n.webp",
+    "userPictureUrl": "https://images.apifyusercontent.com/YvKkf6IBJnxNVPJjZZqcODzyRfqCqZtun4smldfMCu0/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vOFZ3SlVCNWd3QjlGaEVuSTRxd3FyU3lJUTE3ZHlNaGd4akg1UWZsNU9iSS9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZValpTWkdGNFdYQmFlRGgxUm1aR1RUa3RjSEp2Wm1sc1pTMU1Zek40VEdZNFJUUTBMWEIxWW14cFkzSmxZMjl5WkhNdGNDMDFNVEl1Y0c1bi5wbmc.webp",
+    "userFullName": "Public Records",
+    "notice": "NONE",
+    "categories": [
+      "COLLECT_AND_DISTRIBUTE_CONTENT",
+      "GOVERNMENT_AND_PUBLIC_DATA",
+      "SEARCH_RESULTS",
+      "SINGLE_TENANT_SERVER"
+    ],
+    "readmeSummary": "## TED Tenders Electronic Daily \u2014 EU procurement notices\n\nAn Apify Actor that harvests EU public-procurement notices from the TED (Tenders Electronic Daily) Search API v3: it performs anonymous API queries (no API key), supports full-text and expert-search expressions as well as structured filters, and returns flat JSON rows per notice (no browser scraping). Each row contains procurement metadata such as a unique notice identifier, title, notice type, publication date, buyer information and buyer country, CPV classification codes, the official OJ S reference when supplied, and direct links to the original TED publication in HTML/PDF/XML formats. The Actor is oriented toward programmatic search and extraction of TED procurement notices across date ranges, notice types, CPV codes, buyer countries, and archive vs active scopes.\n\n## Use cases\n\n- Daily monitoring of which TED procurement notices were published on a given date.  \n- Searching TED tenders by date range to build time-limited harvests.  \n- Filtering procurement notices by buyer country (ISO3) to collect tenders for a specific member state.  \n- Filtering by CPV codes to collect tenders for a specific goods/services classification.  \n- Restricting queries to currently open notices vs full archive searches.  \n- Running raw Expert Search expressions or full-text keyword queries to locate specific notices.  \n- Collecting official publication links (HTML/PDF/XML) and OJ S references for legal/source verification.  \n- Aggregating procurement metadata (titles, notice types, publication dates, buyer details, CPV) for analysis or downstream processing.",
+    "isVerified": true,
+    "currentPricingInfo": {
+      "pricingModel": "PAY_PER_EVENT",
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "apify-default-dataset-item": {
+            "eventTitle": "Result row",
+            "eventDescription": "One EU TED notice delivered to your dataset. A notice is pushed only if it fits within your maximum charge; at that limit the run stops and says so in its status. Error records go to RUN_SUMMARY and are not charged, and a run with no matching notices charges nothing.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.0027
+              },
+              "FREE": {
+                "tieredEventPriceUsd": 0.003
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0024
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0021
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0021
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0021
+              }
+            },
+            "isPrimaryEvent": true
+          },
+          "apify-actor-start": {
+            "eventTitle": "Actor Start",
+            "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+            "eventPriceUsd": 0.0024
+          }
+        }
+      }
+    },
+    "stats": {
+      "totalUsers": 3,
+      "totalRuns": 176,
+      "totalUsers7Days": 0,
+      "totalUsers30Days": 0,
+      "totalUsers90Days": 0,
+      "actorReviewRating": 0,
+      "actorReviewCount": 0
+    },
+    "url": "https://apify.com/publicrecords/eu-ted-notices-scraper"
+  },
+  {
+    "id": "lSCmJXC8EcsrtKezu",
+    "title": "Federal Government Contracts: SAM.gov + Grants.gov in one",
+    "name": "govcon-opportunity-feed",
+    "username": "publicrecords",
+    "description": "Which government contracts were posted today? Returns SAM.gov and Grants.gov notices in one feed, new-since-last-run deltas, and source links.",
+    "pictureUrl": "https://images.apifyusercontent.com/G04CDHrHRIQu8srkRfM38_HqqtMtVVH5NhHuLt72eDM/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vUjZSZGF4WXBaeDh1RmZGTTktYWN0b3ItbFNDbUpYQzhFY3NydEtlenUtYkRSb1gwRDE4SS1mb2YucG5n.webp",
+    "userPictureUrl": "https://images.apifyusercontent.com/YvKkf6IBJnxNVPJjZZqcODzyRfqCqZtun4smldfMCu0/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vOFZ3SlVCNWd3QjlGaEVuSTRxd3FyU3lJUTE3ZHlNaGd4akg1UWZsNU9iSS9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZValpTWkdGNFdYQmFlRGgxUm1aR1RUa3RjSEp2Wm1sc1pTMU1Zek40VEdZNFJUUTBMWEIxWW14cFkzSmxZMjl5WkhNdGNDMDFNVEl1Y0c1bi5wbmc.webp",
+    "userFullName": "Public Records",
+    "notice": "NONE",
+    "categories": [
+      "RESEARCH_MARKETS_AND_COMPETITORS",
+      "B2B_AND_COMPANY_DATA",
+      "GOVERNMENT_AND_PUBLIC_DATA",
+      "COMPANY_DATA",
+      "FINANCIAL_DATA",
+      "SINGLE_TENANT_SERVER"
+    ],
+    "readmeSummary": "## Federal Contract Opportunities: SAM.gov + Grants.gov in one\n\nAggregates federal contract opportunities and grant notices into a single, agency-normalized feed combining SAM.gov contract opportunities (via GSA daily Data Services CSV bulk) and Grants.gov grant postings; produces opportunity rows (deduplicated by solicitation lineage) with agency normalization, NAICS tagging (for SAM rows), set-aside classification, place-of-performance, posted and deadline timestamps, official SAM.gov/Grants.gov source URLs, and unique opportunity keys; supports snapshot exports of recent matching opportunities and monitor-mode delta feeds that emit change events (new, updated, deadline moved, awarded, cancelled, removed); optional enrichment augments rows with category-leader benchmarking from USASpending and can add attachment URLs and fuller descriptions using a SAM public API key.\n\n## Use cases\n\n- Daily monitoring of newly posted or changed federal contract opportunities and grant notices (\"what changed today\").\n- Snapshot exports of recent opportunities for market research and lead lists.\n- Business development lists filtered by NAICS, agency, set-aside (small-business categories), state/place of performance, notice type, posting window, and keywords.\n- Combining SAM.gov contracts and Grants.gov grants into one normalized dataset for downstream analysis.\n- Enriching opportunity data with category-leader benchmarking (agency \u00d7 NAICS peers) via USASpending.\n- Accessing official source links to open full solicitation or grant detail pages on SAM.gov or Grants.gov.",
+    "isVerified": true,
+    "currentPricingInfo": {
+      "pricingModel": "PAY_PER_EVENT",
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "opportunity-record": {
+            "eventTitle": "Opportunity record",
+            "eventDescription": "One fused opportunity row in the default dataset.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.002
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.0018
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0016
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0014
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0014
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0014
+              }
+            },
+            "isPrimaryEvent": true
+          },
+          "delta-record": {
+            "eventTitle": "Delta record",
+            "eventDescription": "One monitor-mode change alert row.",
+            "isOneTimeEvent": false,
+            "eventPriceUsd": 0.02
+          },
+          "incumbent-record": {
+            "eventTitle": "Incumbent record",
+            "eventDescription": "One USASpending incumbent enrichment row.",
+            "isOneTimeEvent": false,
+            "eventPriceUsd": 0.01
+          },
+          "apify-actor-start": {
+            "eventTitle": "Actor Start",
+            "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+            "eventPriceUsd": 0.0001
+          }
+        }
+      }
+    },
+    "stats": {
+      "totalUsers": 2,
+      "totalRuns": 291,
+      "totalUsers7Days": 0,
+      "totalUsers30Days": 0,
+      "totalUsers90Days": 0,
+      "actorReviewRating": 0,
+      "actorReviewCount": 0
+    },
+    "url": "https://apify.com/publicrecords/govcon-opportunity-feed"
+  },
+  {
+    "id": "gt17rxLQFknDcdFIN",
+    "title": "Grants.gov Search API: federal grants list with deadlines",
+    "name": "grants-gov-scraper",
+    "username": "publicrecords",
+    "description": "Which federal grants are open right now? Searches Grants.gov and returns opportunity, agency, deadline, eligibility and the source link.",
+    "pictureUrl": "https://images.apifyusercontent.com/mF5Rk48BIQ6Sm3SNioBIeoLXVPbGY7XNShjCuYxNQc4/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vUjZSZGF4WXBaeDh1RmZGTTktYWN0b3ItZ3QxN3J4TFFGa25EY2RGSU4tZk5NcEczRUx3WS1ncmFudHMucG5n.webp",
+    "userPictureUrl": "https://images.apifyusercontent.com/YvKkf6IBJnxNVPJjZZqcODzyRfqCqZtun4smldfMCu0/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vOFZ3SlVCNWd3QjlGaEVuSTRxd3FyU3lJUTE3ZHlNaGd4akg1UWZsNU9iSS9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZValpTWkdGNFdYQmFlRGgxUm1aR1RUa3RjSEp2Wm1sc1pTMU1Zek40VEdZNFJUUTBMWEIxWW14cFkzSmxZMjl5WkhNdGNDMDFNVEl1Y0c1bi5wbmc.webp",
+    "userFullName": "Public Records",
+    "notice": "NONE",
+    "categories": [
+      "COLLECT_AND_DISTRIBUTE_CONTENT",
+      "BUILD_FEEDS_AND_DIRECTORIES",
+      "GOVERNMENT_AND_PUBLIC_DATA",
+      "SEARCH_RESULTS",
+      "SINGLE_TENANT_SERVER"
+    ],
+    "readmeSummary": "## Grants.gov Search API: federal grants list with deadlines\n\nA tool that queries the Grants.gov public search API to produce flat, keyword-rich federal grant opportunity metadata for monitoring and planning: per-opportunity identifiers and titles, agency codes and names, open and close dates and deadlines, posting status (forecasted/posted), document type, classification codes (ALN/CFDA), and official Grants.gov detail links; supports server-side search invocation (no browser scraping), optional detail hydration to include synopsis and funding instrument text, keyword and agency filtering, posted-date lookback, and client-side open/close date filtering, returning flat JSON rows of FOA/opportunity metadata suitable for downstream filtering, CRM ingestion, scheduling, and programmatic monitoring.\n\n## Use cases\n\n- Retrieve current federal grant opportunities with deadlines for opportunity tracking and grant-seeking workflows.  \n- Build a 2026 federal grants planning list filtered by status and open/close date ranges.  \n- Search opportunities (FOAs) by keyword and by agency (examples: NSF, EPA, HHS) to discover relevant funding.  \n- Hydrate opportunity details (synopsis and funding instrument) when full notice text is required for review.  \n- Produce a filtered federal funding list for ingestion into CRM systems or scheduling pipelines.  \n- Obtain official Grants.gov notice links for each opportunity for follow-up and eligibility inspection.",
+    "isVerified": true,
+    "currentPricingInfo": {
+      "pricingModel": "PAY_PER_EVENT",
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "apify-default-dataset-item": {
+            "eventTitle": "Result row",
+            "eventDescription": "One grant opportunity delivered to your dataset. An opportunity is pushed only if it fits within your maximum charge; at that limit the run stops and says so in its status. With fetchDetails, an opportunity whose detail fetch fails is held back and not charged, and the status gives the delivered and held-back counts. Error records go to RUN_SUMMARY and are not charged; a run with no matches charges nothing.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.004
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.0036
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0028
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0028
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0028
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0032
+              }
+            },
+            "isPrimaryEvent": true
+          },
+          "apify-actor-start": {
+            "eventTitle": "Actor Start",
+            "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+            "eventPriceUsd": 0.0021
+          }
+        }
+      }
+    },
+    "stats": {
+      "totalUsers": 2,
+      "totalRuns": 174,
+      "totalUsers7Days": 0,
+      "totalUsers30Days": 0,
+      "totalUsers90Days": 0,
+      "actorReviewRating": 0,
+      "actorReviewCount": 0
+    },
+    "url": "https://apify.com/publicrecords/grants-gov-scraper"
+  },
+  {
+    "id": "KnuugZqSnmh1Nzhog",
+    "title": "USAspending API Awards: federal contract and grant awards",
+    "name": "usaspending-awards-scraper",
+    "username": "publicrecords",
+    "description": "Who won federal contracts and grants, and for how much? Pulls USAspending awards by agency, recipient, NAICS and period, with award IDs and source links.",
+    "pictureUrl": "https://images.apifyusercontent.com/Yr1TrsGQIJ2C1TXsxXHLYR5S9EsrzffsvSVv1EK6O1E/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vUjZSZGF4WXBaeDh1RmZGTTktYWN0b3ItS251dWdacVNubWgxTnpob2ctM09Gd1VDTG4wdS11c2EucG5n.webp",
+    "userPictureUrl": "https://images.apifyusercontent.com/YvKkf6IBJnxNVPJjZZqcODzyRfqCqZtun4smldfMCu0/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vOFZ3SlVCNWd3QjlGaEVuSTRxd3FyU3lJUTE3ZHlNaGd4akg1UWZsNU9iSS9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZValpTWkdGNFdYQmFlRGgxUm1aR1RUa3RjSEp2Wm1sc1pTMU1Zek40VEdZNFJUUTBMWEIxWW14cFkzSmxZMjl5WkhNdGNDMDFNVEl1Y0c1bi5wbmc.webp",
+    "userFullName": "Public Records",
+    "notice": "NONE",
+    "categories": [
+      "RESEARCH_MARKETS_AND_COMPETITORS",
+      "PROFILE_COMPANIES_AND_DUE_DILIGENCE",
+      "B2B_AND_COMPANY_DATA",
+      "GOVERNMENT_AND_PUBLIC_DATA",
+      "COMPANY_DATA",
+      "PROFILES",
+      "SINGLE_TENANT_SERVER"
+    ],
+    "readmeSummary": "## USAspending API Awards\n\nThis Actor queries the USAspending.gov v2 awards endpoint to produce a flat, keyword-rich federal awards dataset of contract and assistance records: award identifier, recipient identity (including UEI), award amount, award start/end dates, awarding agency, award type, and a link to the official USAspending award detail. It supports targeted searches across awarding agency, recipient/contractor, industry classification (NAICS), free-text keywords and date ranges, can return prime awards or subaward rows, and can optionally hydrate additional award-level fields beyond the search hit. Outputs are structured as flat JSON award records suitable for federal spending analysis, contract-award inventories, procurement monitoring, and downstream processing.\n\n## Use cases\n\n- Build a searchable federal contracts and grants database with award identifiers, recipients, amounts, dates, awarding agencies, award types, and official detail links.  \n- Search government contract awards by awarding agency, contractor/recipient, NAICS industry classification, keywords, and date range.  \n- Generate federal spending snapshots or time-series by agency, recipient or date range to analyze who received government payments.  \n- Export prime award rows or switch to extract subaward (subcontract) rows for subcontracting analysis.  \n- Include assistance and grant awards by selecting assistance award types to integrate grants into award-level datasets.  \n- Hydrate award-level details to enrich records with additional fields from the USAspending award detail endpoint.  \n- Monitor recent awards (defaults to recent period when no dates supplied) for procurement tracking and compliance workflows.",
+    "isVerified": true,
+    "currentPricingInfo": {
+      "pricingModel": "PAY_PER_EVENT",
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "apify-default-dataset-item": {
+            "eventTitle": "Result row",
+            "eventDescription": "One federal award delivered to your dataset. An award is pushed only if it fits within your maximum charge; at that limit the run stops and says so in its status. With fetchDetails, an award whose detail fetch fails is held back and not charged, and the status gives the delivered and held-back counts. Error records go to RUN_SUMMARY and are not charged; a run with no matches charges nothing.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0015
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.00135
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.00105
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.00105
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00105
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0012
+              }
+            },
+            "isPrimaryEvent": true
+          },
+          "apify-actor-start": {
+            "eventTitle": "Actor Start",
+            "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+            "eventPriceUsd": 0.0012
+          }
+        }
+      }
+    },
+    "stats": {
+      "totalUsers": 2,
+      "totalRuns": 175,
+      "totalUsers7Days": 0,
+      "totalUsers30Days": 0,
+      "totalUsers90Days": 0,
+      "actorReviewRating": 0,
+      "actorReviewCount": 0
+    },
+    "url": "https://apify.com/publicrecords/usaspending-awards-scraper"
+  },
+  {
+    "id": "kpeiZ2NgS9nQIV4Kg",
+    "title": "Find a Tender & Contracts Finder: UK government tenders",
+    "name": "uk-find-a-tender-scraper",
+    "username": "publicrecords",
+    "description": "Which UK government tenders were published today? Returns Find a Tender and Contracts Finder notices with buyer, value, deadline and source link.",
+    "pictureUrl": "https://images.apifyusercontent.com/5Q2sy47IUq_gxq2HueroNoyb2-DDvOYdmTCCTOQwDjk/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vUjZSZGF4WXBaeDh1RmZGTTktYWN0b3Ita3BlaVoyTmdTOW5RSVY0S2ctWHg4RmxWa3JuSy11ay5wbmc.webp",
+    "userPictureUrl": "https://images.apifyusercontent.com/YvKkf6IBJnxNVPJjZZqcODzyRfqCqZtun4smldfMCu0/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vOFZ3SlVCNWd3QjlGaEVuSTRxd3FyU3lJUTE3ZHlNaGd4akg1UWZsNU9iSS9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZValpTWkdGNFdYQmFlRGgxUm1aR1RUa3RjSEp2Wm1sc1pTMU1Zek40VEdZNFJUUTBMWEIxWW14cFkzSmxZMjl5WkhNdGNDMDFNVEl1Y0c1bi5wbmc.webp",
+    "userFullName": "Public Records",
+    "notice": "NONE",
+    "categories": [
+      "RESEARCH_MARKETS_AND_COMPETITORS",
+      "GOVERNMENT_AND_PUBLIC_DATA",
+      "COMPANY_DATA",
+      "SINGLE_TENANT_SERVER"
+    ],
+    "readmeSummary": "## Find a Tender & Contracts Finder: UK government tenders\n\nThis Actor pulls UK government procurement notices from the official Find a Tender OCDS 1.1 public feed, retrieving above\u2011threshold notices and converting OCDS release packages into flat JSON records. It calls the public OCDS API (release packages) rather than scraping HTML, and returns per\u2011notice metadata including an identifier, title, procuring entity (buyer), CPV classification codes, publication date/stage and an official Find a Tender source URL. The Actor supports filtering by notice type, update datetime, keywords and CPV codes, and is suitable for scheduled monitoring of new notices and automated extraction of procurement metadata for analysis and indexing.\n\n## Use cases\n\n- Determine which UK government tenders were published on a given date (e.g., daily checks for \"today\"'s notices).  \n- Monitor new above\u2011threshold Find a Tender notices via scheduled runs.  \n- Search and extract Find a Tender notices using keyword and CPV filters for procurement analysis and classification.",
+    "isVerified": true,
+    "currentPricingInfo": {
+      "pricingModel": "PAY_PER_EVENT",
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "apify-default-dataset-item": {
+            "eventTitle": "Result",
+            "eventDescription": "One tender notice delivered to your dataset. A notice is pushed only if it fits within your maximum charge; at that limit the run stops and says so in its status. Error records go to RUN_SUMMARY and are not charged, and a run with no matching notices charges nothing.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.003
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0021
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0021
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0021
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.0027
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0024
+              }
+            },
+            "isPrimaryEvent": true
+          },
+          "apify-actor-start": {
+            "eventTitle": "Actor Start",
+            "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+            "eventPriceUsd": 0.0008
+          }
+        }
+      }
+    },
+    "stats": {
+      "totalUsers": 2,
+      "totalRuns": 217,
+      "totalUsers7Days": 0,
+      "totalUsers30Days": 0,
+      "totalUsers90Days": 0,
+      "actorReviewRating": 0,
+      "actorReviewCount": 0
+    },
+    "url": "https://apify.com/publicrecords/uk-find-a-tender-scraper"
+  },
+  {
+    "id": "aaopGzZDOqd05CugZ",
+    "title": "Ashby Jobs Scraper \u2014 New Job Postings Since Any Date",
+    "name": "ashby-jobs-scraper",
+    "username": "publicrecords",
+    "description": "Scrape Ashby jobs and job postings from any Ashby job board, only those published since a date or window (24h, 7d, 30d). Title, location, department, compensation, URL, description. Pay per result.",
+    "pictureUrl": "https://images.apifyusercontent.com/OygX-m-STX-hAJvoUM4EfjiWxAj5NRdaEIgzyKC0Hps/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vUjZSZGF4WXBaeDh1RmZGTTktYWN0b3ItYWFvcEd6WkRPcWQwNUN1Z1otNXBZbmJ5ekJ6ai1hc2hieS1qb2JzLXNjcmFwZXItMjU2LnBuZw.webp",
+    "userPictureUrl": "https://images.apifyusercontent.com/YvKkf6IBJnxNVPJjZZqcODzyRfqCqZtun4smldfMCu0/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vOFZ3SlVCNWd3QjlGaEVuSTRxd3FyU3lJUTE3ZHlNaGd4akg1UWZsNU9iSS9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZValpTWkdGNFdYQmFlRGgxUm1aR1RUa3RjSEp2Wm1sc1pTMU1Zek40VEdZNFJUUTBMWEIxWW14cFkzSmxZMjl5WkhNdGNDMDFNVEl1Y0c1bi5wbmc.webp",
+    "userFullName": "Public Records",
+    "notice": "NONE",
+    "categories": [
+      "COLLECT_AND_DISTRIBUTE_CONTENT",
+      "BUILD_FEEDS_AND_DIRECTORIES",
+      "JOB_PLATFORMS",
+      "COMPANY_DATA",
+      "JOB_LISTINGS",
+      "SINGLE_TENANT_SERVER"
+    ],
+    "readmeSummary": "## Ashby Jobs Scraper\n\nA scraper that queries company Ashby job-board APIs to return open job postings published since a given date or time window, delivering newest-first results with job metadata. Outputs include posting identifiers and canonical/apply URLs, titles, locations (single and multi-location), department/team, employment type, published and updated timestamps in UTC ISO-8601, compensation tier summaries and workplace type when provided by the board, and optionally the plain-text job description. The Actor reads the board API directly (no HTML scraping), applies a time-based filter to published timestamps, performs stateless runs suitable for periodic deltas, retries transient upstream errors with backoff, supports large batches of board identifiers and results, and provides per-company run status and run-level summary metadata.\n\n## Use cases\n\n- Recruiters and sourcers monitoring target companies for newly posted roles.  \n- Sales and partnerships teams prospecting based on companies' recent hiring activity.  \n- Job-board aggregation and data collection for career sites or marketplaces.  \n- Scheduling automated daily \"new roles\" feeds into spreadsheets, chat channels, or automation platforms (Sheets, Slack, Make, Zapier, n8n).",
+    "isVerified": true,
+    "currentPricingInfo": {
+      "pricingModel": "PAY_PER_EVENT",
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "job-posting": {
+            "eventTitle": "Job posting returned",
+            "eventDescription": "Charged for each job posting pushed to your dataset, right before it is pushed. At your maximum charge the run stops before the next posting and says so in its status; postings it could not pay for are not returned and not charged.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0009
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.000855
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.00081
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.000765
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.000765
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.000765
+              }
+            },
+            "isPrimaryEvent": true
+          },
+          "apify-actor-start": {
+            "eventTitle": "Actor Start",
+            "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+            "eventPriceUsd": 0.0006
+          }
+        }
+      }
+    },
+    "stats": {
+      "totalUsers": 2,
+      "totalRuns": 94,
+      "totalUsers7Days": 1,
+      "totalUsers30Days": 1,
+      "totalUsers90Days": 1,
+      "actorReviewRating": 0,
+      "actorReviewCount": 0
+    },
+    "url": "https://apify.com/publicrecords/ashby-jobs-scraper"
+  },
+  {
+    "id": "uwCjpEmn3ocV8r9aZ",
+    "title": "Lever Jobs Scraper & API: New Postings Since Any Date",
+    "name": "lever-jobs-scraper",
+    "username": "publicrecords",
+    "description": "Lever jobs scraper: scrape Lever jobs and job postings from any Lever job board, only those created since a date or window (24h, 7d, 30d). Title, location, team, workplace type, URL, description. Pay per result.",
+    "pictureUrl": "https://images.apifyusercontent.com/OgKHHVjBgM_f6O4g35ByZpJC7OiI3puiTkqHtaFsNIQ/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vUjZSZGF4WXBaeDh1RmZGTTktYWN0b3ItdXdDanBFbW4zb2NWOHI5YVotbUwyNUV2eGJwTy1sZXZlci1qb2JzLXNjcmFwZXItMjU2LnBuZw.webp",
+    "userPictureUrl": "https://images.apifyusercontent.com/YvKkf6IBJnxNVPJjZZqcODzyRfqCqZtun4smldfMCu0/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vOFZ3SlVCNWd3QjlGaEVuSTRxd3FyU3lJUTE3ZHlNaGd4akg1UWZsNU9iSS9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZValpTWkdGNFdYQmFlRGgxUm1aR1RUa3RjSEp2Wm1sc1pTMU1Zek40VEdZNFJUUTBMWEIxWW14cFkzSmxZMjl5WkhNdGNDMDFNVEl1Y0c1bi5wbmc.webp",
+    "userFullName": "Public Records",
+    "notice": "NONE",
+    "categories": [
+      "COLLECT_AND_DISTRIBUTE_CONTENT",
+      "BUILD_FEEDS_AND_DIRECTORIES",
+      "JOB_PLATFORMS",
+      "JOB_LISTINGS",
+      "MCP_SERVER",
+      "SINGLE_TENANT_SERVER"
+    ],
+    "readmeSummary": "## Lever Jobs Scraper\n\nA scraper for Lever-hosted job boards that queries Lever's public job-board API to return new or open job postings published since a specified date or time window. It fetches structured posting metadata (title, location(s), department/team, employment type, compensation, timestamps), application and board URLs, and optionally the full plain-text job description; records are ordered newest-first and include the exact API source URL and fetch timestamp. The Actor reads the API responses directly (no HTML scraping, no login), applies the time-window to each posting's creation timestamp, reports workplace type (remote/hybrid/onsite) when provided by the board, extracts site identifiers from full board URLs, runs statelessly so scheduled runs produce clean deltas, retries rate limits and outages with backoff, and produces per-company processing status and counts for discovered and processed postings. Capacity and scaling details include single-run support for large batches of site identifiers and up to one hundred thousand results.\n\n## Use cases\n\n- Recruiters and sourcers tracking which roles target companies posted since a given date or last check  \n- Sales and partnerships teams prospecting based on recent hiring activity  \n- Job-board aggregators collecting Lever-sourced postings and metadata  \n- Automated daily \"new roles\" feeds into Sheets, Slack, Make, Zapier or n8n",
+    "isVerified": true,
+    "currentPricingInfo": {
+      "pricingModel": "PAY_PER_EVENT",
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "job-posting": {
+            "eventTitle": "Job posting returned",
+            "eventDescription": "Charged for each job posting pushed to your dataset, right before it is pushed. At your maximum charge the run stops before the next posting and says so in its status; postings it could not pay for are not returned and not charged.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0009
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.000855
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.00081
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.000765
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.000765
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.000765
+              }
+            },
+            "isPrimaryEvent": true
+          },
+          "apify-actor-start": {
+            "eventTitle": "Actor Start",
+            "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+            "eventPriceUsd": 0.0018
+          }
+        }
+      }
+    },
+    "stats": {
+      "totalUsers": 2,
+      "totalRuns": 85,
+      "totalUsers7Days": 1,
+      "totalUsers30Days": 1,
+      "totalUsers90Days": 1,
+      "actorReviewRating": 0,
+      "actorReviewCount": 0
+    },
+    "url": "https://apify.com/publicrecords/lever-jobs-scraper"
+  },
+  {
+    "id": "0xjQlxKqcHAbogwYx",
+    "title": "Spotify Play Count Scraper: Monthly Listeners",
+    "name": "spotify-play-count-scraper",
+    "username": "publicrecords",
+    "description": "Spotify play count scraper for streams and monthly listeners: paste a track, album, playlist or artist link and get every track's play count, plus an artist's monthly listeners and followers. Optional streams per day. No login. Pay per track.",
+    "pictureUrl": "https://images.apifyusercontent.com/8iUiCGKlscbWXXu__MGEefWWb85VuEZOnq5t2koBEZ8/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vUjZSZGF4WXBaeDh1RmZGTTktYWN0b3ItMHhqUWx4S3FjSEFib2d3WXgtZ0hZNlp1UkJxRy1JTUdfNTA2NC5wbmc.webp",
+    "userPictureUrl": "https://images.apifyusercontent.com/YvKkf6IBJnxNVPJjZZqcODzyRfqCqZtun4smldfMCu0/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vOFZ3SlVCNWd3QjlGaEVuSTRxd3FyU3lJUTE3ZHlNaGd4akg1UWZsNU9iSS9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZValpTWkdGNFdYQmFlRGgxUm1aR1RUa3RjSEp2Wm1sc1pTMU1Zek40VEdZNFJUUTBMWEIxWW14cFkzSmxZMjl5WkhNdGNDMDFNVEl1Y0c1bi5wbmc.webp",
+    "userFullName": "Public Records",
+    "notice": "NONE",
+    "categories": [
+      "RESEARCH_MARKETS_AND_COMPETITORS",
+      "TRACK_COMPETITORS",
+      "ENTERTAINMENT_AND_STREAMING",
+      "SPOTIFY",
+      "PROFILES",
+      "MCP_SERVER",
+      "RUN"
+    ],
+    "readmeSummary": "## Spotify Play Count & Monthly Listeners Scraper\n\nA web scraper for Spotify that extracts track-level and artist-level metrics from public Spotify pages: per-track total play counts, recent stream deltas (day/week/month) for tracked tracks, track and album metadata (titles, contributing artists, album name, release date, and identifiers/URLs), and artist audience metrics (monthly listeners, follower counts, global rank, top cities, and top tracks' plays). Outputs tabular data organized as one row per track and one row per artist, suitable for sorting, charting, comparison, and joining with other datasets. Supports scanning albums, playlists, singles and full artist catalogs and can perform ongoing daily tracking to populate time-based stream metrics.\n\n## Use cases\n\n- Monitor an artist\u2019s releases and track daily/weekly/monthly stream trends over time for each track.  \n- Measure playlist performance by retrieving per-track play totals for playlists to evaluate placements.  \n- Compare multiple artists by collecting monthly listeners, follower counts, global rank, top cities, and their top tracks\u2019 play metrics.  \n- Aggregate full artist catalogs (albums and singles) into a unified table for analysis and reporting.",
+    "isVerified": true,
+    "currentPricingInfo": {
+      "pricingModel": "PAY_PER_EVENT",
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "apify-actor-start": {
+            "eventTitle": "Actor Start",
+            "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+            "eventPriceUsd": 0.002
+          },
+          "track": {
+            "eventTitle": "Track",
+            "eventDescription": "One track row (play count and track details) delivered to your dataset. Charged once per run, only after Spotify returns it in a readable format, and never past your spending limit.",
+            "eventPriceUsd": 0.002,
+            "isPrimaryEvent": true
+          },
+          "artist": {
+            "eventTitle": "Artist",
+            "eventDescription": "One artist row (monthly listeners, followers and details) delivered to your dataset. Charged once per run, only after Spotify returns it in a readable format, and never past your spending limit.",
+            "eventPriceUsd": 0.005
+          }
+        }
+      }
+    },
+    "stats": {
+      "totalUsers": 1,
+      "totalRuns": 49,
+      "totalUsers7Days": 0,
+      "totalUsers30Days": 0,
+      "totalUsers90Days": 0,
+      "actorReviewRating": 0,
+      "actorReviewCount": 0
+    },
+    "url": "https://apify.com/publicrecords/spotify-play-count-scraper"
+  },
+  {
+    "id": "JoUZygMVSYyHdYUUt",
+    "title": "Google Ads Transparency Scraper: Competitor Ads",
+    "name": "google-ads-transparency-scraper",
+    "username": "publicrecords",
+    "description": "Google Ads Transparency Center scraper: enter a competitor's website or advertiser ID, get its new, running and stopped Google ads with first and last shown dates, days shown and ad links. No login, no proxy. Pay per ad.",
+    "pictureUrl": "https://images.apifyusercontent.com/NZigv4nUiI3Qhwc-KGmNXrx1WkVSA8bB0aWijtCgfGM/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vUjZSZGF4WXBaeDh1RmZGTTktYWN0b3ItSm9VWnlnTVZTWXlIZFlVVXQtVld4WFFBN2JCQy1JTUdfNTA2MS5wbmc.webp",
+    "userPictureUrl": "https://images.apifyusercontent.com/YvKkf6IBJnxNVPJjZZqcODzyRfqCqZtun4smldfMCu0/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vOFZ3SlVCNWd3QjlGaEVuSTRxd3FyU3lJUTE3ZHlNaGd4akg1UWZsNU9iSS9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZValpTWkdGNFdYQmFlRGgxUm1aR1RUa3RjSEp2Wm1sc1pTMU1Zek40VEdZNFJUUTBMWEIxWW14cFkzSmxZMjl5WkhNdGNDMDFNVEl1Y0c1bi5wbmc.webp",
+    "userFullName": "Public Records",
+    "notice": "NONE",
+    "categories": [
+      "RESEARCH_MARKETS_AND_COMPETITORS",
+      "TRACK_COMPETITORS",
+      "B2B_AND_COMPANY_DATA",
+      "SEARCH_ENGINES_AND_SEO",
+      "GOOGLE",
+      "COMPANY_DATA",
+      "PROFILES",
+      "MCP_SERVER",
+      "RUN"
+    ],
+    "readmeSummary": "## Google Ads Transparency Scraper\n\nScrapes Google's Ads Transparency Center to discover and track competitors' ads by website, advertiser identifier, ATC link, or exact advertiser name; returns a tabular record per ad containing advertiser identity (including agency accounts), ad lifecycle status (new/running/stopped/inactive), ad format, first and last shown dates, number of days the ad ran, landing/target domain, ad preview (image or preview link), regional visibility per country, and impression-range buckets for EU countries when enabled. Core mechanism: automated extraction from Google's public Ads Transparency Center listings, with filtering by region and look-back windows to identify newly started, still-running, and recently stopped ads; outputs structured ad metadata suitable for competitor monitoring, creative analysis, and regional impression analysis.\n\n## Use cases\n\n- Weekly competitor ad monitoring and change detection (identify new, still-running, and stopped ads across a look-back window).\n- Finding a competitor's longest-running ads to surface persistent creative and spend priorities.\n- Country-level audits of an advertiser\u2019s running and historical ads, including per-country visibility and EU impression ranges.\n- Aggregating ads linking to a specific domain to capture brand and agency activity and third-party sellers/affiliates.\n- Comparative creative analysis by ad format and runtime to inform media and creative strategy.",
+    "isVerified": true,
+    "currentPricingInfo": {
+      "pricingModel": "PAY_PER_EVENT",
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "apify-actor-start": {
+            "eventTitle": "Actor Start",
+            "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+            "eventPriceUsd": 0.002
+          },
+          "ad": {
+            "eventTitle": "Ad",
+            "eventDescription": "One ad delivered to your dataset. Each ad is charged once per run, only after Google returns it in a readable format, and never past your spending limit.",
+            "eventPriceUsd": 0.001,
+            "isPrimaryEvent": true
+          }
+        }
+      }
+    },
+    "stats": {
+      "totalUsers": 2,
+      "totalRuns": 47,
+      "totalUsers7Days": 1,
+      "totalUsers30Days": 1,
+      "totalUsers90Days": 1,
+      "actorReviewRating": 0,
+      "actorReviewCount": 0
+    },
+    "url": "https://apify.com/publicrecords/google-ads-transparency-scraper"
+  },
+  {
+    "id": "nff3bVHTmDFCfkTDA",
+    "title": "Calibration Ledger \u2014 trust a forecast, with evidence (beta)",
+    "name": "calibration-ledger",
+    "username": "publicrecords",
+    "description": "Given a claim from an organization (IMF, OECD, Fed/FOMC, SPF, ECB SPF, or a listed issuer), returns that organization's track record: error distribution, intervals, bias, band coverage, worst misses with source links \u2014 or honest 'no coverage' (free). Organizations only, never people.",
+    "pictureUrl": "https://images.apifyusercontent.com/5zvtNBU0b03VhjLBAtzzYUu2SM98Y_5yyENuBu6V1Mk/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vUjZSZGF4WXBaeDh1RmZGTTktYWN0b3ItbmZmM2JWSFRtREZDZmtUREEtc1k0aWxKTmZWUy1jYWxpYnJhdGlvbi1sZWRnZXItMjU2LnBuZw.webp",
+    "userPictureUrl": "https://images.apifyusercontent.com/YvKkf6IBJnxNVPJjZZqcODzyRfqCqZtun4smldfMCu0/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vOFZ3SlVCNWd3QjlGaEVuSTRxd3FyU3lJUTE3ZHlNaGd4akg1UWZsNU9iSS9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZValpTWkdGNFdYQmFlRGgxUm1aR1RUa3RjSEp2Wm1sc1pTMU1Zek40VEdZNFJUUTBMWEIxWW14cFkzSmxZMjl5WkhNdGNDMDFNVEl1Y0c1bi5wbmc.webp",
+    "userFullName": "Public Records",
+    "notice": "NONE",
+    "categories": [
+      "RESEARCH_MARKETS_AND_COMPETITORS",
+      "PROFILE_COMPANIES_AND_DUE_DILIGENCE",
+      "B2B_AND_COMPANY_DATA",
+      "FINANCE_AND_CRYPTO",
+      "GOVERNMENT_AND_PUBLIC_DATA",
+      "SINGLE_TENANT_SERVER"
+    ],
+    "readmeSummary": "## Calibration Ledger\n\nCalibration Ledger evaluates institutional claims \u2014 forecasts, guidance ranges, and dated promises from organizations \u2014 by matching each claim to that institution's historical track record and returning empirical calibration metrics and provenance. It produces quantitative assessments including sample size and distinct target-period counts, bias and average error, root-mean-square error, error quantiles, empirical predictive intervals (70% and 90%) with bootstrap confidence bounds, band hit rates, bias-adjusted point estimates, and identified largest misses; it also returns the underlying source attributions and a cryptographic claim identifier that links the claim to the source bytes. The Actor ingests plain-language or structured claims and maps them to published data series from institutional datasets; graded sources include central-bank projection tables and surveys, multilateral outlooks, and corporate guidance reconciled against financial filing actuals. Built-in provenance and audit controls declare coverage, enforce minimum-sample requirements for interval reporting, flag extreme-regime cells and cross-institution disagreements, and attach source-level attribution and ledger metadata to every answer.\n\n## Use cases\n\n- Evaluate an institution's historical forecast/guidance accuracy for a specific variable, geography, and horizon.  \n- Quantify typical errors and uncertainty (mean bias, RMSE, error quantiles, bootstrap CIs) around a claimed point or band.  \n- Produce empirical predictive intervals and band hit rates for a claimed forecast or guidance range.  \n- Verify a published claim's provenance via a cryptographic identifier tied to the source bytes.  \n- Check whether a given source/series has sufficient historical coverage for calibration analysis.  \n- Compare calibration records across institutions, series, or horizons to surface disagreements.  \n- Adjust claimed points for historical bias to produce bias-corrected estimates.  \n- Assess corporate guidance by reconciling reported guidance against independently sourced actuals (e.g., financial filings).",
+    "isVerified": true,
+    "currentPricingInfo": {
+      "pricingModel": "PAY_PER_EVENT",
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "score": {
+            "eventTitle": "Score",
+            "eventDescription": "One cell: full record + intervals.",
+            "eventPriceUsd": 0.02,
+            "isPrimaryEvent": true
+          },
+          "lookup": {
+            "eventTitle": "Lookup",
+            "eventDescription": "Place one claim in its record.",
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.02
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.018
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.016
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.016
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.016
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.016
+              }
+            }
+          },
+          "text": {
+            "eventTitle": "Text",
+            "eventDescription": "Free-text claim \u2192 parse \u2192 record.",
+            "eventPriceUsd": 0.03
+          },
+          "compare": {
+            "eventTitle": "Compare",
+            "eventDescription": "All sources on one target.",
+            "eventPriceUsd": 0.05
+          },
+          "issuer": {
+            "eventTitle": "Issuer",
+            "eventDescription": "Issuer promise record with evidence.",
+            "eventPriceUsd": 0.05
+          },
+          "apify-actor-start": {
+            "eventTitle": "Actor Start",
+            "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+            "eventPriceUsd": 0.0006
+          }
+        }
+      }
+    },
+    "stats": {
+      "totalUsers": 1,
+      "totalRuns": 106,
+      "totalUsers7Days": 0,
+      "totalUsers30Days": 0,
+      "totalUsers90Days": 0,
+      "actorReviewRating": 0,
+      "actorReviewCount": 0
+    },
+    "url": "https://apify.com/publicrecords/calibration-ledger"
+  },
+  {
+    "id": "MQKJ08m31wtmSvzAN",
+    "title": "Greenhouse Jobs Scraper & API: New Postings Since Any Date",
+    "name": "greenhouse-jobs-scraper",
+    "username": "publicrecords",
+    "description": "Greenhouse jobs scraper: scrape Greenhouse jobs and job postings from any Greenhouse job board, only those published since a date or window (24h, 7d, 30d). Title, location, department, URL, description. Pay per result.",
+    "pictureUrl": "https://images.apifyusercontent.com/vEOlYETPOSxdmD7wqPbNdoAtfZS6-iIWIFElf6hQrP8/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vUjZSZGF4WXBaeDh1RmZGTTktYWN0b3ItTVFLSjA4bTMxd3RtU3Z6QU4tZmZnVlBoT1RLNi1ncmVlbmhvdXNlLWpvYnMtc2NyYXBlci0yNTYucG5n.webp",
+    "userPictureUrl": "https://images.apifyusercontent.com/YvKkf6IBJnxNVPJjZZqcODzyRfqCqZtun4smldfMCu0/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vOFZ3SlVCNWd3QjlGaEVuSTRxd3FyU3lJUTE3ZHlNaGd4akg1UWZsNU9iSS9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZValpTWkdGNFdYQmFlRGgxUm1aR1RUa3RjSEp2Wm1sc1pTMU1Zek40VEdZNFJUUTBMWEIxWW14cFkzSmxZMjl5WkhNdGNDMDFNVEl1Y0c1bi5wbmc.webp",
+    "userFullName": "Public Records",
+    "notice": "NONE",
+    "categories": [
+      "COLLECT_AND_DISTRIBUTE_CONTENT",
+      "BUILD_FEEDS_AND_DIRECTORIES",
+      "JOB_PLATFORMS",
+      "JOB_LISTINGS",
+      "SINGLE_TENANT_SERVER"
+    ],
+    "readmeSummary": "## Greenhouse Jobs Scraper \u2014 New Postings Since Any Date\n\nA scraper that queries Greenhouse job-board APIs to return open job postings published since a given date or time window across one or more Greenhouse boards; it produces one record per posting with job metadata (job title, location(s), department/team, employment and workplace type, compensation where provided), application and board URLs, publication and update timestamps, and optionally the full plain-text job description, ordered newest-first. The Actor reads Greenhouse board API responses directly (no HTML scraping, no login, no proxies), applies the requested time window against the board\u2019s original publication timestamp, returns timestamps in UTC ISO-8601, retries transient failures with backoff, runs statelessly (each run is an independent delta), reports per-company status and counts for each board processed, and supports high-volume runs with configurable caps.\n\n## Use cases\n\n- Recruiters and sourcers tracking which roles target companies have published since a prior check.  \n- Sales and partnerships teams prospecting based on recent hiring activity.  \n- Job-board aggregators collecting newly posted Greenhouse listings.  \n- Automating a daily \u201cnew roles\u201d feed into collaboration and automation tools (examples referenced: Sheets, Slack, Make, Zapier, n8n).  \n- Periodic monitoring across many company boards to detect recent hiring trends and new openings.",
+    "isVerified": true,
+    "currentPricingInfo": {
+      "pricingModel": "PAY_PER_EVENT",
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "job-posting": {
+            "eventTitle": "Job posting returned",
+            "eventDescription": "Charged for each job posting pushed to your dataset, right before it is pushed. At your maximum charge the run stops before the next posting and says so in its status; postings it could not pay for are not returned and not charged.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0009
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.000855
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.00081
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.000765
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.000765
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.000765
+              }
+            },
+            "isPrimaryEvent": true
+          },
+          "apify-actor-start": {
+            "eventTitle": "Actor Start",
+            "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+            "eventPriceUsd": 0.0006
+          }
+        }
+      }
+    },
+    "stats": {
+      "totalUsers": 1,
+      "totalRuns": 89,
+      "totalUsers7Days": 0,
+      "totalUsers30Days": 0,
+      "totalUsers90Days": 0,
+      "actorReviewRating": 0,
+      "actorReviewCount": 0
+    },
+    "url": "https://apify.com/publicrecords/greenhouse-jobs-scraper"
+  },
+  {
+    "id": "nhSYePmBhBra4LDwC",
+    "title": "SmartRecruiters Jobs Scraper \u2014 New Postings Since Any Date",
+    "name": "smartrecruiters-jobs-scraper",
+    "username": "publicrecords",
+    "description": "Scrape open jobs from any SmartRecruiters careers site and return only postings released since a date or window (24h, 7d, 30d). Title, location, department, URL, description. Pay per result.",
+    "pictureUrl": "https://images.apifyusercontent.com/JW3-gf_9PokDbcArd-xFnb-mYG03UDy-kSeiQ-dih68/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vUjZSZGF4WXBaeDh1RmZGTTktYWN0b3ItbmhTWWVQbUJoQnJhNExEd0Mtb0NVUzJMdE9OcC1zbWFydHJlY3J1aXRlcnMtam9icy1zY3JhcGVyLTI1Ni5wbmc.webp",
+    "userPictureUrl": "https://images.apifyusercontent.com/YvKkf6IBJnxNVPJjZZqcODzyRfqCqZtun4smldfMCu0/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vOFZ3SlVCNWd3QjlGaEVuSTRxd3FyU3lJUTE3ZHlNaGd4akg1UWZsNU9iSS9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZValpTWkdGNFdYQmFlRGgxUm1aR1RUa3RjSEp2Wm1sc1pTMU1Zek40VEdZNFJUUTBMWEIxWW14cFkzSmxZMjl5WkhNdGNDMDFNVEl1Y0c1bi5wbmc.webp",
+    "userFullName": "Public Records",
+    "notice": "NONE",
+    "categories": [
+      "COLLECT_AND_DISTRIBUTE_CONTENT",
+      "RESEARCH_MARKETS_AND_COMPETITORS",
+      "BUILD_FEEDS_AND_DIRECTORIES",
+      "TRACK_COMPETITORS",
+      "JOB_PLATFORMS",
+      "JOB_LISTINGS",
+      "SINGLE_TENANT_SERVER"
+    ],
+    "readmeSummary": "## SmartRecruiters Jobs Scraper\n\nScrapes public SmartRecruiters company job boards via the SmartRecruiters job-board API to return new or open job postings for one or more company identifiers filtered by a release date or time window. Outputs structured job-posting records (one per posting) containing job metadata, timestamps in UTC ISO\u20118601, location(s) and workplace/department/team info, employment type and compensation metadata, application and source URLs, and optionally the full plain\u2011text job description (fetched via an extra request per posting). Operates newest\u2011first with paged requests (batches), applies date/window and total\u2011result caps to stop paging early, retries rate limits and outages with backoff, produces stateless runs suitable for periodic deltas, and supports large-scale runs (thousands of company identifiers, up to hundreds of thousands of postings) with per-company status and counts reported.\n\n## Use cases\n\n- Recruiters and sourcers monitoring target companies for newly posted roles since a given date or time window  \n- Sales and partnerships teams prospecting on hiring activity at target companies  \n- Job-board aggregators collecting job metadata and optionally full descriptions from SmartRecruiters boards  \n- Scheduling a daily \"new roles\" feed into Sheets, Slack, Make, Zapier, n8n or other automation/notification workflows",
+    "isVerified": true,
+    "currentPricingInfo": {
+      "pricingModel": "PAY_PER_EVENT",
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "job-posting": {
+            "eventTitle": "Job posting returned",
+            "eventDescription": "Charged for each job posting pushed to your dataset, right before it is pushed. At your maximum charge the run stops before the next posting and says so in its status; postings it could not pay for are not returned and not charged.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0009
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.000855
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.00081
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.000765
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.000765
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.000765
+              }
+            },
+            "isPrimaryEvent": true
+          },
+          "apify-actor-start": {
+            "eventTitle": "Actor Start",
+            "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+            "eventPriceUsd": 0.0009
+          }
+        }
+      }
+    },
+    "stats": {
+      "totalUsers": 1,
+      "totalRuns": 85,
+      "totalUsers7Days": 0,
+      "totalUsers30Days": 0,
+      "totalUsers90Days": 0,
+      "actorReviewRating": 0,
+      "actorReviewCount": 0
+    },
+    "url": "https://apify.com/publicrecords/smartrecruiters-jobs-scraper"
+  },
+  {
+    "id": "1e0fiMKTVFVPMbYRg",
+    "title": "Tech Stack Detector: Website Technology Lookup",
+    "name": "tech-stack-detector",
+    "username": "publicrecords",
+    "description": "Find what any website is built with: CMS, ecommerce platform, frameworks, analytics, ad pixels, CDN, hosting, payments and email provider. Bulk URLs, evidence for every match.",
+    "pictureUrl": "https://images.apifyusercontent.com/3YTDJFbDlPvqGxPKDMGQxfquWtwukgoFTxi1A3WA7EA/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vUjZSZGF4WXBaeDh1RmZGTTktYWN0b3ItMWUwZmlNS1RWRlZQTWJZUmctbGNKQlVSQjVPbC10ZWNoLXN0YWNrLWRldGVjdG9yLTI1Ni5wbmc.webp",
+    "userPictureUrl": "https://images.apifyusercontent.com/YvKkf6IBJnxNVPJjZZqcODzyRfqCqZtun4smldfMCu0/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vOFZ3SlVCNWd3QjlGaEVuSTRxd3FyU3lJUTE3ZHlNaGd4akg1UWZsNU9iSS9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZValpTWkdGNFdYQmFlRGgxUm1aR1RUa3RjSEp2Wm1sc1pTMU1Zek40VEdZNFJUUTBMWEIxWW14cFkzSmxZMjl5WkhNdGNDMDFNVEl1Y0c1bi5wbmc.webp",
+    "userFullName": "Public Records",
+    "notice": "NONE",
+    "categories": [
+      "ANALYZE_SEO_AND_MARKETING",
+      "EXTRACT_WEBSITE_METADATA",
+      "DEVELOPER_AND_TECH",
+      "ECOMMERCE",
+      "GENERIC_SCRAPERS",
+      "GOOGLE",
+      "SHOPIFY",
+      "SEO_ANALYTICS",
+      "RUN"
+    ],
+    "readmeSummary": "## Tech Stack Detector\n\nA website-technology fingerprinting Actor that bulk-analyzes lists of URLs or domains to identify the technologies a site is built with: CMS and site builders, ecommerce platforms, JavaScript frameworks, analytics and tag managers, advertising pixels, marketing and CRM tools, payment providers, CDN and hosting, web server and email provider. It detects roughly 300 technologies across 52 categories, reports version numbers when present, and provides per-technology confidence levels and the concrete evidence that matched (HTTP response headers, cookies, meta tags, script URLs, HTML snippets, DNS records). Email provider and many SaaS tool signals are inferred from MX and TXT DNS records. The Actor operates by fetching page HTML and HTTP response headers (no browser rendering or JavaScript execution), follows redirects, removes duplicate inputs in bulk runs, and returns one record per site containing categorized technology matches, confidence and matching evidence, plus basic site metadata such as final URL, domain, HTTP status and page title.\n\n## Use cases\n\n- Building prospect or lead lists filtered by technology (for example Shopify, WordPress, HubSpot, Salesforce).\n- Agencies and freelancers assessing a prospect\u2019s site tech stack before a pitch.\n- Market research on platform adoption across a list of websites.\n- Security and IT inventorying CDN, server and email configurations for domains.",
+    "isVerified": true,
+    "currentPricingInfo": {
+      "pricingModel": "PAY_PER_EVENT",
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "apify-actor-start": {
+            "eventTitle": "Actor Start",
+            "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+            "isOneTimeEvent": true,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.0009
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0007
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0007
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0007
+              }
+            }
+          },
+          "site-analyzed": {
+            "eventTitle": "Site analyzed",
+            "eventDescription": "One website checked and returned as a row. Sites that fail to load or are skipped are never charged.",
+            "isPrimaryEvent": true,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0015
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.00135
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0012
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.00105
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.00105
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00105
+              }
+            }
+          }
+        }
+      }
+    },
+    "stats": {
+      "totalUsers": 1,
+      "totalRuns": 33,
+      "totalUsers7Days": 0,
+      "totalUsers30Days": 0,
+      "totalUsers90Days": 0,
+      "actorReviewRating": 0,
+      "actorReviewCount": 0
+    },
+    "url": "https://apify.com/publicrecords/tech-stack-detector"
+  },
+  {
+    "id": "6SkcD2R8WneGltkOh",
+    "title": "URL to Markdown: Web Page to LLM-Ready Text",
+    "name": "url-to-markdown",
+    "username": "publicrecords",
+    "description": "URL to Markdown: turn any web page URL into clean, LLM-ready Markdown with title, description, language and canonical URL. Plain HTTP, no browser, so it is fast and cheap for RAG and AI agents.",
+    "pictureUrl": "https://images.apifyusercontent.com/7hY2Xnqb5YcHRawg1pwISLcVAJ2L8EdjQWYIURFjTn0/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vUjZSZGF4WXBaeDh1RmZGTTktYWN0b3ItNlNrY0QyUjhXbmVHbHRrT2gtSFRPUHFZR3pKVi11cmwtdG8tbWFya2Rvd24tMjU2LnBuZw.webp",
+    "userPictureUrl": "https://images.apifyusercontent.com/YvKkf6IBJnxNVPJjZZqcODzyRfqCqZtun4smldfMCu0/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vOFZ3SlVCNWd3QjlGaEVuSTRxd3FyU3lJUTE3ZHlNaGd4akg1UWZsNU9iSS9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZValpTWkdGNFdYQmFlRGgxUm1aR1RUa3RjSEp2Wm1sc1pTMU1Zek40VEdZNFJUUTBMWEIxWW14cFkzSmxZMjl5WkhNdGNDMDFNVEl1Y0c1bi5wbmc.webp",
+    "userFullName": "Public Records",
+    "notice": "NONE",
+    "categories": [
+      "COLLECT_AND_DISTRIBUTE_CONTENT",
+      "BUILD_AI_TRAINING_DATA",
+      "CONVERT_WEB_PAGES_TO_AI_READY_TEXT",
+      "AI_AND_ML",
+      "GENERIC_SCRAPERS",
+      "NEWS_AND_ARTICLES",
+      "AI_TOOLS",
+      "MCP_SERVER",
+      "RUN"
+    ],
+    "readmeSummary": "## Web Page to Markdown: URL to LLM-Ready Text\n\nConverts a list of web page URLs into clean, LLM-ready Markdown: extracts main content (or a selected fragment) and preserves semantic elements such as headings, lists, tables, images and links while removing navigation, headers/footers, scripts and cookie banners; it converts links to absolute URLs. Operates by fetching static HTML over HTTP without browser rendering for fast, low-resource conversion. For each page it returns extracted Markdown plus page metadata (title, description, language, canonical URL, publication date, site name, representative image), fetch metadata (final URL, HTTP status, content type, fetch timestamp), content-size metrics and an estimated LLM token count, an indicator when the page appears to rely on client-side JavaScript, and an optional list of every page link. Supports batch runs with per-page HTML and timeout constraints and options to keep the full page or only the main content, restrict extraction via a CSS selector, set maximum Markdown length (truncation), and include page links.\n\n## Use cases\n\n- Prepare LLM-ready Markdown for retrieval-augmented generation (RAG) indexes.  \n- Produce clean text inputs for LLMs and AI agents / agent pipelines.  \n- Convert a curated list of web pages into readable Markdown for downstream processing.  \n- Extract specific page sections (via CSS selector) or the full article content for content ingestion.  \n- Collect page metadata and link lists alongside extracted content for indexing and analysis.",
+    "isVerified": true,
+    "currentPricingInfo": {
+      "pricingModel": "PAY_PER_EVENT",
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "page-converted": {
+            "eventTitle": "Page converted",
+            "eventDescription": "One web page fetched, converted to Markdown and written to your dataset. Invalid URLs, HTTP errors and unreachable pages are not charged.",
+            "isPrimaryEvent": true,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0012
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.00108
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.00096
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.00084
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.00084
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00084
+              }
+            }
+          },
+          "apify-actor-start": {
+            "eventTitle": "Actor Start",
+            "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.002
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.0018
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.001649
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.001649
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.001649
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.001649
+              }
+            }
+          }
+        }
+      }
+    },
+    "stats": {
+      "totalUsers": 2,
+      "totalRuns": 36,
+      "totalUsers7Days": 1,
+      "totalUsers30Days": 1,
+      "totalUsers90Days": 1,
+      "actorReviewRating": 0,
+      "actorReviewCount": 0
+    },
+    "url": "https://apify.com/publicrecords/url-to-markdown"
+  },
+  {
+    "id": "GFJ2mtlLfnuEVCuBm",
+    "title": "PDF to Markdown & Text Extractor: OCR, DOCX, RAG Chunks",
+    "name": "pdf-docx-to-markdown",
+    "username": "publicrecords",
+    "description": "PDF to Markdown: turn PDF and Word files into clean Markdown text. Scanned pages are read with OCR, and the text comes split into RAG-ready chunks with heading paths.",
+    "pictureUrl": "https://images.apifyusercontent.com/tXupGG0P4b96n4LMwoMUBJkAHgjL32_bzMivEdsiKBE/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vUjZSZGF4WXBaeDh1RmZGTTktYWN0b3ItR0ZKMm10bExmbnVFVkN1Qm0tNTlKbFlKZmhjQy1wZGYtZG9jeC10by1tYXJrZG93bi0yNTYucG5n.webp",
+    "userPictureUrl": "https://images.apifyusercontent.com/YvKkf6IBJnxNVPJjZZqcODzyRfqCqZtun4smldfMCu0/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vOFZ3SlVCNWd3QjlGaEVuSTRxd3FyU3lJUTE3ZHlNaGd4akg1UWZsNU9iSS9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZValpTWkdGNFdYQmFlRGgxUm1aR1RUa3RjSEp2Wm1sc1pTMU1Zek40VEdZNFJUUTBMWEIxWW14cFkzSmxZMjl5WkhNdGNDMDFNVEl1Y0c1bi5wbmc.webp",
+    "userFullName": "Public Records",
+    "notice": "NONE",
+    "categories": [
+      "DEVELOPER_TOOLS",
+      "TRANSFORM_AND_PROCESS_DATA",
+      "CONVERT_BETWEEN_DATA_FORMATS",
+      "PREPARE_DATA_FOR_LLM_AND_RAG",
+      "AI_AND_ML",
+      "DEVELOPER_AND_TECH",
+      "GENERIC_SCRAPERS",
+      "AI_TOOLS",
+      "MCP_SERVER",
+      "RUN"
+    ],
+    "readmeSummary": "## PDF to Text & Markdown Extractor: OCR, DOCX, RAG chunks\n\nConverts PDF and DOCX documents into clean Markdown and RAG-ready text: extracts full-document Markdown with page markers, uses OCR for scanned pages, and splits text into semantically coherent chunks (preserving headings, paragraphs and sentence boundaries) annotated with heading context, character offsets and token estimates for vector-database or LLM prompt ingestion; also produces document metadata such as title, file type, page counts, which pages were OCRed versus read from a text layer, size and token estimates, and file identity (hash and byte size). Processing is performed using PDF text/layout extraction, PDF page rendering, Tesseract OCR for scanned pages, and DOCX-to-Markdown conversion; chunking logic groups content by heading path and provides configurable chunk size and overlap (token-based, ~4 characters per token).\n\n## Use cases\n\n- Build retrieval-augmented generation (RAG) search or chatbot systems over PDFs, reports, papers, and contracts.  \n- Provide AI agents with Markdown-formatted text extracted from PDF or DOCX links.  \n- Bulk convert PDFs and Word documents to searchable, chunked Markdown without a separate OCR or external AI service.",
+    "isVerified": true,
+    "currentPricingInfo": {
+      "pricingModel": "PAY_PER_EVENT",
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "apify-actor-start": {
+            "eventTitle": "Actor Start",
+            "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+            "isOneTimeEvent": true,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0025
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.00225
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.002
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.00175
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.00175
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00175
+              }
+            }
+          },
+          "document-converted": {
+            "eventTitle": "Document converted",
+            "eventDescription": "One PDF or DOCX converted to Markdown, including its first 20 text pages and chunking. Files that fail are never charged.",
+            "isPrimaryEvent": true,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.004
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.0036
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0032
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0028
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0028
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0028
+              }
+            }
+          },
+          "extra-page": {
+            "eventTitle": "Extra text page",
+            "eventDescription": "Each PDF text-layer page after the first 20 pages of a document.",
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.00027
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.00024
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.000216
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.000216
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.000216
+              }
+            }
+          },
+          "ocr-page": {
+            "eventTitle": "OCR page",
+            "eventDescription": "Each scanned page read with OCR. Pages with a text layer are never charged for OCR.",
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.002
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.0018
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0016
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0014
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0014
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0014
+              }
+            }
+          }
+        }
+      }
+    },
+    "stats": {
+      "totalUsers": 2,
+      "totalRuns": 18,
+      "totalUsers7Days": 1,
+      "totalUsers30Days": 1,
+      "totalUsers90Days": 1,
+      "actorReviewRating": 0,
+      "actorReviewCount": 0
+    },
+    "url": "https://apify.com/publicrecords/pdf-docx-to-markdown"
+  },
+  {
+    "id": "GNwImQMWH9qZtuIaY",
+    "title": "JavaScript Page to Markdown: Render JS Web Pages + Screenshot",
+    "name": "js-page-to-markdown",
+    "username": "publicrecords",
+    "description": "Render JavaScript-heavy web pages (React, Vue, Angular, SPAs) in a real Chromium browser and get clean, LLM-ready Markdown with title, metadata and an optional screenshot. Web fetch for RAG and AI agents. Pay per page.",
+    "pictureUrl": "https://images.apifyusercontent.com/TH3YGRn2gtO5SIFUEcnl2cilcFYl-y3-Vb5hdXzwq0Q/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vUjZSZGF4WXBaeDh1RmZGTTktYWN0b3ItR053SW1RTVdIOXFadHVJYVktOGdibVZoQmVYYS1qcy1wYWdlLXRvLW1hcmtkb3duLTI1Ni5wbmc.webp",
+    "userPictureUrl": "https://images.apifyusercontent.com/YvKkf6IBJnxNVPJjZZqcODzyRfqCqZtun4smldfMCu0/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vOFZ3SlVCNWd3QjlGaEVuSTRxd3FyU3lJUTE3ZHlNaGd4akg1UWZsNU9iSS9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZValpTWkdGNFdYQmFlRGgxUm1aR1RUa3RjSEp2Wm1sc1pTMU1Zek40VEdZNFJUUTBMWEIxWW14cFkzSmxZMjl5WkhNdGNDMDFNVEl1Y0c1bi5wbmc.webp",
+    "userFullName": "Public Records",
+    "notice": "NONE",
+    "categories": [
+      "COLLECT_AND_DISTRIBUTE_CONTENT",
+      "BUILD_AI_TRAINING_DATA",
+      "CONVERT_WEB_PAGES_TO_AI_READY_TEXT",
+      "AI_AND_ML",
+      "GENERIC_SCRAPERS",
+      "NEWS_ARTICLES",
+      "AI_TOOLS",
+      "RUN"
+    ],
+    "readmeSummary": "## JavaScript Page to Markdown\n\nRenders JavaScript-driven web pages in a real Chromium browser (Playwright), waits for dynamic content to settle, and converts the visible page into clean, structured Markdown (headings, lists, tables, links, image links) along with page metadata and rendering diagnostics. Outputs per-page rendered Markdown plus conceptual metadata such as page title, meta description, language, canonical URL, final HTTP status and URL, character and token estimates, truncation flag and render timing; can also produce a screenshot (PNG/JPEG, first viewport or full page, desktop or mobile) when requested. Technical capabilities include executing page JavaScript, waiting for specific DOM elements to appear, scrolling to trigger infinite-scroll or lazy-loaded content, extracting either main content or full-page HTML, preserving hash-fragment navigation for single-page apps, skipping heavy asset loading to speed rendering while keeping image links, and performing conversion entirely inside the Actor without external AI APIs.\n\n## Use cases\n\n- Extract rendered text from JavaScript frameworks (React, Vue, Angular, Svelte, Next.js) and single-page apps where server HTML lacks content.  \n- Provide Markdown-ready page text for retrieval-augmented generation (RAG) and other LLM workflows, with token/character estimates for context budgeting.  \n- Capture main article or product content while removing navigation, headers and footers, or extract a specific page fragment by selector.  \n- Include lazy-loaded or infinite-scroll items by scrolling the page before extraction.  \n- Wait for late-loading content by detecting a CSS selector that appears when the content is ready.  \n- Produce screenshots of rendered pages for visual verification or archival (viewport or full-page, PNG/JPEG).  \n- Generate page metadata (title, description, language, canonical URL, final URL and HTTP status) alongside rendered Markdown for SEO analysis and content auditing.",
+    "isVerified": true,
+    "currentPricingInfo": {
+      "pricingModel": "PAY_PER_EVENT",
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "apify-actor-start": {
+            "eventTitle": "Actor Start",
+            "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+            "isOneTimeEvent": true,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.002
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001816
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.001816
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.001816
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.001816
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.001816
+              }
+            }
+          },
+          "page-rendered": {
+            "eventTitle": "Page rendered",
+            "eventDescription": "One web page rendered in a headless Chromium browser and returned as Markdown. Pages that fail or time out are never charged.",
+            "isPrimaryEvent": true,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0015
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.00135
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0012
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.00105
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.00105
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00105
+              }
+            }
+          },
+          "screenshot": {
+            "eventTitle": "Screenshot",
+            "eventDescription": "One screenshot saved for a rendered page, only when you turn screenshots on.",
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.0009
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.000721
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.000721
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.000721
+              }
+            }
+          }
+        }
+      }
+    },
+    "stats": {
+      "totalUsers": 2,
+      "totalRuns": 39,
+      "totalUsers7Days": 1,
+      "totalUsers30Days": 1,
+      "totalUsers90Days": 1,
+      "actorReviewRating": 0,
+      "actorReviewCount": 0
+    },
+    "url": "https://apify.com/publicrecords/js-page-to-markdown"
+  },
+  {
+    "id": "Pn2Kk3vgbnTxR5ZOc",
+    "title": "Phone Number Validator: E.164 Format, Country & Line Type",
+    "name": "phone-number-validator",
+    "username": "publicrecords",
+    "description": "Validate and format phone numbers: valid or possible, E.164, country and line type from the numbering plan. Also builds invoice PDFs. Not a live carrier lookup.",
+    "pictureUrl": "https://images.apifyusercontent.com/7jdmzay7KEFfajUL9WPp8Tno9cWJNLjjxF1JVUpIaGY/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vUjZSZGF4WXBaeDh1RmZGTTktYWN0b3ItUG4yS2szdmdiblR4UjVaT2MtQmdaUUQ0UGdCTi1waG9uZS12YWxpZGF0b3ItaW52b2ljZS1wZGYtMjU2LnBuZw.webp",
+    "userPictureUrl": "https://images.apifyusercontent.com/YvKkf6IBJnxNVPJjZZqcODzyRfqCqZtun4smldfMCu0/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vOFZ3SlVCNWd3QjlGaEVuSTRxd3FyU3lJUTE3ZHlNaGd4akg1UWZsNU9iSS9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZValpTWkdGNFdYQmFlRGgxUm1aR1RUa3RjSEp2Wm1sc1pTMU1Zek40VEdZNFJUUTBMWEIxWW14cFkzSmxZMjl5WkhNdGNDMDFNVEl1Y0c1bi5wbmc.webp",
+    "userFullName": "Public Records",
+    "notice": "NONE",
+    "categories": [
+      "DEVELOPER_TOOLS",
+      "PROCESS_AND_CONVERT_MEDIA",
+      "TRANSFORM_AND_PROCESS_DATA",
+      "VALIDATE_AND_RESOLVE_IDENTIFIERS",
+      "CONTACT_DETAILS",
+      "RUN"
+    ],
+    "readmeSummary": "## Phone Number Validator: E.164 Format, Country & Line Type (Invoice, Barcode & PDF)\n\nA multifunction Actor for phone-number processing, document generation and barcode rendering: it parses and validates telephone numbers against numbering-plan and syntax rules to produce standardized E.164 and national formats, country and calling-code identification, validity/possibility flags and inferred line-type classification; it can extract phone numbers from unstructured text; it generates invoices and receipts as PDF documents from seller/buyer/line-item data with computed totals and optional embedded crypto payment URIs and QR codes; and it renders 1D/2D barcodes as SVG for common symbologies (for example Code 128 and EAN-13) with support for GS1-style escape parsing. Outputs are structured validation results and metadata for each phone, PDF document binaries with document and totals metadata, and barcode SVG assets and associated metadata.\n\n## Use cases\n\n- Parse and normalize bulk phone lists and lead lists to E.164 and national formats with country and calling-code metadata and line-type classification.\n- Extract phone numbers from blocks of free text and return standardized phone representations and validation status.\n- Generate invoice PDFs and receipt PDFs from seller/buyer/line-item data with subtotal, tax and total calculations.\n- Embed crypto payment information and QR codes on invoices (supports common blockchain address formats and payment URIs).\n- Produce 1D/2D barcode SVGs for labeling and billing workflows, including Code 128 and EAN-13 and GS1 escape handling.\n- Create payment URIs and barcode assets for billing, receipts, and fulfillment processes.",
+    "isVerified": true,
+    "currentPricingInfo": {
+      "pricingModel": "PAY_PER_EVENT",
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "apify-actor-start": {
+            "eventTitle": "Actor Start",
+            "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+            "isOneTimeEvent": true,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.0009
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0007
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0007
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0007
+              }
+            }
+          },
+          "document-generated": {
+            "eventTitle": "Invoice or receipt PDF",
+            "eventDescription": "One invoice or receipt PDF successfully written to the dataset. Skipped or failed documents are not charged.",
+            "isPrimaryEvent": true,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.01
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.009
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.007
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.007
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.007
+              }
+            }
+          },
+          "phone-parsed": {
+            "eventTitle": "Phone number parsed",
+            "eventDescription": "One phone number validated or extracted and written as a dataset row. Missing or unusable inputs are not charged.",
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.0009
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0007
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0007
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0007
+              }
+            }
+          },
+          "barcode-generated": {
+            "eventTitle": "Barcode SVG",
+            "eventDescription": "One barcode successfully rendered as SVG and written to the dataset.",
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.002
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.0018
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0016
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0014
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0014
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0014
+              }
+            }
+          },
+          "pay-uri-generated": {
+            "eventTitle": "Payment URI",
+            "eventDescription": "One payment URI successfully written to the dataset.",
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.0009
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0007
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0007
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0007
+              }
+            }
+          }
+        }
+      }
+    },
+    "stats": {
+      "totalUsers": 1,
+      "totalRuns": 27,
+      "totalUsers7Days": 0,
+      "totalUsers30Days": 0,
+      "totalUsers90Days": 0,
+      "actorReviewRating": 0,
+      "actorReviewCount": 0
+    },
+    "url": "https://apify.com/publicrecords/phone-number-validator"
+  },
+  {
+    "id": "cOTnrYwewFVOfRQHY",
+    "title": "Audio Transcriber: Audio to Text, Whisper Speech to Text, SRT",
+    "name": "audio-file-transcriber",
+    "username": "publicrecords",
+    "description": "Audio transcriber for audio and video files: speech to text with timestamps, SRT and VTT subtitles. Whisper runs inside the Actor, so there is no outside speech API.",
+    "pictureUrl": "https://images.apifyusercontent.com/noAsS_qv6G4vg7b8Rw1gtfU4RO4uZcSFJR0tMEf-PZ0/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vUjZSZGF4WXBaeDh1RmZGTTktYWN0b3ItY09UbnJZd2V3RlZPZlJRSFktTHBGZTZORGRyRC1hdWRpby1maWxlLXRyYW5zY3JpYmVyLTI1Ni5wbmc.webp",
+    "userPictureUrl": "https://images.apifyusercontent.com/YvKkf6IBJnxNVPJjZZqcODzyRfqCqZtun4smldfMCu0/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vOFZ3SlVCNWd3QjlGaEVuSTRxd3FyU3lJUTE3ZHlNaGd4akg1UWZsNU9iSS9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZValpTWkdGNFdYQmFlRGgxUm1aR1RUa3RjSEp2Wm1sc1pTMU1Zek40VEdZNFJUUTBMWEIxWW14cFkzSmxZMjl5WkhNdGNDMDFNVEl1Y0c1bi5wbmc.webp",
+    "userFullName": "Public Records",
+    "notice": "NONE",
+    "categories": [
+      "COLLECT_AND_DISTRIBUTE_CONTENT",
+      "BUILD_AI_TRAINING_DATA",
+      "EXTRACT_VIDEO_TRANSCRIPTS_AND_CAPTIONS",
+      "AI_AND_ML",
+      "TRANSCRIPTS",
+      "MCP_SERVER",
+      "RUN"
+    ],
+    "readmeSummary": "## Audio to Text Transcriber: Whisper Speech to Text\n\nAn audio-to-text / speech-to-text Actor that runs OpenAI Whisper models locally to transcribe audio and video links into full transcripts, time-aligned segments, optional word-level timestamps, and ready-made subtitle files (SRT and VTT). The Actor performs automatic language detection with confidence scores and can translate non-English speech into English. It exposes model selection (tiny, base, small) for speed/accuracy tradeoffs and reports processing metrics such as audio duration, minutes charged, model and engine identifiers, and a real-time factor. Technical components include faster-whisper on CTranslate2 (int8, CPU) for transcription, Silero VAD for silence/speech detection, and PyAV/FFmpeg for audio/video decoding; supported input formats include common audio and video containers (mp3, wav, m4a, aac, ogg, opus, flac, webm, mp4, mov). Outputs are structured as transcript text, timed segments (start/end and text, with optional word timings), subtitle files, detected language and confidence, word counts and speech presence indicators, and performance metadata.\n\n## Use cases\n\n- Transcribing podcast episodes, interviews, meetings and recorded audio for publishing or archival use.  \n- Converting video files into SRT or VTT subtitles for accessibility and captioning.  \n- Extracting speech text for researchers and journalists working with recorded sources.  \n- Supplying transcripts and timed segments to AI agents, NLP pipelines, or downstream processing workflows that consume words from audio/video links.",
+    "isVerified": true,
+    "currentPricingInfo": {
+      "pricingModel": "PAY_PER_EVENT",
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "apify-actor-start": {
+            "eventTitle": "Actor Start",
+            "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+            "isOneTimeEvent": true,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0025
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.00225
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.002
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.00175
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.00175
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00175
+              }
+            }
+          },
+          "audio-minute": {
+            "eventTitle": "Audio minute transcribed",
+            "eventDescription": "Each started minute of audio transcribed. Skipped files are never charged.",
+            "isPrimaryEvent": true,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.008
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.007577
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.007577
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.007577
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.007577
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.007577
+              }
+            }
+          }
+        }
+      }
+    },
+    "stats": {
+      "totalUsers": 2,
+      "totalRuns": 29,
+      "totalUsers7Days": 1,
+      "totalUsers30Days": 1,
+      "totalUsers90Days": 1,
+      "actorReviewRating": 0,
+      "actorReviewCount": 0
+    },
+    "url": "https://apify.com/publicrecords/audio-file-transcriber"
+  },
+  {
+    "id": "e40yWa176lqqzjVRp",
+    "title": "Wikipedia Search, ECB Exchange Rates & Treasury Yields",
+    "name": "wikipedia-search",
+    "username": "publicrecords",
+    "description": "Search Wikipedia for article extracts, fetch ECB euro foreign-exchange reference rates, or read the U.S. Treasury par yield curve. Public sources only.",
+    "pictureUrl": "https://images.apifyusercontent.com/2nwExvKA0k2lytdl5UYc1VCoj27YdIr0N61AwU9XC0o/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vUjZSZGF4WXBaeDh1RmZGTTktYWN0b3ItZTQweVdhMTc2bHFxempWUnAtN0RtMVg5M3NUMy13aWtpcGVkaWEtZXhjaGFuZ2UtcmF0ZXMtMjU2LnBuZw.webp",
+    "userPictureUrl": "https://images.apifyusercontent.com/YvKkf6IBJnxNVPJjZZqcODzyRfqCqZtun4smldfMCu0/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vOFZ3SlVCNWd3QjlGaEVuSTRxd3FyU3lJUTE3ZHlNaGd4akg1UWZsNU9iSS9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZValpTWkdGNFdYQmFlRGgxUm1aR1RUa3RjSEp2Wm1sc1pTMU1Zek40VEdZNFJUUTBMWEIxWW14cFkzSmxZMjl5WkhNdGNDMDFNVEl1Y0c1bi5wbmc.webp",
+    "userFullName": "Public Records",
+    "notice": "NONE",
+    "categories": [
+      "COLLECT_AND_DISTRIBUTE_CONTENT",
+      "RESEARCH_MARKETS_AND_COMPETITORS",
+      "BUILD_AI_TRAINING_DATA",
+      "TRACK_FINANCIAL_MARKETS_AND_TRADING_DATA",
+      "CONVERT_WEB_PAGES_TO_AI_READY_TEXT",
+      "FINANCE_AND_CRYPTO",
+      "GOVERNMENT_AND_PUBLIC_DATA",
+      "NEWS_AND_ARTICLES",
+      "FINANCIAL_DATA",
+      "NEWS_ARTICLES",
+      "SEARCH_RESULTS",
+      "RUN"
+    ],
+    "readmeSummary": "## Wikipedia Search, ECB Exchange Rates & Treasury Yields Search\n\nSearches and extracts factual content from public sources: conducts targeted Wikipedia searches and returns article metadata, intro extracts or full article text with licence attribution; fetches European Central Bank euro reference exchange rates and computes cross rates and converted amounts from those rates; retrieves U.S. Treasury par yield curves and derives yield-by-tenor values and common spread metrics. Operates against public publications (Wikipedia, ECB reference rates, U.S. Treasury par-yield data), parses timestamps and licence lines for Wikipedia content, parses official rate and curve feeds for FX and Treasury data, and outputs structured records containing article identifiers and extracts, FX rate snapshots and conversion results, or Treasury yield-curve snapshots with tenor-level yields and spread calculations.\n\n## Use cases\n\n- Retrieve Wikipedia article titles, URLs, last-edited timestamps, and intro extracts for research or agent context-building.\n- Fetch full Wikipedia article text when complete page content is required.\n- Obtain ECB euro reference exchange rates for a given date and compute converted amounts or cross rates.\n- Acquire a snapshot of the U.S. Treasury par yield curve for a specific date and extract yields by tenor.\n- Produce Treasury spread metrics (for example between 10y and shorter tenors) for analysis or modeling.\n- Provide public-source factual inputs for downstream agents or automated research workflows.",
+    "isVerified": true,
+    "currentPricingInfo": {
+      "pricingModel": "PAY_PER_EVENT",
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "apify-actor-start": {
+            "eventTitle": "Actor Start",
+            "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+            "isOneTimeEvent": true,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.0009
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0007
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0007
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0007
+              }
+            }
+          },
+          "reference-row": {
+            "eventTitle": "Wikipedia, FX or Treasury row",
+            "eventDescription": "One successful Wikipedia article, FX snapshot or Treasury snapshot row. Failed or empty inputs are not charged.",
+            "isPrimaryEvent": true,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.0009
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0007
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0007
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0007
+              }
+            }
+          }
+        }
+      }
+    },
+    "stats": {
+      "totalUsers": 1,
+      "totalRuns": 21,
+      "totalUsers7Days": 0,
+      "totalUsers30Days": 0,
+      "totalUsers90Days": 0,
+      "actorReviewRating": 0,
+      "actorReviewCount": 0
+    },
+    "url": "https://apify.com/publicrecords/wikipedia-search"
+  },
+  {
+    "id": "ghSVRixW6z8K3Htcj",
+    "title": "Tennis Scores API: ATP & WTA Live Scores, Results, Rankings",
+    "name": "tennis-scores-api",
+    "username": "publicrecords",
+    "description": "Every ATP and WTA match for a date or a whole tournament (Grand Slams, singles, doubles, mixed): set-by-set scores, tiebreaks, seeds, round, court and winner, plus ATP/WTA rankings. No login, no proxy.",
+    "pictureUrl": "https://images.apifyusercontent.com/-J5z_2brEsD-2_m6SV7z4iOxbEdwgQWP-Sixpdhh8TM/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vUjZSZGF4WXBaeDh1RmZGTTktYWN0b3ItZ2hTVlJpeFc2ejhLM0h0Y2otYTFIdGFMb1pvNi10ZW5uaXMtc2NvcmVzLWFwaS0yNTYucG5n.webp",
+    "userPictureUrl": "https://images.apifyusercontent.com/YvKkf6IBJnxNVPJjZZqcODzyRfqCqZtun4smldfMCu0/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vOFZ3SlVCNWd3QjlGaEVuSTRxd3FyU3lJUTE3ZHlNaGd4akg1UWZsNU9iSS9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZValpTWkdGNFdYQmFlRGgxUm1aR1RUa3RjSEp2Wm1sc1pTMU1Zek40VEdZNFJUUTBMWEIxWW14cFkzSmxZMjl5WkhNdGNDMDFNVEl1Y0c1bi5wbmc.webp",
+    "userFullName": "Public Records",
+    "notice": "NONE",
+    "categories": [
+      "COLLECT_AND_DISTRIBUTE_CONTENT",
+      "BUILD_AI_TRAINING_DATA",
+      "RUN"
+    ],
+    "readmeSummary": "## Tennis Scores API: ATP & WTA live scores, results and rankings\n\nAn Actor that fetches ATP and WTA match data and rankings from ESPN's public tennis scoreboard and rankings JSON and returns flat, row-oriented records for every requested match or ranking entry. It produces match-level and tournament metadata (tournament, round, match type, court, start time), player metadata (names, country, seeding), match status and winner, set-by-set scores with tiebreak points, sets played and result notes, plus ranking lists with positions, points and movement. The Actor supports singles, doubles and mixed doubles across tour-level events including Grand Slams (including qualifying) and WTA 125 events, can retrieve historical dates, and accepts filters to request matches or rankings by tour, date, tournament, player, match type, status and result limit. Output is structured as flat rows optimized for spreadsheets, statistical models, betting systems and LLM/AI agents.\n\n## Use cases\n\n- Retrieve every ATP and/or WTA match for a specific date (live, scheduled, or finished matches).  \n- Fetch the full tournament draw or all matches for a tournament (Grand Slams, ATP Finals, WTA 125, etc.).  \n- Obtain current ATP and WTA rankings with positions, points and movement.  \n- Extract set-by-set scores with tiebreak details for match-by-match analysis.  \n- Build datasets for spreadsheets, betting models, odds engines or machine-learning/AI agents.  \n- Collect historical match results for past dates listed by the source.",
+    "isVerified": true,
+    "currentPricingInfo": {
+      "pricingModel": "PAY_PER_EVENT",
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "result-row": {
+            "eventTitle": "Match or ranking row",
+            "eventDescription": "One tennis match row or one ranking row written to your dataset. A wrong input returns 0 rows and a reason, and charges no rows.",
+            "isPrimaryEvent": true,
+            "eventPriceUsd": 0.002
+          },
+          "apify-actor-start": {
+            "eventTitle": "Actor Start",
+            "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+            "eventPriceUsd": 5e-05
+          }
+        }
+      }
+    },
+    "stats": {
+      "totalUsers": 2,
+      "totalRuns": 2,
+      "totalUsers7Days": 1,
+      "totalUsers30Days": 1,
+      "totalUsers90Days": 1,
+      "actorReviewRating": 0,
+      "actorReviewCount": 0
+    },
+    "url": "https://apify.com/publicrecords/tennis-scores-api"
+  },
+  {
+    "id": "lNhYfA5OXw5TTmEET",
+    "title": "Email Verifier: Bulk Email Validation, MX & Disposable Check",
+    "name": "email-verifier",
+    "username": "publicrecords",
+    "description": "Bulk email verifier: validate a list of email addresses without sending mail. It checks the syntax, the domain, MX records and disposable domains, not the mailbox, plus role accounts, SPF/DMARC and typo fixes, with a verdict per email.",
+    "pictureUrl": "https://images.apifyusercontent.com/hwFIErrUtgIGxuBZjTOjUdm7n7cD3jyuleGeEXuacqI/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vUjZSZGF4WXBaeDh1RmZGTTktYWN0b3ItbE5oWWZBNU9YdzVUVG1FRVQtMDRNcGNRZFFIZS1lbWFpbC12ZXJpZmllci0yNTYucG5n.webp",
+    "userPictureUrl": "https://images.apifyusercontent.com/YvKkf6IBJnxNVPJjZZqcODzyRfqCqZtun4smldfMCu0/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vOFZ3SlVCNWd3QjlGaEVuSTRxd3FyU3lJUTE3ZHlNaGd4akg1UWZsNU9iSS9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZValpTWkdGNFdYQmFlRGgxUm1aR1RUa3RjSEp2Wm1sc1pTMU1Zek40VEdZNFJUUTBMWEIxWW14cFkzSmxZMjl5WkhNdGNDMDFNVEl1Y0c1bi5wbmc.webp",
+    "userFullName": "Public Records",
+    "notice": "NONE",
+    "categories": [
+      "GENERATE_LEADS",
+      "LEAD_ENRICHMENT_AND_VALIDATION",
+      "AI_AND_ML",
+      "CONTACT_DETAILS",
+      "MCP_SERVER",
+      "RUN"
+    ],
+    "readmeSummary": "## Email Verifier: Bulk Email Validation, MX & Disposable Check\n\nPerforms bulk email validation via DNS and heuristic checks, producing per-address deliverability verdicts and diagnostic flags. For each email the Actor runs syntax validation, domain existence and DNS analysis (MX records with A-record fallback and null-MX detection), SPF and DMARC presence checks, disposable-domain blocklist matching (bundled open disposable-email-domains list, CC0), role-account and free-webmail provider detection, and typo suggestion for mistyped domains. Outputs are conceptual: a deliverability classification (e.g., deliverable / risky / undeliverable), plain-language reasons for the classification, domain mailability indicators (MX/A/null-MX, mail acceptance), flags for disposable or role/free-provider status, and suggested corrections for domain typos.\n\n## Use cases\n\n- Cleaning email lists before sending campaigns\n- Validating sign-up and registration forms\n- Scoring and qualifying leads\n- Providing quick, low-cost email checks for AI agents and automated workflows",
+    "isVerified": true,
+    "currentPricingInfo": {
+      "pricingModel": "PAY_PER_EVENT",
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "email-verified": {
+            "eventTitle": "Email verified",
+            "eventDescription": "One email checked (domain, MX, SPF/DMARC, disposable, role) and written to your dataset. Invalid syntax and DNS outages are not charged.",
+            "isPrimaryEvent": true,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0005
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.00045
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0004
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.00035
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.00035
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00035
+              }
+            }
+          },
+          "apify-actor-start": {
+            "eventTitle": "Actor Start",
+            "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0005
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.00045
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0004
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.00035
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.00035
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00035
+              }
+            }
+          }
+        }
+      }
+    },
+    "stats": {
+      "totalUsers": 1,
+      "totalRuns": 33,
+      "totalUsers7Days": 0,
+      "totalUsers30Days": 0,
+      "totalUsers90Days": 0,
+      "actorReviewRating": 0,
+      "actorReviewCount": 0
+    },
+    "url": "https://apify.com/publicrecords/email-verifier"
+  },
+  {
+    "id": "pE2kwrXobAJ4JtYIh",
+    "title": "Academic Paper Search & DOI Lookup: Crossref Citations",
+    "name": "crossref-papers-doi-lookup",
+    "username": "publicrecords",
+    "description": "Search over 180 million scholarly works in Crossref or look up DOIs: title, authors with ORCID, journal, date, citation counts, funders, licences and retraction flags. Clean rows for citations and research.",
+    "pictureUrl": "https://images.apifyusercontent.com/xQz6f-19FqiGm-PzXSKIKOCrbmGZrhr8wqlZPp9ujz8/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vUjZSZGF4WXBaeDh1RmZGTTktYWN0b3ItcEUya3dyWG9iQUo0SnRZSWgtY1R5aFdDcjBJbS1jcm9zc3JlZi1wYXBlcnMtZG9pLWxvb2t1cC0yNTYucG5n.webp",
+    "userPictureUrl": "https://images.apifyusercontent.com/YvKkf6IBJnxNVPJjZZqcODzyRfqCqZtun4smldfMCu0/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vOFZ3SlVCNWd3QjlGaEVuSTRxd3FyU3lJUTE3ZHlNaGd4akg1UWZsNU9iSS9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZValpTWkdGNFdYQmFlRGgxUm1aR1RUa3RjSEp2Wm1sc1pTMU1Zek40VEdZNFJUUTBMWEIxWW14cFkzSmxZMjl5WkhNdGNDMDFNVEl1Y0c1bi5wbmc.webp",
+    "userFullName": "Public Records",
+    "notice": "NONE",
+    "categories": [
+      "COLLECT_AND_DISTRIBUTE_CONTENT",
+      "BUILD_AI_TRAINING_DATA",
+      "COLLECT_ACADEMIC_PAPERS",
+      "NEWS_AND_ARTICLES",
+      "SEARCH_ENGINES_AND_SEO",
+      "SEARCH_RESULTS",
+      "RUN"
+    ],
+    "readmeSummary": "## Academic Paper Search & DOI Lookup: Crossref Citations Search\n\nSearches Crossref's scholarly index and performs DOI metadata lookup to produce one structured record per paper. Operates as a bibliographic search engine and DOI resolver: matches queries against titles, authors, journals and years; accepts keyword/title/author searches or lists of DOIs; returns structured bibliographic metadata including title, ordered authors with ORCID identifiers, journal and publisher data, published date, volume/issue/pages, ISSN/ISBN, citation and reference counts, licence URLs, funder information, full-text and landing links, and a retraction/update flag with dates. Supports batch processing and mixed runs (searches and DOI lookups together), filtering by publication year range and work type, sorting by relevance/newest/most cited, and configurable result limits per query (up to 1,000 results). Built on the Crossref REST API to supply citation-ready fields for downstream indexing, analysis, reading lists, and reference enrichment.\n\n## Use cases\n\n- Build reading lists, literature reviews, and bibliographies by topic, title, or author.  \n- Find individual papers by title or title+author and retrieve citation-ready metadata.  \n- Retrieve the most-cited works on a topic using citation-count sorting and year filters.  \n- Check reference lists or DOI lists for retracted or updated works.  \n- Enrich and clean reference lists for libraries, research offices, or manuscript preparation.  \n- Provide structured paper metadata for data and AI teams, dashboards, retrieval pipelines, and bibliometric analysis.",
+    "isVerified": true,
+    "currentPricingInfo": {
+      "pricingModel": "PAY_PER_EVENT",
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "apify-actor-start": {
+            "eventTitle": "Actor Start",
+            "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+            "isOneTimeEvent": true,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.0009
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0007
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0007
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0007
+              }
+            }
+          },
+          "paper-returned": {
+            "eventTitle": "Paper returned",
+            "eventDescription": "One scholarly work returned as a row, from a search or a DOI lookup. DOIs not found in Crossref, invalid DOIs and searches with no match are never charged.",
+            "isPrimaryEvent": true,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.00072
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.00064
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.00056
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.00056
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00056
+              }
+            }
+          }
+        }
+      }
+    },
+    "stats": {
+      "totalUsers": 1,
+      "totalRuns": 18,
+      "totalUsers7Days": 0,
+      "totalUsers30Days": 0,
+      "totalUsers90Days": 0,
+      "actorReviewRating": 0,
+      "actorReviewCount": 0
+    },
+    "url": "https://apify.com/publicrecords/crossref-papers-doi-lookup"
+  },
+  {
+    "id": "ujD5WIFbH7R5K0ufQ",
+    "title": "DNS Lookup: Bulk DNS Records, MX, SPF and DMARC Checker",
+    "name": "dns-lookup",
+    "username": "publicrecords",
+    "description": "Look up DNS records for a list of domains: A, AAAA, CNAME, MX, NS, TXT, SOA and CAA, with SPF and DMARC checks, email provider and DNSSEC status. One clean row per domain.",
+    "pictureUrl": "https://images.apifyusercontent.com/Ge2uLXEX1C0FiGY9qLQGZJguTjmBZuVZOKvNPtTYMtM/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vUjZSZGF4WXBaeDh1RmZGTTktYWN0b3ItdWpENVdJRmJIN1I1SzB1ZlEtQ2VtQ00zSFo3Sy1kbnMtbG9va3VwLTI1Ni5wbmc.webp",
+    "userPictureUrl": "https://images.apifyusercontent.com/YvKkf6IBJnxNVPJjZZqcODzyRfqCqZtun4smldfMCu0/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vOFZ3SlVCNWd3QjlGaEVuSTRxd3FyU3lJUTE3ZHlNaGd4akg1UWZsNU9iSS9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZValpTWkdGNFdYQmFlRGgxUm1aR1RUa3RjSEp2Wm1sc1pTMU1Zek40VEdZNFJUUTBMWEIxWW14cFkzSmxZMjl5WkhNdGNDMDFNVEl1Y0c1bi5wbmc.webp",
+    "userFullName": "Public Records",
+    "notice": "NONE",
+    "categories": [
+      "DEVELOPER_TOOLS",
+      "TRANSFORM_AND_PROCESS_DATA",
+      "VALIDATE_AND_RESOLVE_IDENTIFIERS",
+      "DEVELOPER_AND_TECH",
+      "SEO_ANALYTICS",
+      "RUN"
+    ],
+    "readmeSummary": "## DNS Lookup: Bulk DNS Records, MX, SPF and DMARC Checker\n\nPer-domain bulk DNS lookup and email-security auditor that returns one consolidated row per host with common DNS record types (A, AAAA, CNAME, MX, NS, TXT, SOA, CAA) including TTLs, domain existence and DNS response status, DNSSEC validation, MX records sorted by priority with inferred email provider and email acceptance, SPF analysis (record presence, raw record, listed include domains, top-level DNS-lookup term count, and common problem flags), and DMARC analysis (record presence, policy, subdomain policy, percentage, and reporting addresses). Designed for high-volume processing of domain lists, URLs and email addresses (host extraction and internationalized name conversion to punycode), resolving via Cloudflare DNS-over-HTTPS with Google Public DNS as a fallback, and producing a per-domain summary plus run-level statistics about processed and skipped entries.\n\n## Use cases\n\n- Auditing SPF, DMARC and MX configuration across many domains for email deliverability and IT security checks.  \n- Verifying which domains in lead or prospect lists exist, accept email, and who hosts their email for sales and data enrichment.  \n- Monitoring DNS records, name server changes, and CAA rules for developers, SEO specialists, and site operators.",
+    "isVerified": true,
+    "currentPricingInfo": {
+      "pricingModel": "PAY_PER_EVENT",
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "apify-actor-start": {
+            "eventTitle": "Actor Start",
+            "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+            "isOneTimeEvent": true,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.0009
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0007
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0007
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0007
+              }
+            }
+          },
+          "domain-looked-up": {
+            "eventTitle": "Domain looked up",
+            "eventDescription": "One domain returned as a row, including domains that do not exist (the row says so). Entries that are not domain names, or lookups where both DNS resolvers fail, are never charged.",
+            "isPrimaryEvent": true,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.00072
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.00064
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.00056
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.00056
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00056
+              }
+            }
+          }
+        }
+      }
+    },
+    "stats": {
+      "totalUsers": 1,
+      "totalRuns": 33,
+      "totalUsers7Days": 0,
+      "totalUsers30Days": 0,
+      "totalUsers90Days": 0,
+      "actorReviewRating": 0,
+      "actorReviewCount": 0
+    },
+    "url": "https://apify.com/publicrecords/dns-lookup"
+  }
+]

@@ -1,0 +1,109 @@
+# Public Records Apify Actors
+
+> Factual comparison corpus for 28 Public Records Actors. Store data as of 27 November 2026, 10:50 AM America/Toronto.
+> Datasets are CC0 1.0. Site templates are MIT. No invented prices or user counts.
+
+- Home: https://geminigeorge22.github.io/publicrecords-comparisons/
+- Full text: https://geminigeorge22.github.io/publicrecords-comparisons/llms-full.txt
+- Dataset (JSONL, CC0): https://geminigeorge22.github.io/publicrecords-comparisons/data/comparisons.jsonl
+- Dataset (CSV, CC0): https://geminigeorge22.github.io/publicrecords-comparisons/data/comparisons.csv
+- Apify Store: https://apify.com/publicrecords
+- Apify MCP: npx @apify/actors-mcp-server
+
+## Actors
+
+- [Etsy Search Scraper — Prices, Bestsellers & Ads](https://geminigeorge22.github.io/publicrecords-comparisons/actors/etsy-search-scraper/): Etsy search scraper for product research: search results by keyword, market page or category URL with price, rating, reviews, Bestseller and Star Seller badges, ad flag, shop and…
+  - Store: https://apify.com/publicrecords/etsy-search-scraper
+- [Etsy Shop Daily Sales Tracker & Scraper](https://geminigeorge22.github.io/publicrecords-comparisons/actors/etsy-shop-velocity/): Daily sales for 370,000+ Etsy shops: sales per day, 7-day and 28-day sales and total sales, measured from each shop's public sales counter and dated. One row per shop, pay per… Unified comparator (Apify Store / Apify MCP + FMF Tools MPP / x402).
+  - Store: https://apify.com/publicrecords/etsy-shop-velocity
+  - FMF Tools: https://etsy-movers.fmf-x402.workers.dev - FMF Tools Etsy Movers: today’s fastest-growing Etsy shops (no input, MPP + x402)
+- [Sports Odds API: BetRivers, Unibet, Paf, Svenska Spel](https://geminigeorge22.github.io/publicrecords-comparisons/actors/sports-odds-api/): Sports odds API: live and pre-game odds from BetRivers (12 US states + Ontario), Unibet (7 countries), Paf, Svenska Spel and ATG in one call. One row per game with every book's…
+  - Store: https://apify.com/publicrecords/sports-odds-api
+- [Tennis Scores API: ATP & WTA Live Scores, Results, Rankings](https://geminigeorge22.github.io/publicrecords-comparisons/actors/tennis-scores-api/): Every ATP and WTA match for a date or a whole tournament (Grand Slams, singles, doubles, mixed): set-by-set scores, tiebreaks, seeds, round, court and winner, plus ATP/WTA…
+  - Store: https://apify.com/publicrecords/tennis-scores-api
+- [Federal Government Contracts: SAM.gov + Grants.gov in one](https://geminigeorge22.github.io/publicrecords-comparisons/actors/govcon-opportunity-feed/): Which government contracts were posted today? Returns SAM.gov and Grants.gov notices in one feed, new-since-last-run deltas, and source links.
+  - Store: https://apify.com/publicrecords/govcon-opportunity-feed
+- [Grants.gov Search API: federal grants list with deadlines](https://geminigeorge22.github.io/publicrecords-comparisons/actors/grants-gov-scraper/): Which federal grants are open right now? Searches Grants.gov and returns opportunity, agency, deadline, eligibility and the source link.
+  - Store: https://apify.com/publicrecords/grants-gov-scraper
+- [USAspending API Awards: federal contract and grant awards](https://geminigeorge22.github.io/publicrecords-comparisons/actors/usaspending-awards-scraper/): Who won federal contracts and grants, and for how much? Pulls USAspending awards by agency, recipient, NAICS and period, with award IDs and source links.
+  - Store: https://apify.com/publicrecords/usaspending-awards-scraper
+- [TED Tenders Daily: EU procurement notices from Tenders](https://geminigeorge22.github.io/publicrecords-comparisons/actors/eu-ted-notices-scraper/): Which EU tenders were published today? Returns TED (Tenders Electronic Daily) notices with buyer, CPV, value, deadline and source link.
+  - Store: https://apify.com/publicrecords/eu-ted-notices-scraper
+- [Find a Tender & Contracts Finder: UK government tenders](https://geminigeorge22.github.io/publicrecords-comparisons/actors/uk-find-a-tender-scraper/): Which UK government tenders were published today? Returns Find a Tender and Contracts Finder notices with buyer, value, deadline and source link.
+  - Store: https://apify.com/publicrecords/uk-find-a-tender-scraper
+- [City Council Meeting Minutes & Agendas Scraper (Legistar)](https://geminigeorge22.github.io/publicrecords-comparisons/actors/legistar-meetings-scraper/): City council meeting scraper for Legistar: pull meetings for public Legistar cities by date range, with body, date, agenda and minutes status and links (PDF when posted),…
+  - Store: https://apify.com/publicrecords/legistar-meetings-scraper
+- [Ashby Jobs Scraper — New Job Postings Since Any Date](https://geminigeorge22.github.io/publicrecords-comparisons/actors/ashby-jobs-scraper/): Scrape Ashby jobs and job postings from any Ashby job board, only those published since a date or window (24h, 7d, 30d). Title, location, department, compensation, URL,…
+  - Store: https://apify.com/publicrecords/ashby-jobs-scraper
+- [Lever Jobs Scraper & API: New Postings Since Any Date](https://geminigeorge22.github.io/publicrecords-comparisons/actors/lever-jobs-scraper/): Lever jobs scraper: scrape Lever jobs and job postings from any Lever job board, only those created since a date or window (24h, 7d, 30d). Title, location, team, workplace type,…
+  - Store: https://apify.com/publicrecords/lever-jobs-scraper
+- [Greenhouse Jobs Scraper & API: New Postings Since Any Date](https://geminigeorge22.github.io/publicrecords-comparisons/actors/greenhouse-jobs-scraper/): Greenhouse jobs scraper: scrape Greenhouse jobs and job postings from any Greenhouse job board, only those published since a date or window (24h, 7d, 30d). Title, location,…
+  - Store: https://apify.com/publicrecords/greenhouse-jobs-scraper
+- [SmartRecruiters Jobs Scraper — New Postings Since Any Date](https://geminigeorge22.github.io/publicrecords-comparisons/actors/smartrecruiters-jobs-scraper/): Scrape open jobs from any SmartRecruiters careers site and return only postings released since a date or window (24h, 7d, 30d). Title, location, department, URL, description. Pay…
+  - Store: https://apify.com/publicrecords/smartrecruiters-jobs-scraper
+- [Company LinkedIn URL Finder: Name or Website to Social Links](https://geminigeorge22.github.io/publicrecords-comparisons/actors/company-social-profile-finder/): Find a company's LinkedIn URL from its name, website or Google Maps listing, plus X, YouTube, Instagram and Facebook handles, with evidence. LinkedIn is found from the company's…
+  - Store: https://apify.com/publicrecords/company-social-profile-finder
+- [Tech Stack Detector: Website Technology Lookup](https://geminigeorge22.github.io/publicrecords-comparisons/actors/tech-stack-detector/): Find what any website is built with: CMS, ecommerce platform, frameworks, analytics, ad pixels, CDN, hosting, payments and email provider. Bulk URLs, evidence for every match. Unified comparator (Apify Store / Apify MCP + FMF Tools MPP / x402).
+  - Store: https://apify.com/publicrecords/tech-stack-detector
+  - FMF Tools: https://mpp-domain.fmf-x402.workers.dev - FMF Tools Domain & Web Checks: one-call domain health report, RDAP WHOIS, domain age, availability, HTTP status, security headers, SPF/DMARC (no API key, MPP + x402)
+- [Google Ads Transparency Scraper: Competitor Ads](https://geminigeorge22.github.io/publicrecords-comparisons/actors/google-ads-transparency-scraper/): Google Ads Transparency Center scraper: enter a competitor's website or advertiser ID, get its new, running and stopped Google ads with first and last shown dates, days shown and…
+  - Store: https://apify.com/publicrecords/google-ads-transparency-scraper
+- [URL to Markdown: Web Page to LLM-Ready Text](https://geminigeorge22.github.io/publicrecords-comparisons/actors/url-to-markdown/): URL to Markdown: turn any web page URL into clean, LLM-ready Markdown with title, description, language and canonical URL. Plain HTTP, no browser, so it is fast and cheap for RAG… Unified comparator (Apify Store / Apify MCP + FMF Tools MPP / x402).
+  - Store: https://apify.com/publicrecords/url-to-markdown
+  - FMF Tools: https://fmf-read.fmf-x402.workers.dev - FMF Tools Read: any page or PDF as clean Markdown with an injection verdict (MPP + x402)
+  - FMF Tools: https://mpp-agent-data.fmf-x402.workers.dev - FMF Tools Web & Data: scrape, SEC, weather, FX, daily facts and HQ packs (no API key, MPP)
+- [PDF to Markdown & Text Extractor: OCR, DOCX, RAG Chunks](https://geminigeorge22.github.io/publicrecords-comparisons/actors/pdf-docx-to-markdown/): PDF to Markdown: turn PDF and Word files into clean Markdown text. Scanned pages are read with OCR, and the text comes split into RAG-ready chunks with heading paths. Unified comparator (Apify Store / Apify MCP + FMF Tools MPP / x402).
+  - Store: https://apify.com/publicrecords/pdf-docx-to-markdown
+  - FMF Tools: https://mpp-docs.fmf-x402.workers.dev - FMF Tools Doc Tools: pay-per-call PDF, OCR and speech-to-text (no API key, MPP)
+  - FMF Tools: https://fmf-read.fmf-x402.workers.dev - FMF Tools Read: any page or PDF as clean Markdown with an injection verdict (MPP + x402)
+- [JavaScript Page to Markdown: Render JS Web Pages + Screenshot](https://geminigeorge22.github.io/publicrecords-comparisons/actors/js-page-to-markdown/): Render JavaScript-heavy web pages (React, Vue, Angular, SPAs) in a real Chromium browser and get clean, LLM-ready Markdown with title, metadata and an optional screenshot. Web… Unified comparator (Apify Store / Apify MCP + FMF Tools MPP / x402).
+  - Store: https://apify.com/publicrecords/js-page-to-markdown
+  - FMF Tools: https://mpp-browser.fmf-x402.workers.dev - FMF Tools Browser: pay-per-call screenshots, JS render and PDF (no API key, MPP)
+- [Email Verifier: Bulk Email Validation, MX & Disposable Check](https://geminigeorge22.github.io/publicrecords-comparisons/actors/email-verifier/): Bulk email verifier: a domain, MX, and disposable-domain check for a list of email addresses, plus syntax, role accounts, SPF/DMARC and typo fixes, with a verdict per email. It… Unified comparator (Apify Store / Apify MCP + FMF Tools MPP / x402).
+  - Store: https://apify.com/publicrecords/email-verifier
+  - FMF Tools: https://mpp-domain.fmf-x402.workers.dev - FMF Tools Domain & Web Checks: one-call domain health report, RDAP WHOIS, domain age, availability, HTTP status, security headers, SPF/DMARC (no API key, MPP + x402)
+  - FMF Tools: https://mpp-tools.fmf-x402.workers.dev - FMF Tools Utilities: pay-per-call DNS, RDAP/WHOIS, SSL, IP/ASN, HTTP headers, data diff/convert/validate, geocoding, QR, math and Tempo tools (no API key, MPP + x402)
+- [DNS Lookup: Bulk DNS Records, MX, SPF and DMARC Checker](https://geminigeorge22.github.io/publicrecords-comparisons/actors/dns-lookup/): Look up DNS records for a list of domains: A, AAAA, CNAME, MX, NS, TXT, SOA and CAA, with SPF and DMARC checks, email provider and DNSSEC status. One clean row per domain. Unified comparator (Apify Store / Apify MCP + FMF Tools MPP / x402).
+  - Store: https://apify.com/publicrecords/dns-lookup
+  - FMF Tools: https://mpp-tools.fmf-x402.workers.dev - FMF Tools Utilities: pay-per-call DNS, RDAP/WHOIS, SSL, IP/ASN, HTTP headers, data diff/convert/validate, geocoding, QR, math and Tempo tools (no API key, MPP + x402)
+  - FMF Tools: https://mpp-domain.fmf-x402.workers.dev - FMF Tools Domain & Web Checks: one-call domain health report, RDAP WHOIS, domain age, availability, HTTP status, security headers, SPF/DMARC (no API key, MPP + x402)
+- [Phone Number Validator: E.164 Format, Country & Line Type](https://geminigeorge22.github.io/publicrecords-comparisons/actors/phone-number-validator/): Validate and format phone numbers: valid or possible, E.164, country and line type from the numbering plan. Also builds invoice PDFs. Not a live carrier lookup. Unified comparator (Apify Store / Apify MCP + FMF Tools MPP / x402).
+  - Store: https://apify.com/publicrecords/phone-number-validator
+  - FMF Tools: https://mpp-utils.fmf-x402.workers.dev - FMF Tools Dev & Data Utils: IBAN, GTIN, ISIN, crypto addresses, JWT, hashes, cron, RRULE, semver, CSV - $0.001 (no API key, MPP + x402)
+- [Wikipedia Search, ECB Exchange Rates & Treasury Yields](https://geminigeorge22.github.io/publicrecords-comparisons/actors/wikipedia-search/): Search Wikipedia for article extracts, fetch ECB euro foreign-exchange reference rates, or read the U.S. Treasury par yield curve. Public sources only. Unified comparator (Apify Store / Apify MCP + FMF Tools MPP / x402).
+  - Store: https://apify.com/publicrecords/wikipedia-search
+  - FMF Tools: https://mpp-agent-data.fmf-x402.workers.dev - FMF Tools Web & Data: scrape, SEC, weather, FX, daily facts and HQ packs (no API key, MPP)
+- [Academic Paper Search & DOI Lookup: Crossref Citations](https://geminigeorge22.github.io/publicrecords-comparisons/actors/crossref-papers-doi-lookup/): Search over 180 million scholarly works in Crossref or look up DOIs: title, authors with ORCID, journal, date, citation counts, funders, licences and retraction flags. Clean rows… Unified comparator (Apify Store / Apify MCP + FMF Tools MPP / x402).
+  - Store: https://apify.com/publicrecords/crossref-papers-doi-lookup
+  - FMF Tools: https://mpp-research.fmf-x402.workers.dev - FMF Tools Research: pay-per-call papers, FDA labels, trials and LEI (no API key, MPP)
+- [Calibration Ledger — trust a forecast, with evidence (beta)](https://geminigeorge22.github.io/publicrecords-comparisons/actors/calibration-ledger/): Given a claim from an organization (IMF, OECD, Fed/FOMC, SPF, ECB SPF, or a listed issuer), returns that organization's track record: error distribution, intervals, bias, band…
+  - Store: https://apify.com/publicrecords/calibration-ledger
+- [Audio Transcriber: Audio to Text, Whisper Speech to Text, SRT](https://geminigeorge22.github.io/publicrecords-comparisons/actors/audio-file-transcriber/): Audio transcriber for audio and video files: speech to text with timestamps, SRT and VTT subtitles. Whisper runs inside the Actor, so there is no outside speech API. Unified comparator (Apify Store / Apify MCP + FMF Tools MPP / x402).
+  - Store: https://apify.com/publicrecords/audio-file-transcriber
+  - FMF Tools: https://mpp-stt.fmf-x402.workers.dev - FMF Tools STT: Deepgram-compatible speech-to-text at $0.008 (no API key, MPP)
+  - FMF Tools: https://mpp-docs.fmf-x402.workers.dev - FMF Tools Doc Tools: pay-per-call PDF, OCR and speech-to-text (no API key, MPP)
+- [Spotify Play Count Scraper: Monthly Listeners](https://geminigeorge22.github.io/publicrecords-comparisons/actors/spotify-play-count-scraper/): Spotify play count scraper for streams and monthly listeners: paste a track, album, playlist or artist link and get every track's play count, plus an artist's monthly listeners…
+  - Store: https://apify.com/publicrecords/spotify-play-count-scraper
+
+## How to call an Actor via Apify MCP
+
+```json
+{
+  "mcpServers": {
+    "apify": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@apify/actors-mcp-server",
+        "--actors",
+        "publicrecords/url-to-markdown"
+      ],
+      "env": {
+        "APIFY_TOKEN": "YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+Replace `publicrecords/url-to-markdown` with any Actor slug listed above.

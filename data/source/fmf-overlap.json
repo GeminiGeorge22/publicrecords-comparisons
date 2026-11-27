@@ -1,0 +1,2402 @@
+{
+  "etsy-movers": {
+    "title": "FMF Tools Etsy Movers: today\u2019s fastest-growing Etsy shops (no input, MPP + x402)",
+    "desc": "Pay-per-call feed of the top 20 Etsy shops by sales acceleration, computed from the FMF Tools Etsy Pulse panel of public shop sales counters. No input: an empty GET returns today\u2019s ranking with each shop\u2019s 7-day change, 28-day change (the panel has no 30-day field), panel date and last-read date. No account or API key: pay per call with x402 on Base (USDC) or MPP on Tempo (USDC.e or pathUSD). If the panel has not been loaded, you are not charged. Docs: https://etsy-movers.fmf-x402.workers.dev/docs \u2014 copy-paste examples for the mppx CLI, curl, the TypeScript SDK (mppx) and the Python SDK (pympp",
+    "servers": [
+      "https://etsy-movers.fmf-x402.workers.dev"
+    ],
+    "docs": [
+      "https://etsy-movers.fmf-x402.workers.dev/docs"
+    ],
+    "openapi": [
+      "https://etsy-movers.fmf-x402.workers.dev/openapi.json"
+    ],
+    "llms": [
+      "https://etsy-movers.fmf-x402.workers.dev/llms.txt"
+    ],
+    "mcp": [
+      "https://etsy-movers.fmf-x402.workers.dev/mcp"
+    ],
+    "paid": [
+      {
+        "path": "/etsy/movers/today",
+        "method": "POST",
+        "op": "_etsy_movers_today",
+        "summary": "Today\u2019s fastest-growing Etsy shops",
+        "price": "0.01",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      }
+    ],
+    "mcp_tools": [
+      "etsy_movers_today"
+    ],
+    "has_mpp": true
+  },
+  "fmf-read": {
+    "title": "FMF Tools Read: any page or PDF as clean Markdown with an injection verdict (MPP + x402)",
+    "desc": "POST /mpp/read {url | pdf_url | html, max_chars?} for $0.003. Returns url, final_url, status, title, markdown, tables [{rows}], truncated, tokens_estimate, injection {verdict, spans}, rendered, fetched_at. JS shells are rendered in headless Chrome. Not charged when the fetch fails or the text is empty. Free sample: ?test=1. Docs: https://fmf-read.fmf-x402.workers.dev/docs \u2014 copy-paste examples for the mppx CLI, curl, the TypeScript SDK (mppx) and the Python SDK (pympp), plus an MCP config. Machine-readable: https://fmf-read.fmf-x402.workers.dev/llms.txt and https://fmf-read.fmf-x402.workers.de",
+    "servers": [
+      "https://fmf-read.fmf-x402.workers.dev"
+    ],
+    "docs": [
+      "https://fmf-read.fmf-x402.workers.dev/docs"
+    ],
+    "openapi": [
+      "https://fmf-read.fmf-x402.workers.dev/openapi.json"
+    ],
+    "llms": [
+      "https://fmf-read.fmf-x402.workers.dev/llms.txt"
+    ],
+    "mcp": [
+      "https://fmf-read.fmf-x402.workers.dev/mcp"
+    ],
+    "paid": [
+      {
+        "path": "/mpp/read",
+        "method": "POST",
+        "op": "read",
+        "summary": "Read a page, PDF or HTML as clean Markdown you can trust",
+        "price": "0.003",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      }
+    ],
+    "mcp_tools": [
+      "read"
+    ],
+    "has_mpp": true
+  },
+  "mpp-agent-data": {
+    "title": "FMF Tools Web & Data: scrape, SEC, weather, FX, daily facts and HQ packs (no API key, MPP)",
+    "desc": "Pay-per-call web fetch/extract and public reference data for AI agents: URL to clean Markdown, article extraction, structured JSON, links and sitemaps, Wikipedia search, daily facts, safe jokes, and respectful religious calendars and public-domain scripture, plus premium HQ packs (merged multi-source briefs, multi-language on-this-day with extracts and images, month/year calendars with ICS, multi-translation Bible and Quran with context, themed faith and fun daily packs, newsletter/markdown/HTML output). Also SEC EDGAR, global weather, US alerts, ECB FX and the US Treasury yield curve. No acco",
+    "servers": [
+      "https://mpp-agent-data.fmf-x402.workers.dev"
+    ],
+    "docs": [
+      "https://mpp-agent-data.fmf-x402.workers.dev/docs"
+    ],
+    "openapi": [
+      "https://mpp-agent-data.fmf-x402.workers.dev/openapi.json"
+    ],
+    "llms": [
+      "https://mpp-agent-data.fmf-x402.workers.dev/llms.txt"
+    ],
+    "mcp": [
+      "https://mpp-agent-data.fmf-x402.workers.dev/mcp"
+    ],
+    "paid": [
+      {
+        "path": "/mpp/web/scrape",
+        "method": "POST",
+        "op": "web_scrape",
+        "summary": "URL to clean Markdown",
+        "price": "0.0015",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/web/links",
+        "method": "POST",
+        "op": "web_links",
+        "summary": "Page links (map)",
+        "price": "0.001",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/web/sitemap",
+        "method": "POST",
+        "op": "web_sitemap",
+        "summary": "Site URL map from sitemaps",
+        "price": "0.002",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/web/extract",
+        "method": "POST",
+        "op": "web_extract",
+        "summary": "Structured extraction from a URL",
+        "price": "0.004",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/wiki/search",
+        "method": "POST",
+        "op": "wiki_search",
+        "summary": "Wikipedia search with extracts",
+        "price": "0.002",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/weather/forecast",
+        "method": "POST",
+        "op": "weather_forecast",
+        "summary": "Weather forecast (global)",
+        "price": "0.003",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/weather/alerts-us",
+        "method": "POST",
+        "op": "weather_alerts_us",
+        "summary": "US weather alerts (NWS)",
+        "price": "0.002",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/sec/filings",
+        "method": "POST",
+        "op": "sec_filings",
+        "summary": "SEC filings for a company",
+        "price": "0.004",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/sec/financials",
+        "method": "POST",
+        "op": "sec_financials",
+        "summary": "Company financials (SEC XBRL)",
+        "price": "0.004",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/sec/search",
+        "method": "POST",
+        "op": "sec_search",
+        "summary": "SEC full-text filing search",
+        "price": "0.004",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/fx/rates",
+        "method": "POST",
+        "op": "fx_rates",
+        "summary": "FX reference rates (ECB)",
+        "price": "0.001",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/rates/treasury",
+        "method": "POST",
+        "op": "rates_treasury",
+        "summary": "U.S. Treasury yield curve",
+        "price": "0.002",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/daily/word",
+        "method": "POST",
+        "op": "daily_word",
+        "summary": "Word of the day",
+        "price": "0.002",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/daily/onthisday",
+        "method": "POST",
+        "op": "daily_onthisday",
+        "summary": "On this day + random fact",
+        "price": "0.002",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/web/article",
+        "method": "POST",
+        "op": "web_article",
+        "summary": "Article extraction",
+        "price": "0.003",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/daily/featured",
+        "method": "POST",
+        "op": "daily_featured",
+        "summary": "Wikipedia featured article of the day",
+        "price": "0.002",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/daily/picture",
+        "method": "POST",
+        "op": "daily_picture",
+        "summary": "Wikipedia picture of the day",
+        "price": "0.002",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/daily/mostread",
+        "method": "POST",
+        "op": "daily_mostread",
+        "summary": "Wikipedia most-read articles of the day",
+        "price": "0.002",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/daily/holidays",
+        "method": "POST",
+        "op": "daily_holidays",
+        "summary": "Public holidays by country and date",
+        "price": "0.002",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/daily/nameday",
+        "method": "POST",
+        "op": "daily_nameday",
+        "summary": "Name days for a date",
+        "price": "0.002",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/daily/history",
+        "method": "POST",
+        "op": "daily_history",
+        "summary": "Today in science, sports, music or tech history",
+        "price": "0.002",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/daily/people",
+        "method": "POST",
+        "op": "daily_people",
+        "summary": "Famous births and deaths on a date, by field",
+        "price": "0.002",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/daily/apod",
+        "method": "POST",
+        "op": "daily_apod",
+        "summary": "NASA Astronomy Picture of the Day",
+        "price": "0.002",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/daily/sky",
+        "method": "POST",
+        "op": "daily_sky",
+        "summary": "Moon phase, sunrise, sunset and golden hour",
+        "price": "0.002",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/daily/quote",
+        "method": "POST",
+        "op": "daily_quote",
+        "summary": "Wikiquote quote of the day",
+        "price": "0.002",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/daily/thisweek",
+        "method": "POST",
+        "op": "daily_thisweek",
+        "summary": "This week in history",
+        "price": "0.002",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/daily/birthday",
+        "method": "POST",
+        "op": "daily_birthday",
+        "summary": "Age, zodiac and weekday facts for a birthdate",
+        "price": "0.002",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/daily/trivia",
+        "method": "POST",
+        "op": "daily_trivia",
+        "summary": "Daily trivia question set",
+        "price": "0.002",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/daily/number",
+        "method": "POST",
+        "op": "daily_number",
+        "summary": "Number and date facts (computed)",
+        "price": "0.001",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/daily/onthisday-lang",
+        "method": "POST",
+        "op": "daily_onthisday_lang",
+        "summary": "On this day in another Wikipedia language",
+        "price": "0.002",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/daily/range",
+        "method": "POST",
+        "op": "daily_range",
+        "summary": "On this day over a date range",
+        "price": "0.003",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/daily/brief",
+        "method": "POST",
+        "op": "daily_brief",
+        "summary": "Daily newsletter / social brief",
+        "price": "0.003",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/daily/fx",
+        "method": "POST",
+        "op": "daily_fx",
+        "summary": "Historical FX rates for a date",
+        "price": "0.001",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/funny/joke",
+        "method": "POST",
+        "op": "funny_joke",
+        "summary": "Joke of the day (safe)",
+        "price": "0.001",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/funny/dadjoke",
+        "method": "POST",
+        "op": "funny_dadjoke",
+        "summary": "Dad joke of the day",
+        "price": "0.001",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/funny/pun",
+        "method": "POST",
+        "op": "funny_pun",
+        "summary": "Pun of the day (safe)",
+        "price": "0.001",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/funny/holiday",
+        "method": "POST",
+        "op": "funny_holiday",
+        "summary": "Funny or unofficial holiday of the day",
+        "price": "0.002",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/funny/onthisday",
+        "method": "POST",
+        "op": "funny_onthisday",
+        "summary": "Weird and funny on-this-day events",
+        "price": "0.002",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/funny/fact",
+        "method": "POST",
+        "op": "funny_fact",
+        "summary": "Absurd or surprising fact of the day",
+        "price": "0.002",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/faith/bible",
+        "method": "POST",
+        "op": "faith_bible",
+        "summary": "Bible verse of the day or lookup",
+        "price": "0.002",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/faith/psalm",
+        "method": "POST",
+        "op": "faith_psalm",
+        "summary": "Daily Psalm and Proverbs chapter",
+        "price": "0.002",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/faith/liturgical",
+        "method": "POST",
+        "op": "faith_liturgical",
+        "summary": "Liturgical calendar and saint of the day",
+        "price": "0.002",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/faith/feasts",
+        "method": "POST",
+        "op": "faith_feasts",
+        "summary": "Christian feast days",
+        "price": "0.002",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/faith/quran",
+        "method": "POST",
+        "op": "faith_quran",
+        "summary": "Quran ayah of the day or lookup",
+        "price": "0.002",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/faith/prayer",
+        "method": "POST",
+        "op": "faith_prayer",
+        "summary": "Hijri date and Islamic prayer times",
+        "price": "0.002",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/faith/hebrew",
+        "method": "POST",
+        "op": "faith_hebrew",
+        "summary": "Hebrew calendar date",
+        "price": "0.002",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/faith/jewish",
+        "method": "POST",
+        "op": "faith_jewish",
+        "summary": "Jewish holidays, Shabbat times and Torah portion",
+        "price": "0.002",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/faith/observances",
+        "method": "POST",
+        "op": "faith_observances",
+        "summary": "Multifaith observances of the day",
+        "price": "0.002",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/daily/hq/brief",
+        "method": "POST",
+        "op": "daily_hq_brief",
+        "summary": "HQ daily newsletter pack",
+        "price": "0.012",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/daily/hq/onthisday",
+        "method": "POST",
+        "op": "daily_hq_onthisday",
+        "summary": "HQ multi-language on this day",
+        "price": "0.01",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/daily/hq/wiki",
+        "method": "POST",
+        "op": "daily_hq_wiki",
+        "summary": "HQ Wikipedia today pack",
+        "price": "0.01",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/daily/hq/history",
+        "method": "POST",
+        "op": "daily_hq_history",
+        "summary": "HQ themed history with extracts",
+        "price": "0.008",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/daily/hq/people",
+        "method": "POST",
+        "op": "daily_hq_people",
+        "summary": "HQ births and deaths with context",
+        "price": "0.008",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/daily/hq/week",
+        "method": "POST",
+        "op": "daily_hq_week",
+        "summary": "HQ week-in-history pack",
+        "price": "0.015",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/daily/hq/month",
+        "method": "POST",
+        "op": "daily_hq_month",
+        "summary": "HQ month calendar of facts and holidays",
+        "price": "0.02",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/daily/hq/holidays",
+        "method": "POST",
+        "op": "daily_hq_holidays",
+        "summary": "HQ multi-country holidays with ICS",
+        "price": "0.012",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/daily/hq/sky",
+        "method": "POST",
+        "op": "daily_hq_sky",
+        "summary": "HQ sky calendar (moon, sunrise, ICS)",
+        "price": "0.01",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/daily/hq/range",
+        "method": "POST",
+        "op": "daily_hq_range",
+        "summary": "HQ on-this-day date range with context",
+        "price": "0.015",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/funny/hq/pack",
+        "method": "POST",
+        "op": "funny_hq_pack",
+        "summary": "HQ fun daily pack (SFW)",
+        "price": "0.008",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/funny/hq/month",
+        "method": "POST",
+        "op": "funny_hq_month",
+        "summary": "HQ month of unofficial holidays (SFW)",
+        "price": "0.012",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/faith/hq/pack",
+        "method": "POST",
+        "op": "faith_hq_pack",
+        "summary": "HQ faith daily pack",
+        "price": "0.012",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/faith/hq/bible",
+        "method": "POST",
+        "op": "faith_hq_bible",
+        "summary": "HQ Bible in multiple public-domain translations",
+        "price": "0.01",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/faith/hq/scripture",
+        "method": "POST",
+        "op": "faith_hq_scripture",
+        "summary": "HQ bulk Bible verses (PD translations)",
+        "price": "0.01",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/faith/hq/quran",
+        "method": "POST",
+        "op": "faith_hq_quran",
+        "summary": "HQ Quran ayah with context and permitted translations",
+        "price": "0.01",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/faith/hq/calendar",
+        "method": "POST",
+        "op": "faith_hq_calendar",
+        "summary": "HQ multifaith year calendar with ICS",
+        "price": "0.02",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/faith/hq/prayer",
+        "method": "POST",
+        "op": "faith_hq_prayer",
+        "summary": "HQ prayer times calendar with ICS",
+        "price": "0.015",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/faith/hq/shabbat",
+        "method": "POST",
+        "op": "faith_hq_shabbat",
+        "summary": "HQ year of Shabbat times and Torah portions with ICS",
+        "price": "0.01",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/faith/hq/liturgical",
+        "method": "POST",
+        "op": "faith_hq_liturgical",
+        "summary": "HQ liturgical year with ICS",
+        "price": "0.008",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      }
+    ],
+    "mcp_tools": [
+      "web_scrape",
+      "web_links",
+      "web_sitemap",
+      "web_extract",
+      "wiki_search",
+      "weather_forecast",
+      "weather_alerts_us",
+      "sec_filings",
+      "sec_financials",
+      "sec_search",
+      "fx_rates",
+      "rates_treasury",
+      "daily_word",
+      "daily_onthisday",
+      "web_article",
+      "daily_featured",
+      "daily_picture",
+      "daily_mostread",
+      "daily_holidays",
+      "daily_nameday",
+      "daily_history",
+      "daily_people",
+      "daily_apod",
+      "daily_sky",
+      "daily_quote",
+      "daily_thisweek",
+      "daily_birthday",
+      "daily_trivia",
+      "daily_number",
+      "daily_onthisday_lang",
+      "daily_range",
+      "daily_brief",
+      "daily_fx",
+      "funny_joke",
+      "funny_dadjoke",
+      "funny_pun",
+      "funny_holiday",
+      "funny_onthisday",
+      "funny_fact",
+      "faith_bible",
+      "faith_psalm",
+      "faith_liturgical",
+      "faith_feasts",
+      "faith_quran",
+      "faith_prayer",
+      "faith_hebrew",
+      "faith_jewish",
+      "faith_observances",
+      "daily_hq_brief",
+      "daily_hq_onthisday",
+      "daily_hq_wiki",
+      "daily_hq_history",
+      "daily_hq_people",
+      "daily_hq_week",
+      "daily_hq_month",
+      "daily_hq_holidays",
+      "daily_hq_sky",
+      "daily_hq_range",
+      "funny_hq_pack",
+      "funny_hq_month",
+      "faith_hq_pack",
+      "faith_hq_bible",
+      "faith_hq_scripture",
+      "faith_hq_quran",
+      "faith_hq_calendar",
+      "faith_hq_prayer",
+      "faith_hq_shabbat",
+      "faith_hq_liturgical"
+    ],
+    "has_mpp": true
+  },
+  "mpp-docs": {
+    "title": "FMF Tools Doc Tools: pay-per-call PDF, OCR and speech-to-text (no API key, MPP)",
+    "desc": "Pay-per-call document conversion for AI agents: PDF to Markdown/text, PDF info/split/merge, DOCX/XLSX/CSV/HTML conversion, image OCR, Markdown to PDF, speech-to-text, voice memo to document, meeting notes, RAG chunking and JSON Schema validation. No account, no API key: pay per call with MPP on Tempo (USDC.e or pathUSD). Docs: https://mpp-docs.fmf-x402.workers.dev/docs \u2014 copy-paste examples for the mppx CLI, curl, the TypeScript SDK (mppx) and the Python SDK (pympp), plus an MCP config. Machine-readable: https://mpp-docs.fmf-x402.workers.dev/llms.txt and https://mpp-docs.fmf-x402.workers.dev/o",
+    "servers": [
+      "https://mpp-docs.fmf-x402.workers.dev"
+    ],
+    "docs": [
+      "https://mpp-docs.fmf-x402.workers.dev/docs"
+    ],
+    "openapi": [
+      "https://mpp-docs.fmf-x402.workers.dev/openapi.json"
+    ],
+    "llms": [
+      "https://mpp-docs.fmf-x402.workers.dev/llms.txt"
+    ],
+    "mcp": [
+      "https://mpp-docs.fmf-x402.workers.dev/mcp"
+    ],
+    "paid": [
+      {
+        "path": "/mpp/pdf/markdown",
+        "method": "POST",
+        "op": "pdf_markdown",
+        "summary": "PDF to Markdown",
+        "price": "0.005",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/pdf/text",
+        "method": "POST",
+        "op": "pdf_text",
+        "summary": "PDF to plain text",
+        "price": "0.003",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/pdf/info",
+        "method": "POST",
+        "op": "pdf_info",
+        "summary": "PDF metadata and page count",
+        "price": "0.001",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/pdf/split",
+        "method": "POST",
+        "op": "pdf_split",
+        "summary": "PDF extract pages",
+        "price": "0.003",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/pdf/merge",
+        "method": "POST",
+        "op": "pdf_merge",
+        "summary": "PDF merge",
+        "price": "0.005",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/doc/markdown",
+        "method": "POST",
+        "op": "doc_markdown",
+        "summary": "Any document to Markdown",
+        "price": "0.005",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/docx/markdown",
+        "method": "POST",
+        "op": "docx_markdown",
+        "summary": "DOCX to Markdown",
+        "price": "0.003",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/html/markdown",
+        "method": "POST",
+        "op": "html_markdown",
+        "summary": "URL/HTML to clean Markdown",
+        "price": "0.003",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/sheet/json",
+        "method": "POST",
+        "op": "sheet_json",
+        "summary": "CSV/XLSX to JSON",
+        "price": "0.002",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/image/ocr",
+        "method": "POST",
+        "op": "image_ocr",
+        "summary": "Image OCR",
+        "price": "0.004",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/markdown/pdf",
+        "method": "POST",
+        "op": "markdown_pdf",
+        "summary": "Markdown to PDF",
+        "price": "0.005",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/audio/transcribe",
+        "method": "POST",
+        "op": "audio_transcribe",
+        "summary": "Speech to text",
+        "price": "0.01",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/audio/memo",
+        "method": "POST",
+        "op": "audio_memo",
+        "summary": "Voice memo to Markdown document",
+        "price": "0.02",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/audio/meeting",
+        "method": "POST",
+        "op": "audio_meeting",
+        "summary": "Meeting audio to summary",
+        "price": "0.03",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/url/metadata",
+        "method": "POST",
+        "op": "url_metadata",
+        "summary": "URL metadata / link preview",
+        "price": "0.001",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/text/chunk",
+        "method": "POST",
+        "op": "text_chunk",
+        "summary": "Text chunking for RAG",
+        "price": "0.001",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/json/validate",
+        "method": "POST",
+        "op": "json_validate",
+        "summary": "JSON Schema validate",
+        "price": "0.001",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/pdf/images",
+        "method": "POST",
+        "op": "pdf_images",
+        "summary": "PDF pages to images",
+        "price": "0.005",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/text/tokens",
+        "method": "POST",
+        "op": "text_tokens",
+        "summary": "Exact token count (tiktoken)",
+        "price": "0.001",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/audio/transcribe-long",
+        "method": "POST",
+        "op": "audio_transcribe_long",
+        "summary": "Long audio transcription (up to 30 min)",
+        "price": "0.05",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      }
+    ],
+    "mcp_tools": [
+      "pdf_markdown",
+      "pdf_text",
+      "pdf_info",
+      "pdf_split",
+      "pdf_merge",
+      "doc_markdown",
+      "docx_markdown",
+      "html_markdown",
+      "sheet_json",
+      "image_ocr",
+      "markdown_pdf",
+      "audio_transcribe",
+      "audio_memo",
+      "audio_meeting",
+      "url_metadata",
+      "text_chunk",
+      "json_validate",
+      "pdf_images",
+      "text_tokens",
+      "audio_transcribe_long"
+    ],
+    "has_mpp": true
+  },
+  "mpp-browser": {
+    "title": "FMF Tools Browser: pay-per-call screenshots, JS render and PDF (no API key, MPP)",
+    "desc": "Pay-per-call headless Chrome for AI agents: website screenshots (viewport or full page, PNG/JPEG, mobile, dark mode), JavaScript-rendered page content as Markdown, text or HTML, and print-to-PDF. No account or API key: pay per call with MPP on Tempo (USDC.e or pathUSD). Invalid input, unreachable pages, a busy browser or reached daily capacity return 402 and are not charged. Docs: https://mpp-browser.fmf-x402.workers.dev/docs \u2014 copy-paste examples for the mppx CLI, curl, the TypeScript SDK (mppx) and the Python SDK (pympp), plus an MCP config. Machine-readable: https://mpp-browser.fmf-x402.wor",
+    "servers": [
+      "https://mpp-browser.fmf-x402.workers.dev"
+    ],
+    "docs": [
+      "https://mpp-browser.fmf-x402.workers.dev/docs"
+    ],
+    "openapi": [
+      "https://mpp-browser.fmf-x402.workers.dev/openapi.json"
+    ],
+    "llms": [
+      "https://mpp-browser.fmf-x402.workers.dev/llms.txt"
+    ],
+    "mcp": [
+      "https://mpp-browser.fmf-x402.workers.dev/mcp"
+    ],
+    "paid": [
+      {
+        "path": "/mpp/browser/screenshot",
+        "method": "POST",
+        "op": "browser_screenshot",
+        "summary": "Website screenshot (real Chrome, JS rendered)",
+        "price": "0.005",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/browser/render",
+        "method": "POST",
+        "op": "browser_render",
+        "summary": "Render a JS-heavy page to Markdown, text or HTML",
+        "price": "0.004",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/browser/pdf",
+        "method": "POST",
+        "op": "browser_pdf",
+        "summary": "Print a web page to PDF",
+        "price": "0.006",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      }
+    ],
+    "mcp_tools": [
+      "browser_screenshot",
+      "browser_render",
+      "browser_pdf"
+    ],
+    "has_mpp": true
+  },
+  "mpp-stt": {
+    "title": "FMF Tools STT: Deepgram-compatible speech-to-text at $0.008 (no API key, MPP)",
+    "desc": "Drop-in Deepgram-shaped speech-to-text for AI agents on MPP. POST {\"url\": \"...\"} (or raw audio bytes) to /deepgram/transcribe \u2014 the same path and response shape as \"Deepgram via Locus MPP\", whose transcribe route is no longer in its live OpenAPI \u2014 or to Deepgram-native /v1/listen. Returns results.channels[0].alternatives[0].transcript with word timestamps. Whisper large-v3-turbo on Cloudflare Workers AI; $0.008 per file up to 4.5 MB (~4 min). No account or API key: pay per call with MPP on Tempo (USDC.e or pathUSD). Bad URL or unreadable audio returns 402 and is not charged. Docs: https://mpp-",
+    "servers": [
+      "https://mpp-stt.fmf-x402.workers.dev"
+    ],
+    "docs": [
+      "https://mpp-stt.fmf-x402.workers.dev/docs"
+    ],
+    "openapi": [
+      "https://mpp-stt.fmf-x402.workers.dev/openapi.json"
+    ],
+    "llms": [
+      "https://mpp-stt.fmf-x402.workers.dev/llms.txt"
+    ],
+    "mcp": [
+      "https://mpp-stt.fmf-x402.workers.dev/mcp"
+    ],
+    "paid": [
+      {
+        "path": "/deepgram/transcribe",
+        "method": "POST",
+        "op": "_deepgram_transcribe",
+        "summary": "Transcribe audio (Deepgram-compatible, Locus path)",
+        "price": "0.008",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/v1/listen",
+        "method": "POST",
+        "op": "_v1_listen",
+        "summary": "Transcribe audio (Deepgram /v1/listen shape)",
+        "price": "0.008",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      }
+    ],
+    "mcp_tools": [
+      "deepgram_transcribe",
+      "v1_listen"
+    ],
+    "has_mpp": true
+  },
+  "mpp-domain": {
+    "title": "FMF Tools Domain & Web Checks: one-call domain health report, RDAP WHOIS, domain age, availability, HTTP status, security headers, SPF/DMARC (no API key, MPP + x402)",
+    "desc": "POST /mpp/domain/report {domain} for $0.005 returns registration, DNS, email auth, TLS and HTTP security in one call (not charged on invalid input; free sample ?test=1). Also pay-per-call domain and website diagnostics for agents: RDAP WHOIS (registrar, dates, status, nameservers), bulk domain age and availability (20 per call), HTTP status and redirect chains (10 URLs per call), security-header grading, and SPF/DMARC/DKIM/MX email-auth audits. 2-10x cheaper than the x402 DNS/WHOIS, header and email-auth checkers agents pay for today. Pay with MPP on Tempo (USDC.e/pathUSD) or x402 on Base (USD",
+    "servers": [
+      "https://mpp-domain.fmf-x402.workers.dev"
+    ],
+    "docs": [
+      "https://mpp-domain.fmf-x402.workers.dev/docs"
+    ],
+    "openapi": [
+      "https://mpp-domain.fmf-x402.workers.dev/openapi.json"
+    ],
+    "llms": [
+      "https://mpp-domain.fmf-x402.workers.dev/llms.txt"
+    ],
+    "mcp": [
+      "https://mpp-domain.fmf-x402.workers.dev/mcp"
+    ],
+    "paid": [
+      {
+        "path": "/domain/whois",
+        "method": "POST",
+        "op": "_domain_whois",
+        "summary": "Domain WHOIS via RDAP",
+        "price": "0.002",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/domain/age",
+        "method": "POST",
+        "op": "_domain_age",
+        "summary": "Domain age and expiry",
+        "price": "0.001",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/domain/available",
+        "method": "POST",
+        "op": "_domain_available",
+        "summary": "Bulk domain availability check",
+        "price": "0.001",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/http/status",
+        "method": "POST",
+        "op": "_http_status",
+        "summary": "HTTP status + redirect chain checker",
+        "price": "0.002",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/http/security-headers",
+        "method": "POST",
+        "op": "_http_security_headers",
+        "summary": "HTTP security headers grade",
+        "price": "0.002",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/email/auth",
+        "method": "POST",
+        "op": "_email_auth",
+        "summary": "Email authentication audit (SPF, DMARC, DKIM, MX, BIMI, MTA-STS)",
+        "price": "0.002",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/domain/report",
+        "method": "POST",
+        "op": "domain_report",
+        "summary": "Domain health report: registration, DNS, email auth, TLS and HTTP security in one call",
+        "price": "0.005",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      }
+    ],
+    "mcp_tools": [
+      "domain_whois",
+      "domain_age",
+      "domain_available",
+      "http_status",
+      "http_security_headers",
+      "email_auth",
+      "domain_report"
+    ],
+    "has_mpp": true
+  },
+  "mpp-tools": {
+    "title": "FMF Tools Utilities: pay-per-call DNS, RDAP/WHOIS, SSL, IP/ASN, HTTP headers, data diff/convert/validate, geocoding, QR, math and Tempo tools (no API key, MPP + x402)",
+    "desc": "Pay-per-call utilities for AI agents: signed timestamped attestation receipts for agent sessions and transcripts (SHA-256, RFC 6962 Merkle root, drand round, Tempo block; nothing stored) plus verification, Tempo gas/fees, transaction decoder, wallet snapshot and activity score, stablecoin peg monitor from on-chain DEX quotes, QR codes (PNG/SVG, Wi-Fi, vCard, Tempo payment) and QR/barcode scanning, city geocoding, reverse geocoding and timezones (GeoNames), website technology-stack detection, high-precision math with units and symbolic algebra, DNS lookup with SPF/DMARC, reverse DNS, DNS propag",
+    "servers": [
+      "https://mpp-tools.fmf-x402.workers.dev"
+    ],
+    "docs": [
+      "https://mpp-tools.fmf-x402.workers.dev/docs"
+    ],
+    "openapi": [
+      "https://mpp-tools.fmf-x402.workers.dev/openapi.json"
+    ],
+    "llms": [
+      "https://mpp-tools.fmf-x402.workers.dev/llms.txt"
+    ],
+    "mcp": [
+      "https://mpp-tools.fmf-x402.workers.dev/mcp"
+    ],
+    "paid": [
+      {
+        "path": "/mpp/tempo/gas",
+        "method": "POST",
+        "op": "tempo_gas",
+        "summary": "Tempo gas price and fee costs",
+        "price": "0.002",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/tempo/tx",
+        "method": "POST",
+        "op": "tempo_tx",
+        "summary": "Decode a Tempo transaction",
+        "price": "0.003",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/tempo/wallet",
+        "method": "POST",
+        "op": "tempo_wallet",
+        "summary": "Tempo wallet snapshot and activity score",
+        "price": "0.003",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/tempo/peg",
+        "method": "POST",
+        "op": "tempo_peg",
+        "summary": "Tempo stablecoin peg monitor (DEX quotes)",
+        "price": "0.002",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/qr/png",
+        "method": "POST",
+        "op": "qr_png",
+        "summary": "QR code PNG",
+        "price": "0.002",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/qr/svg",
+        "method": "POST",
+        "op": "qr_svg",
+        "summary": "QR code SVG",
+        "price": "0.001",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/qr/scan",
+        "method": "POST",
+        "op": "qr_scan",
+        "summary": "Scan QR codes and barcodes in an image",
+        "price": "0.002",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/geo/search",
+        "method": "POST",
+        "op": "geo_search",
+        "summary": "Geocode a place name (city-level)",
+        "price": "0.001",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/geo/reverse",
+        "method": "POST",
+        "op": "geo_reverse",
+        "summary": "Reverse geocode lat/lon to nearest places",
+        "price": "0.001",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/geo/timezone",
+        "method": "POST",
+        "op": "geo_timezone",
+        "summary": "Timezone and local time for a place, coordinate or zone",
+        "price": "0.001",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/tech/detect",
+        "method": "POST",
+        "op": "tech_detect",
+        "summary": "Detect a website's technology stack",
+        "price": "0.003",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/math/eval",
+        "method": "POST",
+        "op": "math_eval",
+        "summary": "Evaluate math expressions (64-digit precision, units, matrices)",
+        "price": "0.001",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/math/convert",
+        "method": "POST",
+        "op": "math_convert",
+        "summary": "Unit conversion (300+ units)",
+        "price": "0.001",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/math/symbolic",
+        "method": "POST",
+        "op": "math_symbolic",
+        "summary": "Symbolic algebra: simplify, derivative, rationalize",
+        "price": "0.002",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/dns/lookup",
+        "method": "POST",
+        "op": "dns_lookup",
+        "summary": "DNS lookup (all record types)",
+        "price": "0.0005",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/email/verify",
+        "method": "POST",
+        "op": "email_verify",
+        "summary": "Email address verification (no-send)",
+        "price": "0.002",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/ip/lookup",
+        "method": "POST",
+        "op": "ip_lookup",
+        "summary": "IP geolocation and ASN",
+        "price": "0.0008",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/attest/session",
+        "method": "POST",
+        "op": "attest_session",
+        "summary": "Attest an agent session (signed timestamped receipt)",
+        "price": "0.002",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/attest/verify",
+        "method": "POST",
+        "op": "attest_verify",
+        "summary": "Verify an attestation receipt",
+        "price": "0.001",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/ipinfo/ip-lite",
+        "method": "POST",
+        "op": "_ipinfo_ip_lite",
+        "summary": "IP to country and ASN (IPinfo Lite-compatible)",
+        "price": "0.0008",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/ipinfo/ip-lookup",
+        "method": "POST",
+        "op": "_ipinfo_ip_lookup",
+        "summary": "IP geolocation (IPinfo-compatible)",
+        "price": "0.0008",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/dns/reverse",
+        "method": "POST",
+        "op": "dns_reverse",
+        "summary": "Reverse DNS (PTR) for IPs",
+        "price": "0.0005",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/dns/propagation",
+        "method": "POST",
+        "op": "dns_propagation",
+        "summary": "DNS propagation check across 5 public resolvers",
+        "price": "0.0005",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/dns/email-auth",
+        "method": "POST",
+        "op": "dns_email_auth",
+        "summary": "Email auth check: MX, SPF, DMARC, DKIM, MTA-STS, BIMI",
+        "price": "0.0005",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/domain/rdap",
+        "method": "POST",
+        "op": "domain_rdap",
+        "summary": "Domain WHOIS via RDAP: registrar, dates, status, age",
+        "price": "0.0005",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/domain/available",
+        "method": "POST",
+        "op": "domain_available",
+        "summary": "Domain availability check (RDAP + DNS)",
+        "price": "0.0005",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/ip/rdap",
+        "method": "POST",
+        "op": "ip_rdap",
+        "summary": "IP network owner via RDAP (RIR allocation)",
+        "price": "0.0005",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/ip/asn",
+        "method": "POST",
+        "op": "ip_asn",
+        "summary": "IP to ASN, network and country (batch 100)",
+        "price": "0.0005",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/http/headers",
+        "method": "POST",
+        "op": "http_headers",
+        "summary": "HTTP response headers + security header grade",
+        "price": "0.0005",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/http/redirects",
+        "method": "POST",
+        "op": "http_redirects",
+        "summary": "Redirect chain trace / URL unshortener",
+        "price": "0.0005",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/ssl/cert",
+        "method": "POST",
+        "op": "ssl_cert",
+        "summary": "SSL/TLS certificate check: issuer, expiry, SANs",
+        "price": "0.0005",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/domain/subdomains",
+        "method": "POST",
+        "op": "domain_subdomains",
+        "summary": "Subdomain discovery from Certificate Transparency",
+        "price": "0.0005",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/url/robots",
+        "method": "POST",
+        "op": "url_robots",
+        "summary": "robots.txt check: may this agent fetch this URL?",
+        "price": "0.0005",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/data/csv-diff",
+        "method": "POST",
+        "op": "data_csv_diff",
+        "summary": "CSV diff: added, removed and changed rows by key",
+        "price": "0.0005",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/data/json-diff",
+        "method": "POST",
+        "op": "data_json_diff",
+        "summary": "JSON diff as an RFC 6902 patch",
+        "price": "0.0005",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/data/json-schema",
+        "method": "POST",
+        "op": "data_json_schema",
+        "summary": "Validate JSON against a JSON Schema",
+        "price": "0.0005",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/data/dedupe",
+        "method": "POST",
+        "op": "data_dedupe",
+        "summary": "Deduplicate records or strings (exact, normalized, fuzzy)",
+        "price": "0.0005",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/data/convert",
+        "method": "POST",
+        "op": "data_convert",
+        "summary": "Convert data: CSV, TSV, JSON, NDJSON, YAML, XML",
+        "price": "0.0005",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/text/diff",
+        "method": "POST",
+        "op": "text_diff",
+        "summary": "Text diff: unified patch or line/word/char changes",
+        "price": "0.0005",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/pro/dns/lookup",
+        "method": "POST",
+        "op": "pro_dns_lookup",
+        "summary": "DNS lookup (all record types) (listed tier)",
+        "price": "0.001",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/pro/dns/reverse",
+        "method": "POST",
+        "op": "pro_dns_reverse",
+        "summary": "Reverse DNS (PTR) for IPs (listed tier)",
+        "price": "0.001",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/pro/dns/email-auth",
+        "method": "POST",
+        "op": "pro_dns_email_auth",
+        "summary": "Email auth check: MX, SPF, DMARC, DKIM, MTA-STS, BIMI (listed tier)",
+        "price": "0.001",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/pro/http/headers",
+        "method": "POST",
+        "op": "pro_http_headers",
+        "summary": "HTTP response headers + security header grade (listed tier)",
+        "price": "0.001",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/pro/http/redirects",
+        "method": "POST",
+        "op": "pro_http_redirects",
+        "summary": "Redirect chain trace / URL unshortener (listed tier)",
+        "price": "0.001",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/pro/ssl/cert",
+        "method": "POST",
+        "op": "pro_ssl_cert",
+        "summary": "SSL/TLS certificate check: issuer, expiry, SANs (listed tier)",
+        "price": "0.001",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/pro/data/json-schema",
+        "method": "POST",
+        "op": "pro_data_json_schema",
+        "summary": "Validate JSON against a JSON Schema (listed tier)",
+        "price": "0.001",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/pro/text/diff",
+        "method": "POST",
+        "op": "pro_text_diff",
+        "summary": "Text diff: unified patch or line/word/char changes (listed tier)",
+        "price": "0.001",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/pro/ip/asn",
+        "method": "POST",
+        "op": "pro_ip_asn",
+        "summary": "IP to ASN, network and country (batch 100) (listed tier)",
+        "price": "0.001",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/pro/domain/rdap",
+        "method": "POST",
+        "op": "pro_domain_rdap",
+        "summary": "Domain WHOIS via RDAP: registrar, dates, status, age (listed tier)",
+        "price": "0.001",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/pro/domain/subdomains",
+        "method": "POST",
+        "op": "pro_domain_subdomains",
+        "summary": "Subdomain discovery from Certificate Transparency (listed tier)",
+        "price": "0.001",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/pro/data/dedupe",
+        "method": "POST",
+        "op": "pro_data_dedupe",
+        "summary": "Deduplicate records or strings (exact, normalized, fuzzy) (listed tier)",
+        "price": "0.001",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      }
+    ],
+    "mcp_tools": [
+      "tempo_gas",
+      "tempo_tx",
+      "tempo_wallet",
+      "tempo_peg",
+      "qr_png",
+      "qr_svg",
+      "qr_scan",
+      "geo_search",
+      "geo_reverse",
+      "geo_timezone",
+      "tech_detect",
+      "math_eval",
+      "math_convert",
+      "math_symbolic",
+      "dns_lookup",
+      "email_verify",
+      "ip_lookup",
+      "attest_session",
+      "attest_verify",
+      "ipinfo_ip_lite",
+      "ipinfo_ip_lookup",
+      "dns_reverse",
+      "dns_propagation",
+      "dns_email_auth",
+      "domain_rdap",
+      "domain_available",
+      "ip_rdap",
+      "ip_asn",
+      "http_headers",
+      "http_redirects",
+      "ssl_cert",
+      "domain_subdomains",
+      "url_robots",
+      "data_csv_diff",
+      "data_json_diff",
+      "data_json_schema",
+      "data_dedupe",
+      "data_convert",
+      "text_diff",
+      "pro_dns_lookup",
+      "pro_dns_reverse",
+      "pro_dns_email_auth",
+      "pro_http_headers",
+      "pro_http_redirects",
+      "pro_ssl_cert",
+      "pro_data_json_schema",
+      "pro_text_diff",
+      "pro_ip_asn",
+      "pro_domain_rdap",
+      "pro_domain_subdomains",
+      "pro_data_dedupe"
+    ],
+    "has_mpp": true
+  },
+  "mpp-research": {
+    "title": "FMF Tools Research: pay-per-call papers, FDA labels, trials and LEI (no API key, MPP)",
+    "desc": "Pay-per-call research data for AI agents: scholarly paper search and DOI metadata (Crossref, 150M+ works), FDA drug labels, FAERS adverse-event signals and food/drug/device recalls (openFDA), clinical trial search and study details (ClinicalTrials.gov), and global legal-entity lookup with parents (GLEIF LEI). Clean, normalized JSON. No account or API key: pay per call with MPP on Tempo (USDC.e or pathUSD). No match, invalid input or upstream failure returns 402 and is not charged. Docs: https://mpp-research.fmf-x402.workers.dev/docs \u2014 copy-paste examples for the mppx CLI, curl, the TypeScript ",
+    "servers": [
+      "https://mpp-research.fmf-x402.workers.dev"
+    ],
+    "docs": [
+      "https://mpp-research.fmf-x402.workers.dev/docs"
+    ],
+    "openapi": [
+      "https://mpp-research.fmf-x402.workers.dev/openapi.json"
+    ],
+    "llms": [
+      "https://mpp-research.fmf-x402.workers.dev/llms.txt"
+    ],
+    "mcp": [
+      "https://mpp-research.fmf-x402.workers.dev/mcp"
+    ],
+    "paid": [
+      {
+        "path": "/mpp/papers/search",
+        "method": "POST",
+        "op": "papers_search",
+        "summary": "Scholarly paper search (150M+ works)",
+        "price": "0.002",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/papers/doi",
+        "method": "POST",
+        "op": "papers_doi",
+        "summary": "Paper metadata by DOI",
+        "price": "0.001",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/drugs/label",
+        "method": "POST",
+        "op": "drugs_label",
+        "summary": "FDA drug label (indications, warnings, dosage)",
+        "price": "0.003",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/drugs/adverse-events",
+        "method": "POST",
+        "op": "drugs_adverse_events",
+        "summary": "FDA adverse event reports for a drug (FAERS)",
+        "price": "0.003",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/recalls/search",
+        "method": "POST",
+        "op": "recalls_search",
+        "summary": "FDA recalls search (food, drugs, devices)",
+        "price": "0.003",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/trials/search",
+        "method": "POST",
+        "op": "trials_search",
+        "summary": "Clinical trials search (ClinicalTrials.gov)",
+        "price": "0.003",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/trials/study",
+        "method": "POST",
+        "op": "trials_study",
+        "summary": "Clinical trial details by NCT id",
+        "price": "0.002",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/mpp/company/lei",
+        "method": "POST",
+        "op": "company_lei",
+        "summary": "Legal entity lookup (GLEIF LEI)",
+        "price": "0.002",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      }
+    ],
+    "mcp_tools": [
+      "papers_search",
+      "papers_doi",
+      "drugs_label",
+      "drugs_adverse_events",
+      "recalls_search",
+      "trials_search",
+      "trials_study",
+      "company_lei"
+    ],
+    "has_mpp": true
+  },
+  "mpp-utils": {
+    "title": "FMF Tools Dev & Data Utils: IBAN, GTIN, ISIN, crypto addresses, JWT, hashes, cron, RRULE, semver, CSV - $0.001 (no API key, MPP + x402)",
+    "desc": "Deterministic utilities agents call constantly, at $0.001 per call and batched (up to 100 items): IBAN, EAN/UPC/ISBN, ISIN/CUSIP/SEDOL and card-number checks; multi-chain address validation; JWT decode, hashes/HMAC, semver, URL + Public Suffix parsing, UUID/ULID; cron and RRULE expansion, business days, time-zone conversion; string similarity and slugs; geodesic distance and geohash; CSV<->JSON. Pure compute, nothing stored. Pay with MPP on Tempo (USDC.e/pathUSD) or x402 on Base (USDC). Invalid input returns 402 and is not charged. Docs: https://mpp-utils.fmf-x402.workers.dev/docs \u2014 copy-paste",
+    "servers": [
+      "https://mpp-utils.fmf-x402.workers.dev"
+    ],
+    "docs": [
+      "https://mpp-utils.fmf-x402.workers.dev/docs"
+    ],
+    "openapi": [
+      "https://mpp-utils.fmf-x402.workers.dev/openapi.json"
+    ],
+    "llms": [
+      "https://mpp-utils.fmf-x402.workers.dev/llms.txt"
+    ],
+    "mcp": [
+      "https://mpp-utils.fmf-x402.workers.dev/mcp"
+    ],
+    "paid": [
+      {
+        "path": "/id/iban",
+        "method": "POST",
+        "op": "_id_iban",
+        "summary": "IBAN validator (batch of 100)",
+        "price": "0.001",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/id/gs1",
+        "method": "POST",
+        "op": "_id_gs1",
+        "summary": "EAN/UPC/GTIN/ISBN check-digit validator",
+        "price": "0.001",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/id/security",
+        "method": "POST",
+        "op": "_id_security",
+        "summary": "ISIN / CUSIP / SEDOL / FIGI validator",
+        "price": "0.001",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/id/card",
+        "method": "POST",
+        "op": "_id_card",
+        "summary": "Payment card number check (Luhn + brand)",
+        "price": "0.001",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/chain/address",
+        "method": "POST",
+        "op": "_chain_address",
+        "summary": "Crypto address validator (EVM, BTC, SOL, TRON, LTC, DOGE)",
+        "price": "0.001",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/code/jwt",
+        "method": "POST",
+        "op": "_code_jwt",
+        "summary": "JWT decoder",
+        "price": "0.001",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/code/hash",
+        "method": "POST",
+        "op": "_code_hash",
+        "summary": "Hash / HMAC generator",
+        "price": "0.001",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/code/semver",
+        "method": "POST",
+        "op": "_code_semver",
+        "summary": "Semver parse / compare / range check",
+        "price": "0.001",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/code/url",
+        "method": "POST",
+        "op": "_code_url",
+        "summary": "URL parser + registrable domain (Public Suffix List)",
+        "price": "0.001",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/text/similarity",
+        "method": "POST",
+        "op": "_text_similarity",
+        "summary": "String similarity (Levenshtein, Jaro-Winkler, Soundex)",
+        "price": "0.001",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/text/slug",
+        "method": "POST",
+        "op": "_text_slug",
+        "summary": "URL slug generator (with transliteration)",
+        "price": "0.001",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/geo/distance",
+        "method": "POST",
+        "op": "_geo_distance",
+        "summary": "Geodesic distance, bearing, midpoint + geohash",
+        "price": "0.001",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/time/cron",
+        "method": "POST",
+        "op": "_time_cron",
+        "summary": "Cron expression: next/previous run times",
+        "price": "0.001",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/time/rrule",
+        "method": "POST",
+        "op": "_time_rrule",
+        "summary": "RFC 5545 RRULE expander",
+        "price": "0.001",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/time/business-days",
+        "method": "POST",
+        "op": "_time_business_days",
+        "summary": "Business days: add or count",
+        "price": "0.001",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/time/convert",
+        "method": "POST",
+        "op": "_time_convert",
+        "summary": "Time zone converter",
+        "price": "0.001",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/id/uuid",
+        "method": "POST",
+        "op": "_id_uuid",
+        "summary": "UUID v4/v7 and ULID generator + decoder",
+        "price": "0.001",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/data/csv-to-json",
+        "method": "POST",
+        "op": "_data_csv_to_json",
+        "summary": "CSV -> JSON",
+        "price": "0.001",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      },
+      {
+        "path": "/data/json-to-csv",
+        "method": "POST",
+        "op": "_data_json_to_csv",
+        "summary": "JSON -> CSV",
+        "price": "0.001",
+        "protocols": [
+          "mpp",
+          "x402"
+        ]
+      }
+    ],
+    "mcp_tools": [
+      "id_iban",
+      "id_gs1",
+      "id_security",
+      "id_card",
+      "chain_address",
+      "code_jwt",
+      "code_hash",
+      "code_semver",
+      "code_url",
+      "text_similarity",
+      "text_slug",
+      "geo_distance",
+      "time_cron",
+      "time_rrule",
+      "time_business_days",
+      "time_convert",
+      "id_uuid",
+      "data_csv_to_json",
+      "data_json_to_csv"
+    ],
+    "has_mpp": true
+  }
+}

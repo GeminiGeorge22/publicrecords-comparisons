@@ -1,0 +1,1753 @@
+# Public Records Apify Actors - full comparison tables
+
+Source: https://api.apify.com/v2/store?username=publicrecords&limit=100 on 27 November 2026, 10:50 AM America/Toronto.
+Competitor search: https://api.apify.com/v2/store?search=<query>&limit=10 on 27 November 2026, 10:51-10:54 AM America/Toronto.
+FMF Tools MPP / x402: inventory.json, 27 November 2026, America/Toronto (inventory.json read during this build).
+All figures below are copied from those sources. Datasets: CC0 1.0. Templates: MIT.
+
+## Etsy Search Scraper — Prices, Bestsellers & Ads
+
+Etsy search scraper for product research: search results by keyword, market page or category URL with price, rating, reviews, Bestseller and Star Seller badges, ad flag, shop and Etsy's rank position. One row per listing. Pay per listing row. Works with Claude.
+
+- Store: https://apify.com/publicrecords/etsy-search-scraper
+- Actor ID: `JbNpPvG1Z7YtM9onP`
+- Comparison page: https://geminigeorge22.github.io/publicrecords-comparisons/actors/etsy-search-scraper/
+- Pricing model: Pay per event (`PAY_PER_EVENT`)
+- Users, last 30 days: 16
+- Users, all time: 20
+- Total runs: 707
+
+| Event | Primary | USD price by Store plan |
+| --- | --- | --- |
+| Listing row (`listing-row`) | yes | $0.0052 (FREE) / $0.00494 (Bronze) / $0.00468 (Silver) / $0.00442 (Gold+) |
+| Actor Start (`apify-actor-start`) | no | $0.0045 |
+
+### Store comparison
+
+| Actor | Pricing | Users, last 30 days | MCP |
+| --- | --- | --- | --- |
+| [Etsy Search Scraper — Prices, Bestsellers & Ads](https://apify.com/publicrecords/etsy-search-scraper) (`publicrecords/etsy-search-scraper`) | Pay per event: Listing row (primary): $0.0052 (FREE) / $0.00494 (Bronze) / $0.00468 (Silver) / $0.00442 (Gold+); Actor Start: $0.0045 | 16 | Yes - `npx @apify/actors-mcp-server --actors publicrecords/etsy-search-scraper` |
+| [Etsy Scraper](https://apify.com/epctex/etsy-scraper) (`epctex/etsy-scraper`) | Pay per event | 196 | See Store page |
+| [Etsy Scraper](https://apify.com/axlymxp/etsy-scraper) (`axlymxp/etsy-scraper`) | Pay per event | 15 | See Store page |
+| [Etsy Search Scraper 2026](https://apify.com/devcake/etsy-search-scraper) (`devcake/etsy-search-scraper`) | Pay per event | 199 | See Store page |
+| [Etsy Product Search Scraper](https://apify.com/getdataforme/etsy-product-search-scraper) (`getdataforme/etsy-product-search-scraper`) | Pay per event | 17 | See Store page |
+
+### Apify MCP snippet
+
+```json
+{
+  "mcpServers": {
+    "apify": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@apify/actors-mcp-server",
+        "--actors",
+        "publicrecords/etsy-search-scraper"
+      ],
+      "env": {
+        "APIFY_TOKEN": "YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+### Apify API snippet
+
+```bash
+curl -X POST "https://api.apify.com/v2/acts/publicrecords~etsy-search-scraper/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{ /* use the public input form on the Actor Store page */ }'
+```
+
+Related: [etsy-shop-velocity](https://geminigeorge22.github.io/publicrecords-comparisons/actors/etsy-shop-velocity/)
+
+## Etsy Shop Daily Sales Tracker & Scraper
+
+Daily sales for 370,000+ Etsy shops: sales per day, 7-day and 28-day sales and total sales, measured from each shop's public sales counter and dated. One row per shop, pay per shop.
+
+- Store: https://apify.com/publicrecords/etsy-shop-velocity
+- Actor ID: `iSqAcbENkn1ZdUMm1`
+- Comparison page: https://geminigeorge22.github.io/publicrecords-comparisons/actors/etsy-shop-velocity/
+- Pricing model: Pay per event (`PAY_PER_EVENT`)
+- Users, last 30 days: 2
+- Users, all time: 5
+- Total runs: 1350
+
+| Event | Primary | USD price by Store plan |
+| --- | --- | --- |
+| Shop row (`shop-row`) | yes | $0.003 (FREE) / $0.00285 (Bronze) / $0.0027 (Silver) / $0.00255 (Gold+) |
+| Actor Start (`apify-actor-start`) | no | $0.0001 |
+
+### Store comparison
+
+| Actor | Pricing | Users, last 30 days | MCP |
+| --- | --- | --- | --- |
+| [Etsy Shop Daily Sales Tracker & Scraper](https://apify.com/publicrecords/etsy-shop-velocity) (`publicrecords/etsy-shop-velocity`) | Pay per event: Shop row (primary): $0.003 (FREE) / $0.00285 (Bronze) / $0.0027 (Silver) / $0.00255 (Gold+); Actor Start: $0.0001 | 2 | Yes - `npx @apify/actors-mcp-server --actors publicrecords/etsy-shop-velocity` |
+| [Etsy Shop Details Scraper](https://apify.com/getdataforme/etsy-shop-details-scraper) (`getdataforme/etsy-shop-details-scraper`) | Pay per event | 36 | See Store page |
+| [Etsy Shop Scraper: Listings, Reviews & Sales](https://apify.com/epicscrapers/etsy-shop-scraper) (`epicscrapers/etsy-shop-scraper`) | Pay per event | 93 | See Store page |
+| [Etsy Shop Scraper](https://apify.com/axlymxp/etsy-shop-scraper) (`axlymxp/etsy-shop-scraper`) | Pay per event | 30 | See Store page |
+| [Etsy Shop & Seller Scraper — Find Shops by Niche (Bulk)](https://apify.com/yumitori/etsy-shop-finder) (`yumitori/etsy-shop-finder`) | Pay per event | 19 | See Store page |
+
+### Unified avenues (Apify + FMF Tools MPP / x402)
+
+Two avenues for Etsy shop movement. The Apify Actor returns a dated sales-velocity row for each shop you name from that shop's public sales counter (pay per shop row). The FMF Tools Etsy Movers endpoint returns today's ranking of the fastest-growing shops from the FMF Tools Etsy Pulse panel, with no input, paid per call via MPP or x402.
+
+| Service | Endpoint | Listed price | Links |
+| --- | --- | --- | --- |
+| [etsy-movers](https://etsy-movers.fmf-x402.workers.dev) | `POST /etsy/movers/today` - Today’s fastest-growing Etsy shops | $0.01 per call (mpp, x402) | [docs](https://etsy-movers.fmf-x402.workers.dev/docs), [MCP](https://etsy-movers.fmf-x402.workers.dev/mcp), [llms.txt](https://etsy-movers.fmf-x402.workers.dev/llms.txt) |
+
+### Apify MCP snippet
+
+```json
+{
+  "mcpServers": {
+    "apify": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@apify/actors-mcp-server",
+        "--actors",
+        "publicrecords/etsy-shop-velocity"
+      ],
+      "env": {
+        "APIFY_TOKEN": "YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+### Apify API snippet
+
+```bash
+curl -X POST "https://api.apify.com/v2/acts/publicrecords~etsy-shop-velocity/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{ /* use the public input form on the Actor Store page */ }'
+```
+
+Related: [etsy-search-scraper](https://geminigeorge22.github.io/publicrecords-comparisons/actors/etsy-search-scraper/)
+
+## Sports Odds API: BetRivers, Unibet, Paf, Svenska Spel
+
+Sports odds API: live and pre-game odds from BetRivers (12 US states + Ontario), Unibet (7 countries), Paf, Svenska Spel and ATG in one call. One row per game with every book's price and the best price per outcome. No API key. Pay per game.
+
+- Store: https://apify.com/publicrecords/sports-odds-api
+- Actor ID: `aeNdZpKsIz0M7IQfb`
+- Comparison page: https://geminigeorge22.github.io/publicrecords-comparisons/actors/sports-odds-api/
+- Pricing model: Pay per event (`PAY_PER_EVENT`)
+- Users, last 30 days: 2
+- Users, all time: 5
+- Total runs: 61
+
+| Event | Primary | USD price by Store plan |
+| --- | --- | --- |
+| Game with main-line odds from every selected book (`event-odds`) | yes | $0.01 (FREE) / $0.0095 (Bronze) / $0.009 (Silver) / $0.0085 (Gold+) |
+| Actor Start (`apify-actor-start`) | no | $0.005 |
+| Game with every market (props, alternates) from every selected book (`event-odds-all-markets`) | no | $0.03 (FREE) / $0.0285 (Bronze) / $0.027 (Silver) / $0.0255 (Gold+) |
+
+### Store comparison
+
+| Actor | Pricing | Users, last 30 days | MCP |
+| --- | --- | --- | --- |
+| [Sports Odds API: BetRivers, Unibet, Paf, Svenska Spel](https://apify.com/publicrecords/sports-odds-api) (`publicrecords/sports-odds-api`) | Pay per event: Game with main-line odds from every selected book (primary): $0.01 (FREE) / $0.0095 (Bronze) / $0.009 (Silver) / $0.0085 (Gold+); Actor Start: $0.005; Game with every market (props, alternates) from every selected book: $0.03 (FREE) / $0.0285 (Bronze) / $0.027 (Silver) / $0.0255 (Gold+) | 2 | Yes - `npx @apify/actors-mcp-server --actors publicrecords/sports-odds-api` |
+| [Sports Betting Odds Scraper & Pinnacle API — NFL, NBA, Soccer](https://apify.com/zhorex/sports-odds-aggregator) (`zhorex/sports-odds-aggregator`) | Pay per event | 32 | See Store page |
+| [Sports Betting Odds Scraper - NFL, NBA, MLB, NHL, Soccer, Golf](https://apify.com/seemuapps/sports-odds-scraper) (`seemuapps/sports-odds-scraper`) | Pay per event | 69 | See Store page |
+| [Sports Betting Odds: NBA, NFL, MLB & NHL Odds, Closing Lines](https://apify.com/sports-odds-lab/nba-nfl-mlb-nhl-odds) (`sports-odds-lab/nba-nfl-mlb-nhl-odds`) | Pay per event | 24 | See Store page |
+| [Sports Betting Odds Scraper - Live Lines, Arbitrage & +EV](https://apify.com/scrapesage/sports-betting-odds-scraper) (`scrapesage/sports-betting-odds-scraper`) | Pay per event | 44 | See Store page |
+
+### Apify MCP snippet
+
+```json
+{
+  "mcpServers": {
+    "apify": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@apify/actors-mcp-server",
+        "--actors",
+        "publicrecords/sports-odds-api"
+      ],
+      "env": {
+        "APIFY_TOKEN": "YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+### Apify API snippet
+
+```bash
+curl -X POST "https://api.apify.com/v2/acts/publicrecords~sports-odds-api/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{ /* use the public input form on the Actor Store page */ }'
+```
+
+Related: [tennis-scores-api](https://geminigeorge22.github.io/publicrecords-comparisons/actors/tennis-scores-api/)
+
+## Tennis Scores API: ATP & WTA Live Scores, Results, Rankings
+
+Every ATP and WTA match for a date or a whole tournament (Grand Slams, singles, doubles, mixed): set-by-set scores, tiebreaks, seeds, round, court and winner, plus ATP/WTA rankings. No login, no proxy.
+
+- Store: https://apify.com/publicrecords/tennis-scores-api
+- Actor ID: `ghSVRixW6z8K3Htcj`
+- Comparison page: https://geminigeorge22.github.io/publicrecords-comparisons/actors/tennis-scores-api/
+- Pricing model: Pay per event (`PAY_PER_EVENT`)
+- Users, last 30 days: 1
+- Users, all time: 2
+- Total runs: 2
+
+| Event | Primary | USD price by Store plan |
+| --- | --- | --- |
+| Match or ranking row (`result-row`) | yes | $0.002 |
+| Actor Start (`apify-actor-start`) | no | $0.00005 |
+
+### Store comparison
+
+| Actor | Pricing | Users, last 30 days | MCP |
+| --- | --- | --- | --- |
+| [Tennis Scores API: ATP & WTA Live Scores, Results, Rankings](https://apify.com/publicrecords/tennis-scores-api) (`publicrecords/tennis-scores-api`) | Pay per event: Match or ranking row (primary): $0.002; Actor Start: $0.00005 | 1 | Yes - `npx @apify/actors-mcp-server --actors publicrecords/tennis-scores-api` |
+| [Tennis Live Scores Scraper: ATP, WTA, Sets, Stats and Rankings](https://apify.com/getascraper/tennis-live-scores-scraper) (`getascraper/tennis-live-scores-scraper`) | Pay per event | 3 | See Store page |
+| [Flashscore Tennis Matches](https://apify.com/extractify-labs/flashscore-tennis-matches) (`extractify-labs/flashscore-tennis-matches`) | Pay per event | 587 | See Store page |
+| [Tennis Scraper & API — ATP, WTA Stats, Point-by-Point, Odds](https://apify.com/incognito_mode/sofascore-tennis-scraper) (`incognito_mode/sofascore-tennis-scraper`) | Pay per event | 5 | See Store page |
+| [Tennis Scraper - Results, Schedule & Betting Odds (ATP, WTA)](https://apify.com/poetsc/tennis-results) (`poetsc/tennis-results`) | Pay per event | 0 | See Store page |
+
+### Apify MCP snippet
+
+```json
+{
+  "mcpServers": {
+    "apify": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@apify/actors-mcp-server",
+        "--actors",
+        "publicrecords/tennis-scores-api"
+      ],
+      "env": {
+        "APIFY_TOKEN": "YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+### Apify API snippet
+
+```bash
+curl -X POST "https://api.apify.com/v2/acts/publicrecords~tennis-scores-api/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{ /* use the public input form on the Actor Store page */ }'
+```
+
+Related: [sports-odds-api](https://geminigeorge22.github.io/publicrecords-comparisons/actors/sports-odds-api/)
+
+## Federal Government Contracts: SAM.gov + Grants.gov in one
+
+Which government contracts were posted today? Returns SAM.gov and Grants.gov notices in one feed, new-since-last-run deltas, and source links.
+
+- Store: https://apify.com/publicrecords/govcon-opportunity-feed
+- Actor ID: `lSCmJXC8EcsrtKezu`
+- Comparison page: https://geminigeorge22.github.io/publicrecords-comparisons/actors/govcon-opportunity-feed/
+- Pricing model: Pay per event (`PAY_PER_EVENT`)
+- Users, last 30 days: 0
+- Users, all time: 2
+- Total runs: 291
+
+| Event | Primary | USD price by Store plan |
+| --- | --- | --- |
+| Opportunity record (`opportunity-record`) | yes | $0.002 (FREE) / $0.0018 (Bronze) / $0.0016 (Silver) / $0.0014 (Gold+) |
+| Actor Start (`apify-actor-start`) | no | $0.0001 |
+| Delta record (`delta-record`) | no | $0.02 |
+| Incumbent record (`incumbent-record`) | no | $0.01 |
+
+### Store comparison
+
+| Actor | Pricing | Users, last 30 days | MCP |
+| --- | --- | --- | --- |
+| [Federal Government Contracts: SAM.gov + Grants.gov in one](https://apify.com/publicrecords/govcon-opportunity-feed) (`publicrecords/govcon-opportunity-feed`) | Pay per event: Opportunity record (primary): $0.002 (FREE) / $0.0018 (Bronze) / $0.0016 (Silver) / $0.0014 (Gold+); Actor Start: $0.0001; Delta record: $0.02; Incumbent record: $0.01 | 0 | Yes - `npx @apify/actors-mcp-server --actors publicrecords/govcon-opportunity-feed` |
+| [SAM.gov Government Contracts Scraper](https://apify.com/automation-lab/samgov-government-contracts-scraper) (`automation-lab/samgov-government-contracts-scraper`) | Pay per event | 5 | See Store page |
+| [SAM.gov Scraper - Federal Contract Opportunities & Contacts](https://apify.com/scrapesage/sam-gov-scraper) (`scrapesage/sam-gov-scraper`) | Pay per event | 27 | See Store page |
+| [SAM.gov Contract Opportunities Scraper — Federal Contracts](https://apify.com/jungle_synthesizer/samgov-scraper) (`jungle_synthesizer/samgov-scraper`) | Pay per event | 8 | See Store page |
+| [Government Contract Watch Scraper](https://apify.com/parseforge/us-gov-contract-watch-scraper) (`parseforge/us-gov-contract-watch-scraper`) | Pay per event | 3 | See Store page |
+
+### Apify MCP snippet
+
+```json
+{
+  "mcpServers": {
+    "apify": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@apify/actors-mcp-server",
+        "--actors",
+        "publicrecords/govcon-opportunity-feed"
+      ],
+      "env": {
+        "APIFY_TOKEN": "YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+### Apify API snippet
+
+```bash
+curl -X POST "https://api.apify.com/v2/acts/publicrecords~govcon-opportunity-feed/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{ /* use the public input form on the Actor Store page */ }'
+```
+
+Related: [grants-gov-scraper](https://geminigeorge22.github.io/publicrecords-comparisons/actors/grants-gov-scraper/), [usaspending-awards-scraper](https://geminigeorge22.github.io/publicrecords-comparisons/actors/usaspending-awards-scraper/)
+
+## Grants.gov Search API: federal grants list with deadlines
+
+Which federal grants are open right now? Searches Grants.gov and returns opportunity, agency, deadline, eligibility and the source link.
+
+- Store: https://apify.com/publicrecords/grants-gov-scraper
+- Actor ID: `gt17rxLQFknDcdFIN`
+- Comparison page: https://geminigeorge22.github.io/publicrecords-comparisons/actors/grants-gov-scraper/
+- Pricing model: Pay per event (`PAY_PER_EVENT`)
+- Users, last 30 days: 0
+- Users, all time: 2
+- Total runs: 174
+
+| Event | Primary | USD price by Store plan |
+| --- | --- | --- |
+| Result row (`apify-default-dataset-item`) | yes | $0.004 (FREE) / $0.0036 (Bronze) / $0.0032 (Silver) / $0.0028 (Gold+) |
+| Actor Start (`apify-actor-start`) | no | $0.0021 |
+
+### Store comparison
+
+| Actor | Pricing | Users, last 30 days | MCP |
+| --- | --- | --- | --- |
+| [Grants.gov Search API: federal grants list with deadlines](https://apify.com/publicrecords/grants-gov-scraper) (`publicrecords/grants-gov-scraper`) | Pay per event: Result row (primary): $0.004 (FREE) / $0.0036 (Bronze) / $0.0032 (Silver) / $0.0028 (Gold+); Actor Start: $0.0021 | 0 | Yes - `npx @apify/actors-mcp-server --actors publicrecords/grants-gov-scraper` |
+| [Federal Grants Database | Grants.gov Data | $1.5 / 1K](https://apify.com/hridayrungta/grants-gov-scraper) (`hridayrungta/grants-gov-scraper`) | Pay per event | 4 | See Store page |
+| [Grants.gov Federal Grants Scraper](https://apify.com/solidcode/grants-gov-scraper) (`solidcode/grants-gov-scraper`) | Pay per event | 0 | See Store page |
+| [Grants.gov API - Federal Grant Opportunities](https://apify.com/alizarin_refrigerator-owner/grants-gov-api---federal-grant-opportunities) (`alizarin_refrigerator-owner/grants-gov-api---federal-grant-opportunities`) | Pay per event | 0 | See Store page |
+| [Grants.gov Opportunity Scraper](https://apify.com/moving_beacon-owner1/grants-gov-opportunity-scraper) (`moving_beacon-owner1/grants-gov-opportunity-scraper`) | Pay per event | 2 | See Store page |
+
+### Apify MCP snippet
+
+```json
+{
+  "mcpServers": {
+    "apify": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@apify/actors-mcp-server",
+        "--actors",
+        "publicrecords/grants-gov-scraper"
+      ],
+      "env": {
+        "APIFY_TOKEN": "YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+### Apify API snippet
+
+```bash
+curl -X POST "https://api.apify.com/v2/acts/publicrecords~grants-gov-scraper/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{ /* use the public input form on the Actor Store page */ }'
+```
+
+Related: [govcon-opportunity-feed](https://geminigeorge22.github.io/publicrecords-comparisons/actors/govcon-opportunity-feed/), [usaspending-awards-scraper](https://geminigeorge22.github.io/publicrecords-comparisons/actors/usaspending-awards-scraper/)
+
+## USAspending API Awards: federal contract and grant awards
+
+Who won federal contracts and grants, and for how much? Pulls USAspending awards by agency, recipient, NAICS and period, with award IDs and source links.
+
+- Store: https://apify.com/publicrecords/usaspending-awards-scraper
+- Actor ID: `KnuugZqSnmh1Nzhog`
+- Comparison page: https://geminigeorge22.github.io/publicrecords-comparisons/actors/usaspending-awards-scraper/
+- Pricing model: Pay per event (`PAY_PER_EVENT`)
+- Users, last 30 days: 0
+- Users, all time: 2
+- Total runs: 175
+
+| Event | Primary | USD price by Store plan |
+| --- | --- | --- |
+| Result row (`apify-default-dataset-item`) | yes | $0.0015 (FREE) / $0.00135 (Bronze) / $0.0012 (Silver) / $0.00105 (Gold+) |
+| Actor Start (`apify-actor-start`) | no | $0.0012 |
+
+### Store comparison
+
+| Actor | Pricing | Users, last 30 days | MCP |
+| --- | --- | --- | --- |
+| [USAspending API Awards: federal contract and grant awards](https://apify.com/publicrecords/usaspending-awards-scraper) (`publicrecords/usaspending-awards-scraper`) | Pay per event: Result row (primary): $0.0015 (FREE) / $0.00135 (Bronze) / $0.0012 (Silver) / $0.00105 (Gold+); Actor Start: $0.0012 | 0 | Yes - `npx @apify/actors-mcp-server --actors publicrecords/usaspending-awards-scraper` |
+| [USAspending Awards Scraper](https://apify.com/parseforge/usaspending-scraper) (`parseforge/usaspending-scraper`) | Pay per event | 4 | See Store page |
+| [USAspending Federal Spending Search](https://apify.com/ryanclinton/usaspending-search) (`ryanclinton/usaspending-search`) | Pay per event | 5 | See Store page |
+| [💰 USAspending Contracts Intelligence - Federal Data](https://apify.com/benthepythondev/usaspending-contracts-intelligence) (`benthepythondev/usaspending-contracts-intelligence`) | Pay per event | 0 | See Store page |
+| [USAspending Search - Federal Contracts & Grants KYB](https://apify.com/pink_comic/usaspending-federal-spending-search) (`pink_comic/usaspending-federal-spending-search`) | Pay per event | 0 | See Store page |
+
+### Apify MCP snippet
+
+```json
+{
+  "mcpServers": {
+    "apify": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@apify/actors-mcp-server",
+        "--actors",
+        "publicrecords/usaspending-awards-scraper"
+      ],
+      "env": {
+        "APIFY_TOKEN": "YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+### Apify API snippet
+
+```bash
+curl -X POST "https://api.apify.com/v2/acts/publicrecords~usaspending-awards-scraper/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{ /* use the public input form on the Actor Store page */ }'
+```
+
+Related: [govcon-opportunity-feed](https://geminigeorge22.github.io/publicrecords-comparisons/actors/govcon-opportunity-feed/), [grants-gov-scraper](https://geminigeorge22.github.io/publicrecords-comparisons/actors/grants-gov-scraper/)
+
+## TED Tenders Daily: EU procurement notices from Tenders
+
+Which EU tenders were published today? Returns TED (Tenders Electronic Daily) notices with buyer, CPV, value, deadline and source link.
+
+- Store: https://apify.com/publicrecords/eu-ted-notices-scraper
+- Actor ID: `1hKgWhRY5iLiVdfdR`
+- Comparison page: https://geminigeorge22.github.io/publicrecords-comparisons/actors/eu-ted-notices-scraper/
+- Pricing model: Pay per event (`PAY_PER_EVENT`)
+- Users, last 30 days: 0
+- Users, all time: 3
+- Total runs: 176
+
+| Event | Primary | USD price by Store plan |
+| --- | --- | --- |
+| Result row (`apify-default-dataset-item`) | yes | $0.003 (FREE) / $0.0027 (Bronze) / $0.0024 (Silver) / $0.0021 (Gold+) |
+| Actor Start (`apify-actor-start`) | no | $0.0024 |
+
+### Store comparison
+
+| Actor | Pricing | Users, last 30 days | MCP |
+| --- | --- | --- | --- |
+| [TED Tenders Daily: EU procurement notices from Tenders](https://apify.com/publicrecords/eu-ted-notices-scraper) (`publicrecords/eu-ted-notices-scraper`) | Pay per event: Result row (primary): $0.003 (FREE) / $0.0027 (Bronze) / $0.0024 (Silver) / $0.0021 (Gold+); Actor Start: $0.0024 | 0 | Yes - `npx @apify/actors-mcp-server --actors publicrecords/eu-ted-notices-scraper` |
+| [EU TED Tenders Scraper — Public Procurement & RFP Data](https://apify.com/foxlabs/ted-tenders) (`foxlabs/ted-tenders`) | Pay per event | 21 | See Store page |
+| [TED Europa Scraper: EU Public Procurement Tenders](https://apify.com/dltik/ted-europa-scraper) (`dltik/ted-europa-scraper`) | Pay per event | 12 | See Store page |
+| [EU TED Tenders Scraper - Public Procurement Contracts API](https://apify.com/scrapers_lat/eu-ted-tenders-scraper) (`scrapers_lat/eu-ted-tenders-scraper`) | Pay per event | 7 | See Store page |
+| [EU TED Tender Monitor — Government Tender Alerts API](https://apify.com/nexgendata/eu-ted-tender-monitor) (`nexgendata/eu-ted-tender-monitor`) | Pay per event | 1 | See Store page |
+
+### Apify MCP snippet
+
+```json
+{
+  "mcpServers": {
+    "apify": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@apify/actors-mcp-server",
+        "--actors",
+        "publicrecords/eu-ted-notices-scraper"
+      ],
+      "env": {
+        "APIFY_TOKEN": "YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+### Apify API snippet
+
+```bash
+curl -X POST "https://api.apify.com/v2/acts/publicrecords~eu-ted-notices-scraper/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{ /* use the public input form on the Actor Store page */ }'
+```
+
+Related: [uk-find-a-tender-scraper](https://geminigeorge22.github.io/publicrecords-comparisons/actors/uk-find-a-tender-scraper/), [govcon-opportunity-feed](https://geminigeorge22.github.io/publicrecords-comparisons/actors/govcon-opportunity-feed/)
+
+## Find a Tender & Contracts Finder: UK government tenders
+
+Which UK government tenders were published today? Returns Find a Tender and Contracts Finder notices with buyer, value, deadline and source link.
+
+- Store: https://apify.com/publicrecords/uk-find-a-tender-scraper
+- Actor ID: `kpeiZ2NgS9nQIV4Kg`
+- Comparison page: https://geminigeorge22.github.io/publicrecords-comparisons/actors/uk-find-a-tender-scraper/
+- Pricing model: Pay per event (`PAY_PER_EVENT`)
+- Users, last 30 days: 0
+- Users, all time: 2
+- Total runs: 217
+
+| Event | Primary | USD price by Store plan |
+| --- | --- | --- |
+| Result (`apify-default-dataset-item`) | yes | $0.003 (FREE) / $0.0027 (Bronze) / $0.0024 (Silver) / $0.0021 (Gold+) |
+| Actor Start (`apify-actor-start`) | no | $0.0008 |
+
+### Store comparison
+
+| Actor | Pricing | Users, last 30 days | MCP |
+| --- | --- | --- | --- |
+| [Find a Tender & Contracts Finder: UK government tenders](https://apify.com/publicrecords/uk-find-a-tender-scraper) (`publicrecords/uk-find-a-tender-scraper`) | Pay per event: Result (primary): $0.003 (FREE) / $0.0027 (Bronze) / $0.0024 (Silver) / $0.0021 (Gold+); Actor Start: $0.0008 | 0 | Yes - `npx @apify/actors-mcp-server --actors publicrecords/uk-find-a-tender-scraper` |
+| [UK Tenders Scraper - Contracts Finder & Find a Tender (OCDS)](https://apify.com/neverempty/uk-tenders-scraper) (`neverempty/uk-tenders-scraper`) | Pay per event | 9 | See Store page |
+| [UK Government Tenders & Contracts Finder](https://apify.com/ciel_labs/uk-government-tenders-contracts-finder) (`ciel_labs/uk-government-tenders-contracts-finder`) | Pay per event | 17 | See Store page |
+| [Global Public Tenders & Government Contracts Scraper](https://apify.com/lofomachines/public-tenders-scraper) (`lofomachines/public-tenders-scraper`) | Pay per event | 5 | See Store page |
+| [Public Tenders Scraper - Government Procurement Data](https://apify.com/logiover/global-public-tenders-scraper) (`logiover/global-public-tenders-scraper`) | Pay per event | 4 | See Store page |
+
+### Apify MCP snippet
+
+```json
+{
+  "mcpServers": {
+    "apify": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@apify/actors-mcp-server",
+        "--actors",
+        "publicrecords/uk-find-a-tender-scraper"
+      ],
+      "env": {
+        "APIFY_TOKEN": "YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+### Apify API snippet
+
+```bash
+curl -X POST "https://api.apify.com/v2/acts/publicrecords~uk-find-a-tender-scraper/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{ /* use the public input form on the Actor Store page */ }'
+```
+
+Related: [eu-ted-notices-scraper](https://geminigeorge22.github.io/publicrecords-comparisons/actors/eu-ted-notices-scraper/), [govcon-opportunity-feed](https://geminigeorge22.github.io/publicrecords-comparisons/actors/govcon-opportunity-feed/)
+
+## City Council Meeting Minutes & Agendas Scraper (Legistar)
+
+City council meeting scraper for Legistar: pull meetings for public Legistar cities by date range, with body, date, agenda and minutes status and links (PDF when posted), optional agenda item titles and the official source link. No login.
+
+- Store: https://apify.com/publicrecords/legistar-meetings-scraper
+- Actor ID: `i2i7vnKnDjv5Ahg6G`
+- Comparison page: https://geminigeorge22.github.io/publicrecords-comparisons/actors/legistar-meetings-scraper/
+- Pricing model: Pay per event (`PAY_PER_EVENT`)
+- Users, last 30 days: 1
+- Users, all time: 4
+- Total runs: 172
+
+| Event | Primary | USD price by Store plan |
+| --- | --- | --- |
+| Result row (`apify-default-dataset-item`) | yes | $0.002 (FREE) / $0.0018 (Bronze) / $0.0016 (Silver) / $0.0014 (Gold+) |
+| Actor Start (`apify-actor-start`) | no | $0.0016 |
+
+### Store comparison
+
+| Actor | Pricing | Users, last 30 days | MCP |
+| --- | --- | --- | --- |
+| [City Council Meeting Minutes & Agendas Scraper (Legistar)](https://apify.com/publicrecords/legistar-meetings-scraper) (`publicrecords/legistar-meetings-scraper`) | Pay per event: Result row (primary): $0.002 (FREE) / $0.0018 (Bronze) / $0.0016 (Silver) / $0.0014 (Gold+); Actor Start: $0.0016 | 1 | Yes - `npx @apify/actors-mcp-server --actors publicrecords/legistar-meetings-scraper` |
+| [Municipal Council Minutes & Agenda Scraper](https://apify.com/jungle_synthesizer/municipal-council-minutes-agenda-scraper) (`jungle_synthesizer/municipal-council-minutes-agenda-scraper`) | Pay per event | 3 | See Store page |
+| [City Council Agenda Monitor - Legistar Meetings & Votes](https://apify.com/gazidev/council-agenda-monitor) (`gazidev/council-agenda-monitor`) | Pay per event | 2 | See Store page |
+| [City Council Agenda & Legislation Monitor (Legistar)](https://apify.com/opendatalabs/legistar-agenda-monitor) (`opendatalabs/legistar-agenda-monitor`) | Pay per event | 1 | See Store page |
+| [City Council & Public Meeting Transcripts](https://apify.com/catalyst-labs/city-council-meeting-transcripts) (`catalyst-labs/city-council-meeting-transcripts`) | Pay per event | 1 | See Store page |
+
+### Apify MCP snippet
+
+```json
+{
+  "mcpServers": {
+    "apify": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@apify/actors-mcp-server",
+        "--actors",
+        "publicrecords/legistar-meetings-scraper"
+      ],
+      "env": {
+        "APIFY_TOKEN": "YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+### Apify API snippet
+
+```bash
+curl -X POST "https://api.apify.com/v2/acts/publicrecords~legistar-meetings-scraper/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{ /* use the public input form on the Actor Store page */ }'
+```
+
+Related: [govcon-opportunity-feed](https://geminigeorge22.github.io/publicrecords-comparisons/actors/govcon-opportunity-feed/), [uk-find-a-tender-scraper](https://geminigeorge22.github.io/publicrecords-comparisons/actors/uk-find-a-tender-scraper/)
+
+## Ashby Jobs Scraper — New Job Postings Since Any Date
+
+Scrape Ashby jobs and job postings from any Ashby job board, only those published since a date or window (24h, 7d, 30d). Title, location, department, compensation, URL, description. Pay per result.
+
+- Store: https://apify.com/publicrecords/ashby-jobs-scraper
+- Actor ID: `aaopGzZDOqd05CugZ`
+- Comparison page: https://geminigeorge22.github.io/publicrecords-comparisons/actors/ashby-jobs-scraper/
+- Pricing model: Pay per event (`PAY_PER_EVENT`)
+- Users, last 30 days: 1
+- Users, all time: 2
+- Total runs: 94
+
+| Event | Primary | USD price by Store plan |
+| --- | --- | --- |
+| Job posting returned (`job-posting`) | yes | $0.0009 (FREE) / $0.000855 (Bronze) / $0.00081 (Silver) / $0.000765 (Gold+) |
+| Actor Start (`apify-actor-start`) | no | $0.0006 |
+
+### Store comparison
+
+| Actor | Pricing | Users, last 30 days | MCP |
+| --- | --- | --- | --- |
+| [Ashby Jobs Scraper — New Job Postings Since Any Date](https://apify.com/publicrecords/ashby-jobs-scraper) (`publicrecords/ashby-jobs-scraper`) | Pay per event: Job posting returned (primary): $0.0009 (FREE) / $0.000855 (Bronze) / $0.00081 (Silver) / $0.000765 (Gold+); Actor Start: $0.0006 | 1 | Yes - `npx @apify/actors-mcp-server --actors publicrecords/ashby-jobs-scraper` |
+| [Ashby Jobs API](https://apify.com/fantastic-jobs/ashby-jobs-api) (`fantastic-jobs/ashby-jobs-api`) | Pay per event | 83 | See Store page |
+| [Ashby Job Board API | Jobs, Companies & Salary Data](https://apify.com/johnvc/ashby-job-board-scraper) (`johnvc/ashby-job-board-scraper`) | Pay per event | 14 | See Store page |
+| [Ashby Jobs Scraper & API](https://apify.com/jobo.world/ashby-jobs-scraper-api) (`jobo.world/ashby-jobs-scraper-api`) | Pay per event | 7 | See Store page |
+| [Ashby Jobs Scraper & API - Company Job Boards, Salary Numbers](https://apify.com/lergassy/ashby-jobs-scraper) (`lergassy/ashby-jobs-scraper`) | Pay per event | 12 | See Store page |
+
+### Apify MCP snippet
+
+```json
+{
+  "mcpServers": {
+    "apify": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@apify/actors-mcp-server",
+        "--actors",
+        "publicrecords/ashby-jobs-scraper"
+      ],
+      "env": {
+        "APIFY_TOKEN": "YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+### Apify API snippet
+
+```bash
+curl -X POST "https://api.apify.com/v2/acts/publicrecords~ashby-jobs-scraper/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{ /* use the public input form on the Actor Store page */ }'
+```
+
+Related: [lever-jobs-scraper](https://geminigeorge22.github.io/publicrecords-comparisons/actors/lever-jobs-scraper/), [greenhouse-jobs-scraper](https://geminigeorge22.github.io/publicrecords-comparisons/actors/greenhouse-jobs-scraper/), [smartrecruiters-jobs-scraper](https://geminigeorge22.github.io/publicrecords-comparisons/actors/smartrecruiters-jobs-scraper/)
+
+## Lever Jobs Scraper & API: New Postings Since Any Date
+
+Lever jobs scraper: scrape Lever jobs and job postings from any Lever job board, only those created since a date or window (24h, 7d, 30d). Title, location, team, workplace type, URL, description. Pay per result.
+
+- Store: https://apify.com/publicrecords/lever-jobs-scraper
+- Actor ID: `uwCjpEmn3ocV8r9aZ`
+- Comparison page: https://geminigeorge22.github.io/publicrecords-comparisons/actors/lever-jobs-scraper/
+- Pricing model: Pay per event (`PAY_PER_EVENT`)
+- Users, last 30 days: 1
+- Users, all time: 2
+- Total runs: 85
+
+| Event | Primary | USD price by Store plan |
+| --- | --- | --- |
+| Job posting returned (`job-posting`) | yes | $0.0009 (FREE) / $0.000855 (Bronze) / $0.00081 (Silver) / $0.000765 (Gold+) |
+| Actor Start (`apify-actor-start`) | no | $0.0018 |
+
+### Store comparison
+
+| Actor | Pricing | Users, last 30 days | MCP |
+| --- | --- | --- | --- |
+| [Lever Jobs Scraper & API: New Postings Since Any Date](https://apify.com/publicrecords/lever-jobs-scraper) (`publicrecords/lever-jobs-scraper`) | Pay per event: Job posting returned (primary): $0.0009 (FREE) / $0.000855 (Bronze) / $0.00081 (Silver) / $0.000765 (Gold+); Actor Start: $0.0018 | 1 | Yes - `npx @apify/actors-mcp-server --actors publicrecords/lever-jobs-scraper` |
+| [Lever Jobs Scraper & API](https://apify.com/jobo.world/lever-jobs-scraper-api) (`jobo.world/lever-jobs-scraper-api`) | Pay per event | 10 | See Store page |
+| [Lever Jobs Scraper - Tech Company Careers](https://apify.com/benthepythondev/lever-jobs-scraper) (`benthepythondev/lever-jobs-scraper`) | Pay per event | 0 | See Store page |
+| [Lever Jobs Scraper & API — Job Boards, Remote Jobs, Salaries](https://apify.com/lergassy/lever-jobs-scraper) (`lergassy/lever-jobs-scraper`) | Pay per event | 15 | See Store page |
+| [Lever Jobs Scraper & API [$0.99💰] Filters · Auto-Translate](https://apify.com/memo23/lever-jobs-scraper) (`memo23/lever-jobs-scraper`) | Pay per event | 1 | See Store page |
+
+### Apify MCP snippet
+
+```json
+{
+  "mcpServers": {
+    "apify": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@apify/actors-mcp-server",
+        "--actors",
+        "publicrecords/lever-jobs-scraper"
+      ],
+      "env": {
+        "APIFY_TOKEN": "YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+### Apify API snippet
+
+```bash
+curl -X POST "https://api.apify.com/v2/acts/publicrecords~lever-jobs-scraper/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{ /* use the public input form on the Actor Store page */ }'
+```
+
+Related: [ashby-jobs-scraper](https://geminigeorge22.github.io/publicrecords-comparisons/actors/ashby-jobs-scraper/), [greenhouse-jobs-scraper](https://geminigeorge22.github.io/publicrecords-comparisons/actors/greenhouse-jobs-scraper/), [smartrecruiters-jobs-scraper](https://geminigeorge22.github.io/publicrecords-comparisons/actors/smartrecruiters-jobs-scraper/)
+
+## Greenhouse Jobs Scraper & API: New Postings Since Any Date
+
+Greenhouse jobs scraper: scrape Greenhouse jobs and job postings from any Greenhouse job board, only those published since a date or window (24h, 7d, 30d). Title, location, department, URL, description. Pay per result.
+
+- Store: https://apify.com/publicrecords/greenhouse-jobs-scraper
+- Actor ID: `MQKJ08m31wtmSvzAN`
+- Comparison page: https://geminigeorge22.github.io/publicrecords-comparisons/actors/greenhouse-jobs-scraper/
+- Pricing model: Pay per event (`PAY_PER_EVENT`)
+- Users, last 30 days: 0
+- Users, all time: 1
+- Total runs: 89
+
+| Event | Primary | USD price by Store plan |
+| --- | --- | --- |
+| Job posting returned (`job-posting`) | yes | $0.0009 (FREE) / $0.000855 (Bronze) / $0.00081 (Silver) / $0.000765 (Gold+) |
+| Actor Start (`apify-actor-start`) | no | $0.0006 |
+
+### Store comparison
+
+| Actor | Pricing | Users, last 30 days | MCP |
+| --- | --- | --- | --- |
+| [Greenhouse Jobs Scraper & API: New Postings Since Any Date](https://apify.com/publicrecords/greenhouse-jobs-scraper) (`publicrecords/greenhouse-jobs-scraper`) | Pay per event: Job posting returned (primary): $0.0009 (FREE) / $0.000855 (Bronze) / $0.00081 (Silver) / $0.000765 (Gold+); Actor Start: $0.0006 | 0 | Yes - `npx @apify/actors-mcp-server --actors publicrecords/greenhouse-jobs-scraper` |
+| [Greenhouse Jobs API](https://apify.com/fantastic-jobs/greenhouse-jobs-api) (`fantastic-jobs/greenhouse-jobs-api`) | Pay per event | 112 | See Store page |
+| [Greenhouse Jobs Scraper & API](https://apify.com/jobo.world/greenhouse-jobs-scraper-api) (`jobo.world/greenhouse-jobs-scraper-api`) | Pay per event | 33 | See Store page |
+| [Greenhouse Job Board API | Jobs, Companies & New Postings](https://apify.com/johnvc/greenhouse-job-board-api) (`johnvc/greenhouse-job-board-api`) | Pay per event | 14 | See Store page |
+| [💼 Greenhouse Jobs Scraper - Tech Hiring Data](https://apify.com/benthepythondev/greenhouse-jobs-scraper) (`benthepythondev/greenhouse-jobs-scraper`) | Pay per event | 6 | See Store page |
+
+### Apify MCP snippet
+
+```json
+{
+  "mcpServers": {
+    "apify": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@apify/actors-mcp-server",
+        "--actors",
+        "publicrecords/greenhouse-jobs-scraper"
+      ],
+      "env": {
+        "APIFY_TOKEN": "YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+### Apify API snippet
+
+```bash
+curl -X POST "https://api.apify.com/v2/acts/publicrecords~greenhouse-jobs-scraper/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{ /* use the public input form on the Actor Store page */ }'
+```
+
+Related: [ashby-jobs-scraper](https://geminigeorge22.github.io/publicrecords-comparisons/actors/ashby-jobs-scraper/), [lever-jobs-scraper](https://geminigeorge22.github.io/publicrecords-comparisons/actors/lever-jobs-scraper/), [smartrecruiters-jobs-scraper](https://geminigeorge22.github.io/publicrecords-comparisons/actors/smartrecruiters-jobs-scraper/)
+
+## SmartRecruiters Jobs Scraper — New Postings Since Any Date
+
+Scrape open jobs from any SmartRecruiters careers site and return only postings released since a date or window (24h, 7d, 30d). Title, location, department, URL, description. Pay per result.
+
+- Store: https://apify.com/publicrecords/smartrecruiters-jobs-scraper
+- Actor ID: `nhSYePmBhBra4LDwC`
+- Comparison page: https://geminigeorge22.github.io/publicrecords-comparisons/actors/smartrecruiters-jobs-scraper/
+- Pricing model: Pay per event (`PAY_PER_EVENT`)
+- Users, last 30 days: 0
+- Users, all time: 1
+- Total runs: 85
+
+| Event | Primary | USD price by Store plan |
+| --- | --- | --- |
+| Job posting returned (`job-posting`) | yes | $0.0009 (FREE) / $0.000855 (Bronze) / $0.00081 (Silver) / $0.000765 (Gold+) |
+| Actor Start (`apify-actor-start`) | no | $0.0009 |
+
+### Store comparison
+
+| Actor | Pricing | Users, last 30 days | MCP |
+| --- | --- | --- | --- |
+| [SmartRecruiters Jobs Scraper — New Postings Since Any Date](https://apify.com/publicrecords/smartrecruiters-jobs-scraper) (`publicrecords/smartrecruiters-jobs-scraper`) | Pay per event: Job posting returned (primary): $0.0009 (FREE) / $0.000855 (Bronze) / $0.00081 (Silver) / $0.000765 (Gold+); Actor Start: $0.0009 | 0 | Yes - `npx @apify/actors-mcp-server --actors publicrecords/smartrecruiters-jobs-scraper` |
+| [SmartRecruiters Jobs Scraper & API](https://apify.com/jobo.world/smartrecruiters-jobs-scraper-api) (`jobo.world/smartrecruiters-jobs-scraper-api`) | Pay per event | 5 | See Store page |
+| [SmartRecruiters Jobs Scraper & API](https://apify.com/memo23/smartrecruiters-scraper) (`memo23/smartrecruiters-scraper`) | Pay per event | 3 | See Store page |
+| [SmartRecruiters Jobs Scraper — Postings to JSON/CSV](https://apify.com/freshactors/smartrecruiters-jobs-scraper) (`freshactors/smartrecruiters-jobs-scraper`) | Pay per event | 0 | See Store page |
+
+### Apify MCP snippet
+
+```json
+{
+  "mcpServers": {
+    "apify": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@apify/actors-mcp-server",
+        "--actors",
+        "publicrecords/smartrecruiters-jobs-scraper"
+      ],
+      "env": {
+        "APIFY_TOKEN": "YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+### Apify API snippet
+
+```bash
+curl -X POST "https://api.apify.com/v2/acts/publicrecords~smartrecruiters-jobs-scraper/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{ /* use the public input form on the Actor Store page */ }'
+```
+
+Related: [ashby-jobs-scraper](https://geminigeorge22.github.io/publicrecords-comparisons/actors/ashby-jobs-scraper/), [lever-jobs-scraper](https://geminigeorge22.github.io/publicrecords-comparisons/actors/lever-jobs-scraper/), [greenhouse-jobs-scraper](https://geminigeorge22.github.io/publicrecords-comparisons/actors/greenhouse-jobs-scraper/)
+
+## Company LinkedIn URL Finder: Name or Website to Social Links
+
+Find a company's LinkedIn URL from its name, website or Google Maps listing, plus X, YouTube, Instagram and Facebook handles, with evidence. LinkedIn is found from the company's own site, not verified against LinkedIn; Instagram and Facebook are also from the site, not platform-verified.
+
+- Store: https://apify.com/publicrecords/company-social-profile-finder
+- Actor ID: `fSxx6ReGXxolxxABe`
+- Comparison page: https://geminigeorge22.github.io/publicrecords-comparisons/actors/company-social-profile-finder/
+- Pricing model: Pay per event (`PAY_PER_EVENT`)
+- Users, last 30 days: 1
+- Users, all time: 7
+- Total runs: 799
+
+| Event | Primary | USD price by Store plan |
+| --- | --- | --- |
+| Entity resolved (`entity-resolved`) | yes | $0.02 (FREE) / $0.018 (Bronze) / $0.016 (Silver-Diamond) |
+| Actor Start (`apify-actor-start`) | no | $0.0092 |
+| Identity change (`identity-change`) | no | $0.01 (FREE) / $0.009 (Bronze) / $0.008 (Silver-Diamond) |
+
+### Store comparison
+
+| Actor | Pricing | Users, last 30 days | MCP |
+| --- | --- | --- | --- |
+| [Company LinkedIn URL Finder: Name or Website to Social Links](https://apify.com/publicrecords/company-social-profile-finder) (`publicrecords/company-social-profile-finder`) | Pay per event: Entity resolved (primary): $0.02 (FREE) / $0.018 (Bronze) / $0.016 (Silver-Diamond); Actor Start: $0.0092; Identity change: $0.01 (FREE) / $0.009 (Bronze) / $0.008 (Silver-Diamond) | 1 | Yes - `npx @apify/actors-mcp-server --actors publicrecords/company-social-profile-finder` |
+| [LinkedIn Company URL - Mass Profile Finder (no cookie scraper)](https://apify.com/anchor/linkedin-company-url-finder) (`anchor/LinkedIn-company-url-finder`) | Pay per event | 30 | See Store page |
+| [LinkedIn Company Finder - Company Page URL From Any Domain](https://apify.com/s-r/free-linkedin-company-finder---linkedin-address-from-any-site) (`s-r/free-linkedin-company-finder---linkedin-address-from-any-site`) | Pay per event | 57 | See Store page |
+| [Social Media Profile Finder - Company & Brand Socials](https://apify.com/seemuapps/social-profile-finder) (`seemuapps/social-profile-finder`) | Pay per event | 2 | See Store page |
+| [Social Profile Finder | Username Search API](https://apify.com/xtech/social-media-finder-pro) (`xtech/social-media-finder-pro`) | Pay per event | 14 | See Store page |
+
+### Apify MCP snippet
+
+```json
+{
+  "mcpServers": {
+    "apify": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@apify/actors-mcp-server",
+        "--actors",
+        "publicrecords/company-social-profile-finder"
+      ],
+      "env": {
+        "APIFY_TOKEN": "YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+### Apify API snippet
+
+```bash
+curl -X POST "https://api.apify.com/v2/acts/publicrecords~company-social-profile-finder/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{ /* use the public input form on the Actor Store page */ }'
+```
+
+Related: [tech-stack-detector](https://geminigeorge22.github.io/publicrecords-comparisons/actors/tech-stack-detector/)
+
+## Tech Stack Detector: Website Technology Lookup
+
+Find what any website is built with: CMS, ecommerce platform, frameworks, analytics, ad pixels, CDN, hosting, payments and email provider. Bulk URLs, evidence for every match.
+
+- Store: https://apify.com/publicrecords/tech-stack-detector
+- Actor ID: `1e0fiMKTVFVPMbYRg`
+- Comparison page: https://geminigeorge22.github.io/publicrecords-comparisons/actors/tech-stack-detector/
+- Pricing model: Pay per event (`PAY_PER_EVENT`)
+- Users, last 30 days: 0
+- Users, all time: 1
+- Total runs: 33
+
+| Event | Primary | USD price by Store plan |
+| --- | --- | --- |
+| Site analyzed (`site-analyzed`) | yes | $0.0015 (FREE) / $0.00135 (Bronze) / $0.0012 (Silver) / $0.00105 (Gold+) |
+| Actor Start (`apify-actor-start`) | no | $0.001 (FREE) / $0.0009 (Bronze) / $0.0008 (Silver) / $0.0007 (Gold+) |
+
+### Store comparison
+
+| Actor | Pricing | Users, last 30 days | MCP |
+| --- | --- | --- | --- |
+| [Tech Stack Detector: Website Technology Lookup](https://apify.com/publicrecords/tech-stack-detector) (`publicrecords/tech-stack-detector`) | Pay per event: Site analyzed (primary): $0.0015 (FREE) / $0.00135 (Bronze) / $0.0012 (Silver) / $0.00105 (Gold+); Actor Start: $0.001 (FREE) / $0.0009 (Bronze) / $0.0008 (Silver) / $0.0007 (Gold+) | 0 | Yes - `npx @apify/actors-mcp-server --actors publicrecords/tech-stack-detector` |
+| [Tech Stack Detector](https://apify.com/automation-lab/tech-stack-detector) (`automation-lab/tech-stack-detector`) | Pay per event | 33 | See Store page |
+| [Website Technology Stack Detector (BuiltWith Alternative)](https://apify.com/scrapemint/website-tech-stack-detector) (`scrapemint/website-tech-stack-detector`) | Pay per event | 74 | See Store page |
+| [Wappalyzer Alternative — Tech Stack Detector & BuiltWith API](https://apify.com/nexgendata/wappalyzer-replacement) (`nexgendata/wappalyzer-replacement`) | Pay per event | 15 | See Store page |
+| [Website Tech Stack Scanner | Website Technology Detector](https://apify.com/misterkhan/website-tech-stack-scanner) (`misterkhan/website-tech-stack-scanner`) | Pay per event | 20 | See Store page |
+
+### Unified avenues (Apify + FMF Tools MPP / x402)
+
+Two avenues for website diagnostics. The Apify Actor reports the technologies a site is built with (CMS, ecommerce, frameworks, analytics, ad pixels, CDN, hosting, payments and email provider) with evidence for every match, billed per site on Apify. FMF Tools Domain offers pay-per-call MPP / x402 domain health, TLS and HTTP security header checks. inventory.json does not list a technology-stack detector on mpp-domain; the overlapping FMF service is domain and web checks.
+
+| Service | Endpoint | Listed price | Links |
+| --- | --- | --- | --- |
+| [mpp-domain](https://mpp-domain.fmf-x402.workers.dev) | `POST /mpp/domain/report` - Domain health report: registration, DNS, email auth, TLS and HTTP security in one call | $0.005 per call (mpp, x402) | [docs](https://mpp-domain.fmf-x402.workers.dev/docs), [MCP](https://mpp-domain.fmf-x402.workers.dev/mcp), [llms.txt](https://mpp-domain.fmf-x402.workers.dev/llms.txt) |
+| [mpp-domain](https://mpp-domain.fmf-x402.workers.dev) | `POST /http/security-headers` - HTTP security headers grade | $0.002 per call (mpp, x402) | [docs](https://mpp-domain.fmf-x402.workers.dev/docs), [MCP](https://mpp-domain.fmf-x402.workers.dev/mcp), [llms.txt](https://mpp-domain.fmf-x402.workers.dev/llms.txt) |
+
+### Apify MCP snippet
+
+```json
+{
+  "mcpServers": {
+    "apify": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@apify/actors-mcp-server",
+        "--actors",
+        "publicrecords/tech-stack-detector"
+      ],
+      "env": {
+        "APIFY_TOKEN": "YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+### Apify API snippet
+
+```bash
+curl -X POST "https://api.apify.com/v2/acts/publicrecords~tech-stack-detector/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{ /* use the public input form on the Actor Store page */ }'
+```
+
+Related: [company-social-profile-finder](https://geminigeorge22.github.io/publicrecords-comparisons/actors/company-social-profile-finder/), [dns-lookup](https://geminigeorge22.github.io/publicrecords-comparisons/actors/dns-lookup/)
+
+## Google Ads Transparency Scraper: Competitor Ads
+
+Google Ads Transparency Center scraper: enter a competitor's website or advertiser ID, get its new, running and stopped Google ads with first and last shown dates, days shown and ad links. No login, no proxy. Pay per ad.
+
+- Store: https://apify.com/publicrecords/google-ads-transparency-scraper
+- Actor ID: `JoUZygMVSYyHdYUUt`
+- Comparison page: https://geminigeorge22.github.io/publicrecords-comparisons/actors/google-ads-transparency-scraper/
+- Pricing model: Pay per event (`PAY_PER_EVENT`)
+- Users, last 30 days: 1
+- Users, all time: 2
+- Total runs: 47
+
+| Event | Primary | USD price by Store plan |
+| --- | --- | --- |
+| Ad (`ad`) | yes | $0.001 |
+| Actor Start (`apify-actor-start`) | no | $0.002 |
+
+### Store comparison
+
+| Actor | Pricing | Users, last 30 days | MCP |
+| --- | --- | --- | --- |
+| [Google Ads Transparency Scraper: Competitor Ads](https://apify.com/publicrecords/google-ads-transparency-scraper) (`publicrecords/google-ads-transparency-scraper`) | Pay per event: Ad (primary): $0.001; Actor Start: $0.002 | 1 | Yes - `npx @apify/actors-mcp-server --actors publicrecords/google-ads-transparency-scraper` |
+| [Google Ads Transparency Center Scraper & API](https://apify.com/scrapesage/google-ads-transparency-scraper) (`scrapesage/google-ads-transparency-scraper`) | Pay per event | 1616 | See Store page |
+| [Google Ads Scraper](https://apify.com/silva95gustavo/google-ads-scraper) (`silva95gustavo/google-ads-scraper`) | Pay per event | 1324 | See Store page |
+| [Google Ads Transparency Scraper: Ads, Creatives, Asset Download](https://apify.com/memo23/google-ad-transparency-scraper-cheerio) (`memo23/google-ad-transparency-scraper-cheerio`) | Pay per event | 142 | See Store page |
+| [Google Ads Transparency Scraper - Ad Library & Creatives](https://apify.com/s-r/google-ads-transparency) (`s-r/google-ads-transparency`) | Pay per event | 159 | See Store page |
+
+### Apify MCP snippet
+
+```json
+{
+  "mcpServers": {
+    "apify": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@apify/actors-mcp-server",
+        "--actors",
+        "publicrecords/google-ads-transparency-scraper"
+      ],
+      "env": {
+        "APIFY_TOKEN": "YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+### Apify API snippet
+
+```bash
+curl -X POST "https://api.apify.com/v2/acts/publicrecords~google-ads-transparency-scraper/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{ /* use the public input form on the Actor Store page */ }'
+```
+
+Related: [company-social-profile-finder](https://geminigeorge22.github.io/publicrecords-comparisons/actors/company-social-profile-finder/), [tech-stack-detector](https://geminigeorge22.github.io/publicrecords-comparisons/actors/tech-stack-detector/)
+
+## URL to Markdown: Web Page to LLM-Ready Text
+
+URL to Markdown: turn any web page URL into clean, LLM-ready Markdown with title, description, language and canonical URL. Plain HTTP, no browser, so it is fast and cheap for RAG and AI agents.
+
+- Store: https://apify.com/publicrecords/url-to-markdown
+- Actor ID: `6SkcD2R8WneGltkOh`
+- Comparison page: https://geminigeorge22.github.io/publicrecords-comparisons/actors/url-to-markdown/
+- Pricing model: Pay per event (`PAY_PER_EVENT`)
+- Users, last 30 days: 1
+- Users, all time: 2
+- Total runs: 36
+
+| Event | Primary | USD price by Store plan |
+| --- | --- | --- |
+| Page converted (`page-converted`) | yes | $0.0012 (FREE) / $0.00108 (Bronze) / $0.00096 (Silver) / $0.00084 (Gold+) |
+| Actor Start (`apify-actor-start`) | no | $0.002 (FREE) / $0.0018 (Bronze) / $0.001649 (Silver-Diamond) |
+
+### Store comparison
+
+| Actor | Pricing | Users, last 30 days | MCP |
+| --- | --- | --- | --- |
+| [URL to Markdown: Web Page to LLM-Ready Text](https://apify.com/publicrecords/url-to-markdown) (`publicrecords/url-to-markdown`) | Pay per event: Page converted (primary): $0.0012 (FREE) / $0.00108 (Bronze) / $0.00096 (Silver) / $0.00084 (Gold+); Actor Start: $0.002 (FREE) / $0.0018 (Bronze) / $0.001649 (Silver-Diamond) | 1 | Yes - `npx @apify/actors-mcp-server --actors publicrecords/url-to-markdown` |
+| [URL to markdown](https://apify.com/apify/url-to-markdown) (`apify/url-to-markdown`) | Pay per event | 9 | See Store page |
+| [Webpage to Markdown](https://apify.com/extremescrapes/webpage-to-markdown) (`extremescrapes/webpage-to-markdown`) | Pay per event | 6 | See Store page |
+| [Website to Markdown & RAG Chunks for LLMs](https://apify.com/s3nafps/ai-ready-webpage-extractor) (`s3nafps/ai-ready-webpage-extractor`) | Pay per event | 2 | See Store page |
+| [Website To Markdown](https://apify.com/swarmgarden/website-to-markdown) (`swarmgarden/website-to-markdown`) | Pay per event | 0 | See Store page |
+
+### Unified avenues (Apify + FMF Tools MPP / x402)
+
+Two avenues for turning a web page into Markdown. The Apify Actor converts a URL over plain HTTP (no browser) into LLM-ready Markdown, billed on Apify pay-per-event. FMF Tools Read and the FMF Tools Web scrape endpoint offer pay-per-call MPP / x402 access with no Apify account.
+
+| Service | Endpoint | Listed price | Links |
+| --- | --- | --- | --- |
+| [fmf-read](https://fmf-read.fmf-x402.workers.dev) | `POST /mpp/read` - Read a page, PDF or HTML as clean Markdown you can trust | $0.003 per call (mpp, x402) | [docs](https://fmf-read.fmf-x402.workers.dev/docs), [MCP](https://fmf-read.fmf-x402.workers.dev/mcp), [llms.txt](https://fmf-read.fmf-x402.workers.dev/llms.txt) |
+| [mpp-agent-data](https://mpp-agent-data.fmf-x402.workers.dev) | `POST /mpp/web/scrape` - URL to clean Markdown | $0.0015 per call (mpp, x402) | [docs](https://mpp-agent-data.fmf-x402.workers.dev/docs), [MCP](https://mpp-agent-data.fmf-x402.workers.dev/mcp), [llms.txt](https://mpp-agent-data.fmf-x402.workers.dev/llms.txt) |
+
+### Apify MCP snippet
+
+```json
+{
+  "mcpServers": {
+    "apify": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@apify/actors-mcp-server",
+        "--actors",
+        "publicrecords/url-to-markdown"
+      ],
+      "env": {
+        "APIFY_TOKEN": "YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+### Apify API snippet
+
+```bash
+curl -X POST "https://api.apify.com/v2/acts/publicrecords~url-to-markdown/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{ /* use the public input form on the Actor Store page */ }'
+```
+
+Related: [js-page-to-markdown](https://geminigeorge22.github.io/publicrecords-comparisons/actors/js-page-to-markdown/), [pdf-docx-to-markdown](https://geminigeorge22.github.io/publicrecords-comparisons/actors/pdf-docx-to-markdown/)
+
+## PDF to Markdown & Text Extractor: OCR, DOCX, RAG Chunks
+
+PDF to Markdown: turn PDF and Word files into clean Markdown text. Scanned pages are read with OCR, and the text comes split into RAG-ready chunks with heading paths.
+
+- Store: https://apify.com/publicrecords/pdf-docx-to-markdown
+- Actor ID: `GFJ2mtlLfnuEVCuBm`
+- Comparison page: https://geminigeorge22.github.io/publicrecords-comparisons/actors/pdf-docx-to-markdown/
+- Pricing model: Pay per event (`PAY_PER_EVENT`)
+- Users, last 30 days: 1
+- Users, all time: 2
+- Total runs: 18
+
+| Event | Primary | USD price by Store plan |
+| --- | --- | --- |
+| Document converted (`document-converted`) | yes | $0.004 (FREE) / $0.0036 (Bronze) / $0.0032 (Silver) / $0.0028 (Gold+) |
+| Actor Start (`apify-actor-start`) | no | $0.0025 (FREE) / $0.00225 (Bronze) / $0.002 (Silver) / $0.00175 (Gold+) |
+| Extra text page (`extra-page`) | no | $0.0003 (FREE) / $0.00027 (Bronze) / $0.00024 (Silver) / $0.000216 (Gold+) |
+| OCR page (`ocr-page`) | no | $0.002 (FREE) / $0.0018 (Bronze) / $0.0016 (Silver) / $0.0014 (Gold+) |
+
+### Store comparison
+
+| Actor | Pricing | Users, last 30 days | MCP |
+| --- | --- | --- | --- |
+| [PDF to Markdown & Text Extractor: OCR, DOCX, RAG Chunks](https://apify.com/publicrecords/pdf-docx-to-markdown) (`publicrecords/pdf-docx-to-markdown`) | Pay per event: Document converted (primary): $0.004 (FREE) / $0.0036 (Bronze) / $0.0032 (Silver) / $0.0028 (Gold+); Actor Start: $0.0025 (FREE) / $0.00225 (Bronze) / $0.002 (Silver) / $0.00175 (Gold+); Extra text page: $0.0003 (FREE) / $0.00027 (Bronze) / $0.00024 (Silver) / $0.000216 (Gold+); OCR page: $0.002 (FREE) / $0.0018 (Bronze) / $0.0016 (Silver) / $0.0014 (Gold+) | 1 | Yes - `npx @apify/actors-mcp-server --actors publicrecords/pdf-docx-to-markdown` |
+| [PDF to Text Extractor - PDF Parser, PDF to Markdown & OCR](https://apify.com/gochujang/pdf-text-extractor) (`gochujang/pdf-text-extractor`) | Pay per event | 28 | See Store page |
+| [PDF to Markdown & JSON Converter (Docling)](https://apify.com/actorzlab/docling-pdf-converter) (`actorzlab/docling-pdf-converter`) | Pay per event | 3 | See Store page |
+| [PDF Text Extractor — Markdown, OCR & Metadata](https://apify.com/memo23/pdf-text-extractor) (`memo23/pdf-text-extractor`) | Pay per event | 172 | See Store page |
+| [PDF OCR Extractor — scanned PDFs to text (Arabic + English)](https://apify.com/amanatools/pdf-ocr-extractor) (`amanatools/pdf-ocr-extractor`) | Pay per event | 11 | See Store page |
+
+### Unified avenues (Apify + FMF Tools MPP / x402)
+
+Two avenues for document-to-Markdown. The Apify Actor converts PDF and Word files, with OCR for scanned pages and RAG-ready chunks, billed on Apify pay-per-event. FMF Tools Doc Tools and FMF Tools Read offer pay-per-call MPP / x402 endpoints for PDF, DOCX and page-or-PDF Markdown.
+
+| Service | Endpoint | Listed price | Links |
+| --- | --- | --- | --- |
+| [mpp-docs](https://mpp-docs.fmf-x402.workers.dev) | `POST /mpp/pdf/markdown` - PDF to Markdown | $0.005 per call (mpp, x402) | [docs](https://mpp-docs.fmf-x402.workers.dev/docs), [MCP](https://mpp-docs.fmf-x402.workers.dev/mcp), [llms.txt](https://mpp-docs.fmf-x402.workers.dev/llms.txt) |
+| [mpp-docs](https://mpp-docs.fmf-x402.workers.dev) | `POST /mpp/docx/markdown` - DOCX to Markdown | $0.003 per call (mpp, x402) | [docs](https://mpp-docs.fmf-x402.workers.dev/docs), [MCP](https://mpp-docs.fmf-x402.workers.dev/mcp), [llms.txt](https://mpp-docs.fmf-x402.workers.dev/llms.txt) |
+| [mpp-docs](https://mpp-docs.fmf-x402.workers.dev) | `POST /mpp/doc/markdown` - Any document to Markdown | $0.005 per call (mpp, x402) | [docs](https://mpp-docs.fmf-x402.workers.dev/docs), [MCP](https://mpp-docs.fmf-x402.workers.dev/mcp), [llms.txt](https://mpp-docs.fmf-x402.workers.dev/llms.txt) |
+| [mpp-docs](https://mpp-docs.fmf-x402.workers.dev) | `POST /mpp/image/ocr` - Image OCR | $0.004 per call (mpp, x402) | [docs](https://mpp-docs.fmf-x402.workers.dev/docs), [MCP](https://mpp-docs.fmf-x402.workers.dev/mcp), [llms.txt](https://mpp-docs.fmf-x402.workers.dev/llms.txt) |
+| [mpp-docs](https://mpp-docs.fmf-x402.workers.dev) | `POST /mpp/text/chunk` - Text chunking for RAG | $0.001 per call (mpp, x402) | [docs](https://mpp-docs.fmf-x402.workers.dev/docs), [MCP](https://mpp-docs.fmf-x402.workers.dev/mcp), [llms.txt](https://mpp-docs.fmf-x402.workers.dev/llms.txt) |
+| [fmf-read](https://fmf-read.fmf-x402.workers.dev) | `POST /mpp/read` - Read a page, PDF or HTML as clean Markdown you can trust | $0.003 per call (mpp, x402) | [docs](https://fmf-read.fmf-x402.workers.dev/docs), [MCP](https://fmf-read.fmf-x402.workers.dev/mcp), [llms.txt](https://fmf-read.fmf-x402.workers.dev/llms.txt) |
+
+### Apify MCP snippet
+
+```json
+{
+  "mcpServers": {
+    "apify": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@apify/actors-mcp-server",
+        "--actors",
+        "publicrecords/pdf-docx-to-markdown"
+      ],
+      "env": {
+        "APIFY_TOKEN": "YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+### Apify API snippet
+
+```bash
+curl -X POST "https://api.apify.com/v2/acts/publicrecords~pdf-docx-to-markdown/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{ /* use the public input form on the Actor Store page */ }'
+```
+
+Related: [url-to-markdown](https://geminigeorge22.github.io/publicrecords-comparisons/actors/url-to-markdown/), [js-page-to-markdown](https://geminigeorge22.github.io/publicrecords-comparisons/actors/js-page-to-markdown/)
+
+## JavaScript Page to Markdown: Render JS Web Pages + Screenshot
+
+Render JavaScript-heavy web pages (React, Vue, Angular, SPAs) in a real Chromium browser and get clean, LLM-ready Markdown with title, metadata and an optional screenshot. Web fetch for RAG and AI agents. Pay per page.
+
+- Store: https://apify.com/publicrecords/js-page-to-markdown
+- Actor ID: `GNwImQMWH9qZtuIaY`
+- Comparison page: https://geminigeorge22.github.io/publicrecords-comparisons/actors/js-page-to-markdown/
+- Pricing model: Pay per event (`PAY_PER_EVENT`)
+- Users, last 30 days: 1
+- Users, all time: 2
+- Total runs: 39
+
+| Event | Primary | USD price by Store plan |
+| --- | --- | --- |
+| Page rendered (`page-rendered`) | yes | $0.0015 (FREE) / $0.00135 (Bronze) / $0.0012 (Silver) / $0.00105 (Gold+) |
+| Actor Start (`apify-actor-start`) | no | $0.002 (FREE) / $0.001816 (Bronze-Diamond) |
+| Screenshot (`screenshot`) | no | $0.001 (FREE) / $0.0009 (Bronze) / $0.0008 (Silver) / $0.000721 (Gold+) |
+
+### Store comparison
+
+| Actor | Pricing | Users, last 30 days | MCP |
+| --- | --- | --- | --- |
+| [JavaScript Page to Markdown: Render JS Web Pages + Screenshot](https://apify.com/publicrecords/js-page-to-markdown) (`publicrecords/js-page-to-markdown`) | Pay per event: Page rendered (primary): $0.0015 (FREE) / $0.00135 (Bronze) / $0.0012 (Silver) / $0.00105 (Gold+); Actor Start: $0.002 (FREE) / $0.001816 (Bronze-Diamond); Screenshot: $0.001 (FREE) / $0.0009 (Bronze) / $0.0008 (Silver) / $0.000721 (Gold+) | 1 | Yes - `npx @apify/actors-mcp-server --actors publicrecords/js-page-to-markdown` |
+| [Website Content Crawler](https://apify.com/apify/website-content-crawler) (`apify/website-content-crawler`) | Free | 12004 | See Store page |
+| [RAG Web Browser](https://apify.com/apify/rag-web-browser) (`apify/rag-web-browser`) | Pay per event | 21530 | See Store page |
+| [Fetch URL, Website & Web Page to HTML/Markdown/Text — Unblocker](https://apify.com/shelvick/smart-page-fetcher) (`shelvick/smart-page-fetcher`) | Pay per event | 38 | See Store page |
+| [Website Content Crawler - Markdown, 45 Fields](https://apify.com/parseforge/website-content-crawler) (`parseforge/website-content-crawler`) | Pay per event | 26 | See Store page |
+
+### Unified avenues (Apify + FMF Tools MPP / x402)
+
+Two avenues for JavaScript-rendered pages. The Apify Actor renders a page in Chromium and returns Markdown plus an optional screenshot, billed on Apify pay-per-event. FMF Tools Browser offers pay-per-call MPP render and screenshot endpoints with no Apify account.
+
+| Service | Endpoint | Listed price | Links |
+| --- | --- | --- | --- |
+| [mpp-browser](https://mpp-browser.fmf-x402.workers.dev) | `POST /mpp/browser/render` - Render a JS-heavy page to Markdown, text or HTML | $0.004 per call (mpp, x402) | [docs](https://mpp-browser.fmf-x402.workers.dev/docs), [MCP](https://mpp-browser.fmf-x402.workers.dev/mcp), [llms.txt](https://mpp-browser.fmf-x402.workers.dev/llms.txt) |
+| [mpp-browser](https://mpp-browser.fmf-x402.workers.dev) | `POST /mpp/browser/screenshot` - Website screenshot (real Chrome, JS rendered) | $0.005 per call (mpp, x402) | [docs](https://mpp-browser.fmf-x402.workers.dev/docs), [MCP](https://mpp-browser.fmf-x402.workers.dev/mcp), [llms.txt](https://mpp-browser.fmf-x402.workers.dev/llms.txt) |
+
+### Apify MCP snippet
+
+```json
+{
+  "mcpServers": {
+    "apify": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@apify/actors-mcp-server",
+        "--actors",
+        "publicrecords/js-page-to-markdown"
+      ],
+      "env": {
+        "APIFY_TOKEN": "YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+### Apify API snippet
+
+```bash
+curl -X POST "https://api.apify.com/v2/acts/publicrecords~js-page-to-markdown/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{ /* use the public input form on the Actor Store page */ }'
+```
+
+Related: [url-to-markdown](https://geminigeorge22.github.io/publicrecords-comparisons/actors/url-to-markdown/), [pdf-docx-to-markdown](https://geminigeorge22.github.io/publicrecords-comparisons/actors/pdf-docx-to-markdown/)
+
+## Email Verifier: Bulk Email Validation, MX & Disposable Check
+
+Bulk email verifier: a domain, MX, and disposable-domain check for a list of email addresses, plus syntax, role accounts, SPF/DMARC and typo fixes, with a verdict per email. It does not send mail and it does not check the mailbox.
+
+- Store: https://apify.com/publicrecords/email-verifier
+- Actor ID: `lNhYfA5OXw5TTmEET`
+- Comparison page: https://geminigeorge22.github.io/publicrecords-comparisons/actors/email-verifier/
+- Pricing model: Pay per event (`PAY_PER_EVENT`)
+- Users, last 30 days: 0
+- Users, all time: 1
+- Total runs: 33
+
+| Event | Primary | USD price by Store plan |
+| --- | --- | --- |
+| Email verified (`email-verified`) | yes | $0.0005 (FREE) / $0.00045 (Bronze) / $0.0004 (Silver) / $0.00035 (Gold+) |
+| Actor Start (`apify-actor-start`) | no | $0.0005 (FREE) / $0.00045 (Bronze) / $0.0004 (Silver) / $0.00035 (Gold+) |
+
+### Store comparison
+
+| Actor | Pricing | Users, last 30 days | MCP |
+| --- | --- | --- | --- |
+| [Email Verifier: Bulk Email Validation, MX & Disposable Check](https://apify.com/publicrecords/email-verifier) (`publicrecords/email-verifier`) | Pay per event: Email verified (primary): $0.0005 (FREE) / $0.00045 (Bronze) / $0.0004 (Silver) / $0.00035 (Gold+); Actor Start: $0.0005 (FREE) / $0.00045 (Bronze) / $0.0004 (Silver) / $0.00035 (Gold+) | 0 | Yes - `npx @apify/actors-mcp-server --actors publicrecords/email-verifier` |
+| [Email Verifier & Validator | Bulk Email Verification](https://apify.com/michael.g/email-verifier-validator) (`michael.g/email-verifier-validator`) | Pay per event | 471 | See Store page |
+| [Bulk Email Verifier & Validator — BounceVerify $0.89/1k](https://apify.com/bounceverify/bounceverify-email-verifier) (`bounceverify/bounceverify-email-verifier`) | Pay per event | 3195 | See Store page |
+| [Clean Email Verifier](https://apify.com/corner_cutter/clean-email-verifier) (`corner_cutter/clean-email-verifier`) | Pay per event | 8 | See Store page |
+| [Email List Validator & Cleaner - 99% Accuracy, Bulk API](https://apify.com/clearpath/email-validation-api) (`clearpath/email-validation-api`) | Pay per event | 7 | See Store page |
+
+### Unified avenues (Apify + FMF Tools MPP / x402)
+
+Two avenues for email-domain checks. The Apify Actor is a bulk domain, MX, and disposable-domain check (plus syntax, role accounts, SPF/DMARC and typo fixes). It does not send mail and it does not check the mailbox. FMF Tools Domain and FMF Tools Utilities offer pay-per-call MPP / x402 endpoints for email authentication audits and no-send email verification.
+
+| Service | Endpoint | Listed price | Links |
+| --- | --- | --- | --- |
+| [mpp-domain](https://mpp-domain.fmf-x402.workers.dev) | `POST /email/auth` - Email authentication audit (SPF, DMARC, DKIM, MX, BIMI, MTA-STS) | $0.002 per call (mpp, x402) | [docs](https://mpp-domain.fmf-x402.workers.dev/docs), [MCP](https://mpp-domain.fmf-x402.workers.dev/mcp), [llms.txt](https://mpp-domain.fmf-x402.workers.dev/llms.txt) |
+| [mpp-domain](https://mpp-domain.fmf-x402.workers.dev) | `POST /mpp/domain/report` - Domain health report: registration, DNS, email auth, TLS and HTTP security in one call | $0.005 per call (mpp, x402) | [docs](https://mpp-domain.fmf-x402.workers.dev/docs), [MCP](https://mpp-domain.fmf-x402.workers.dev/mcp), [llms.txt](https://mpp-domain.fmf-x402.workers.dev/llms.txt) |
+| [mpp-tools](https://mpp-tools.fmf-x402.workers.dev) | `POST /mpp/email/verify` - Email address verification (no-send) | $0.002 per call (mpp, x402) | [docs](https://mpp-tools.fmf-x402.workers.dev/docs), [MCP](https://mpp-tools.fmf-x402.workers.dev/mcp), [llms.txt](https://mpp-tools.fmf-x402.workers.dev/llms.txt) |
+| [mpp-tools](https://mpp-tools.fmf-x402.workers.dev) | `POST /mpp/dns/email-auth` - Email auth check: MX, SPF, DMARC, DKIM, MTA-STS, BIMI | $0.0005 per call (mpp, x402) | [docs](https://mpp-tools.fmf-x402.workers.dev/docs), [MCP](https://mpp-tools.fmf-x402.workers.dev/mcp), [llms.txt](https://mpp-tools.fmf-x402.workers.dev/llms.txt) |
+
+### Apify MCP snippet
+
+```json
+{
+  "mcpServers": {
+    "apify": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@apify/actors-mcp-server",
+        "--actors",
+        "publicrecords/email-verifier"
+      ],
+      "env": {
+        "APIFY_TOKEN": "YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+### Apify API snippet
+
+```bash
+curl -X POST "https://api.apify.com/v2/acts/publicrecords~email-verifier/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{ /* use the public input form on the Actor Store page */ }'
+```
+
+Related: [dns-lookup](https://geminigeorge22.github.io/publicrecords-comparisons/actors/dns-lookup/), [phone-number-validator](https://geminigeorge22.github.io/publicrecords-comparisons/actors/phone-number-validator/)
+
+## DNS Lookup: Bulk DNS Records, MX, SPF and DMARC Checker
+
+Look up DNS records for a list of domains: A, AAAA, CNAME, MX, NS, TXT, SOA and CAA, with SPF and DMARC checks, email provider and DNSSEC status. One clean row per domain.
+
+- Store: https://apify.com/publicrecords/dns-lookup
+- Actor ID: `ujD5WIFbH7R5K0ufQ`
+- Comparison page: https://geminigeorge22.github.io/publicrecords-comparisons/actors/dns-lookup/
+- Pricing model: Pay per event (`PAY_PER_EVENT`)
+- Users, last 30 days: 0
+- Users, all time: 1
+- Total runs: 33
+
+| Event | Primary | USD price by Store plan |
+| --- | --- | --- |
+| Domain looked up (`domain-looked-up`) | yes | $0.0008 (FREE) / $0.00072 (Bronze) / $0.00064 (Silver) / $0.00056 (Gold+) |
+| Actor Start (`apify-actor-start`) | no | $0.001 (FREE) / $0.0009 (Bronze) / $0.0008 (Silver) / $0.0007 (Gold+) |
+
+### Store comparison
+
+| Actor | Pricing | Users, last 30 days | MCP |
+| --- | --- | --- | --- |
+| [DNS Lookup: Bulk DNS Records, MX, SPF and DMARC Checker](https://apify.com/publicrecords/dns-lookup) (`publicrecords/dns-lookup`) | Pay per event: Domain looked up (primary): $0.0008 (FREE) / $0.00072 (Bronze) / $0.00064 (Silver) / $0.00056 (Gold+); Actor Start: $0.001 (FREE) / $0.0009 (Bronze) / $0.0008 (Silver) / $0.0007 (Gold+) | 0 | Yes - `npx @apify/actors-mcp-server --actors publicrecords/dns-lookup` |
+| [DNS Lookup](https://apify.com/superlativetech/dns-lookup) (`superlativetech/dns-lookup`) | Free | 16 | See Store page |
+| [DNS Lookup – Bulk DNS Records, MX, SPF, DMARC & Reverse DNS](https://apify.com/gazidev/bulk-dns-lookup) (`gazidev/bulk-dns-lookup`) | Pay per event | 23 | See Store page |
+| [DNS Record & Whois Lookup](https://apify.com/onescales/dns-record-whois-lookup) (`onescales/dns-record-whois-lookup`) | Pay per event | 3 | See Store page |
+| [DNS lookup API:  Intelligence & Security Analyzer](https://apify.com/njoylab/apify-dns) (`njoylab/apify-dns`) | Pay per event | 2 | See Store page |
+
+### Unified avenues (Apify + FMF Tools MPP / x402)
+
+Two avenues for DNS and email-auth records. The Apify Actor looks up A, AAAA, CNAME, MX, NS, TXT, SOA and CAA for a list of domains, with SPF and DMARC checks, billed per domain on Apify. FMF Tools Utilities and FMF Tools Domain offer pay-per-call MPP / x402 DNS and email-authentication endpoints.
+
+| Service | Endpoint | Listed price | Links |
+| --- | --- | --- | --- |
+| [mpp-tools](https://mpp-tools.fmf-x402.workers.dev) | `POST /mpp/dns/lookup` - DNS lookup (all record types) | $0.0005 per call (mpp, x402) | [docs](https://mpp-tools.fmf-x402.workers.dev/docs), [MCP](https://mpp-tools.fmf-x402.workers.dev/mcp), [llms.txt](https://mpp-tools.fmf-x402.workers.dev/llms.txt) |
+| [mpp-tools](https://mpp-tools.fmf-x402.workers.dev) | `POST /mpp/dns/email-auth` - Email auth check: MX, SPF, DMARC, DKIM, MTA-STS, BIMI | $0.0005 per call (mpp, x402) | [docs](https://mpp-tools.fmf-x402.workers.dev/docs), [MCP](https://mpp-tools.fmf-x402.workers.dev/mcp), [llms.txt](https://mpp-tools.fmf-x402.workers.dev/llms.txt) |
+| [mpp-tools](https://mpp-tools.fmf-x402.workers.dev) | `POST /mpp/dns/propagation` - DNS propagation check across 5 public resolvers | $0.0005 per call (mpp, x402) | [docs](https://mpp-tools.fmf-x402.workers.dev/docs), [MCP](https://mpp-tools.fmf-x402.workers.dev/mcp), [llms.txt](https://mpp-tools.fmf-x402.workers.dev/llms.txt) |
+| [mpp-domain](https://mpp-domain.fmf-x402.workers.dev) | `POST /email/auth` - Email authentication audit (SPF, DMARC, DKIM, MX, BIMI, MTA-STS) | $0.002 per call (mpp, x402) | [docs](https://mpp-domain.fmf-x402.workers.dev/docs), [MCP](https://mpp-domain.fmf-x402.workers.dev/mcp), [llms.txt](https://mpp-domain.fmf-x402.workers.dev/llms.txt) |
+| [mpp-domain](https://mpp-domain.fmf-x402.workers.dev) | `POST /mpp/domain/report` - Domain health report: registration, DNS, email auth, TLS and HTTP security in one call | $0.005 per call (mpp, x402) | [docs](https://mpp-domain.fmf-x402.workers.dev/docs), [MCP](https://mpp-domain.fmf-x402.workers.dev/mcp), [llms.txt](https://mpp-domain.fmf-x402.workers.dev/llms.txt) |
+
+### Apify MCP snippet
+
+```json
+{
+  "mcpServers": {
+    "apify": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@apify/actors-mcp-server",
+        "--actors",
+        "publicrecords/dns-lookup"
+      ],
+      "env": {
+        "APIFY_TOKEN": "YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+### Apify API snippet
+
+```bash
+curl -X POST "https://api.apify.com/v2/acts/publicrecords~dns-lookup/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{ /* use the public input form on the Actor Store page */ }'
+```
+
+Related: [email-verifier](https://geminigeorge22.github.io/publicrecords-comparisons/actors/email-verifier/), [tech-stack-detector](https://geminigeorge22.github.io/publicrecords-comparisons/actors/tech-stack-detector/)
+
+## Phone Number Validator: E.164 Format, Country & Line Type
+
+Validate and format phone numbers: valid or possible, E.164, country and line type from the numbering plan. Also builds invoice PDFs. Not a live carrier lookup.
+
+- Store: https://apify.com/publicrecords/phone-number-validator
+- Actor ID: `Pn2Kk3vgbnTxR5ZOc`
+- Comparison page: https://geminigeorge22.github.io/publicrecords-comparisons/actors/phone-number-validator/
+- Pricing model: Pay per event (`PAY_PER_EVENT`)
+- Users, last 30 days: 0
+- Users, all time: 1
+- Total runs: 27
+
+| Event | Primary | USD price by Store plan |
+| --- | --- | --- |
+| Invoice or receipt PDF (`document-generated`) | yes | $0.01 (FREE) / $0.009 (Bronze) / $0.008 (Silver) / $0.007 (Gold+) |
+| Actor Start (`apify-actor-start`) | no | $0.001 (FREE) / $0.0009 (Bronze) / $0.0008 (Silver) / $0.0007 (Gold+) |
+| Barcode SVG (`barcode-generated`) | no | $0.002 (FREE) / $0.0018 (Bronze) / $0.0016 (Silver) / $0.0014 (Gold+) |
+| Payment URI (`pay-uri-generated`) | no | $0.001 (FREE) / $0.0009 (Bronze) / $0.0008 (Silver) / $0.0007 (Gold+) |
+| Phone number parsed (`phone-parsed`) | no | $0.001 (FREE) / $0.0009 (Bronze) / $0.0008 (Silver) / $0.0007 (Gold+) |
+
+### Store comparison
+
+| Actor | Pricing | Users, last 30 days | MCP |
+| --- | --- | --- | --- |
+| [Phone Number Validator: E.164 Format, Country & Line Type](https://apify.com/publicrecords/phone-number-validator) (`publicrecords/phone-number-validator`) | Pay per event: Invoice or receipt PDF (primary): $0.01 (FREE) / $0.009 (Bronze) / $0.008 (Silver) / $0.007 (Gold+); Actor Start: $0.001 (FREE) / $0.0009 (Bronze) / $0.0008 (Silver) / $0.0007 (Gold+); Barcode SVG: $0.002 (FREE) / $0.0018 (Bronze) / $0.0016 (Silver) / $0.0014 (Gold+); Payment URI: $0.001 (FREE) / $0.0009 (Bronze) / $0.0008 (Silver) / $0.0007 (Gold+); Phone number parsed: $0.001 (FREE) / $0.0009 (Bronze) / $0.0008 (Silver) / $0.0007 (Gold+) | 0 | Yes - `npx @apify/actors-mcp-server --actors publicrecords/phone-number-validator` |
+| [Phone Number Validation API - Bulk Validator & Formatter](https://apify.com/pink_comic/phone-number-validation) (`pink_comic/phone-number-validation`) | Pay per event | 5 | See Store page |
+| [📱 Phone Number Lookup - Carrier, Line Type & E.164 Validator](https://apify.com/unrivaled_fortress/phone-lookup) (`unrivaled_fortress/phone-lookup`) | Pay per event | 11 | See Store page |
+| [Phone Number Validator — Carrier, Location & Time Zone](https://apify.com/automation-lab/phone-number-validator) (`automation-lab/phone-number-validator`) | Pay per event | 9 | See Store page |
+| [Phone Number Validator — Bulk Validation, Line Type & Carrier](https://apify.com/zhorex/phone-number-validator) (`zhorex/phone-number-validator`) | Pay per event | 4 | See Store page |
+
+### Unified avenues (Apify + FMF Tools MPP / x402)
+
+Two avenues for identifier and format checks. The Apify Actor validates and formats phone numbers (valid or possible, E.164, country and line type from the numbering plan). It is not a live carrier lookup. FMF Tools Utils is a pay-per-call MPP / x402 utility service for other identifiers and formats (IBAN, GS1, payment-card Luhn checks, and more). inventory.json does not list a phone-number endpoint on mpp-utils.
+
+| Service | Endpoint | Listed price | Links |
+| --- | --- | --- | --- |
+| [mpp-utils](https://mpp-utils.fmf-x402.workers.dev) | `POST /id/iban` - IBAN validator (batch of 100) | $0.001 per call (mpp, x402) | [docs](https://mpp-utils.fmf-x402.workers.dev/docs), [MCP](https://mpp-utils.fmf-x402.workers.dev/mcp), [llms.txt](https://mpp-utils.fmf-x402.workers.dev/llms.txt) |
+| [mpp-utils](https://mpp-utils.fmf-x402.workers.dev) | `POST /id/gs1` - EAN/UPC/GTIN/ISBN check-digit validator | $0.001 per call (mpp, x402) | [docs](https://mpp-utils.fmf-x402.workers.dev/docs), [MCP](https://mpp-utils.fmf-x402.workers.dev/mcp), [llms.txt](https://mpp-utils.fmf-x402.workers.dev/llms.txt) |
+| [mpp-utils](https://mpp-utils.fmf-x402.workers.dev) | `POST /id/card` - Payment card number check (Luhn + brand) | $0.001 per call (mpp, x402) | [docs](https://mpp-utils.fmf-x402.workers.dev/docs), [MCP](https://mpp-utils.fmf-x402.workers.dev/mcp), [llms.txt](https://mpp-utils.fmf-x402.workers.dev/llms.txt) |
+
+### Apify MCP snippet
+
+```json
+{
+  "mcpServers": {
+    "apify": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@apify/actors-mcp-server",
+        "--actors",
+        "publicrecords/phone-number-validator"
+      ],
+      "env": {
+        "APIFY_TOKEN": "YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+### Apify API snippet
+
+```bash
+curl -X POST "https://api.apify.com/v2/acts/publicrecords~phone-number-validator/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{ /* use the public input form on the Actor Store page */ }'
+```
+
+Related: [email-verifier](https://geminigeorge22.github.io/publicrecords-comparisons/actors/email-verifier/), [dns-lookup](https://geminigeorge22.github.io/publicrecords-comparisons/actors/dns-lookup/)
+
+## Wikipedia Search, ECB Exchange Rates & Treasury Yields
+
+Search Wikipedia for article extracts, fetch ECB euro foreign-exchange reference rates, or read the U.S. Treasury par yield curve. Public sources only.
+
+- Store: https://apify.com/publicrecords/wikipedia-search
+- Actor ID: `e40yWa176lqqzjVRp`
+- Comparison page: https://geminigeorge22.github.io/publicrecords-comparisons/actors/wikipedia-search/
+- Pricing model: Pay per event (`PAY_PER_EVENT`)
+- Users, last 30 days: 0
+- Users, all time: 1
+- Total runs: 21
+
+| Event | Primary | USD price by Store plan |
+| --- | --- | --- |
+| Wikipedia, FX or Treasury row (`reference-row`) | yes | $0.001 (FREE) / $0.0009 (Bronze) / $0.0008 (Silver) / $0.0007 (Gold+) |
+| Actor Start (`apify-actor-start`) | no | $0.001 (FREE) / $0.0009 (Bronze) / $0.0008 (Silver) / $0.0007 (Gold+) |
+
+### Store comparison
+
+| Actor | Pricing | Users, last 30 days | MCP |
+| --- | --- | --- | --- |
+| [Wikipedia Search, ECB Exchange Rates & Treasury Yields](https://apify.com/publicrecords/wikipedia-search) (`publicrecords/wikipedia-search`) | Pay per event: Wikipedia, FX or Treasury row (primary): $0.001 (FREE) / $0.0009 (Bronze) / $0.0008 (Silver) / $0.0007 (Gold+); Actor Start: $0.001 (FREE) / $0.0009 (Bronze) / $0.0008 (Silver) / $0.0007 (Gold+) | 0 | Yes - `npx @apify/actors-mcp-server --actors publicrecords/wikipedia-search` |
+| [Wikipedia Search Scraper](https://apify.com/pepeschuster/wikipedia-search-scraper) (`pepeschuster/wikipedia-search-scraper`) | Pay per event | 2 | See Store page |
+| [Wikipedia Scraper](https://apify.com/automation-lab/wikipedia-scraper) (`automation-lab/wikipedia-scraper`) | Pay per event | 16 | See Store page |
+| [Wikipedia Search — Article Lookup to JSON](https://apify.com/oblanceolate_mandola/wikipedia-search) (`oblanceolate_mandola/wikipedia-search`) | Pay per event | 2 | See Store page |
+| [Wikipedia Scraper | $5 / 1k | Fast & Reliable](https://apify.com/fatihtahta/wikipedia-scraper) (`fatihtahta/wikipedia-scraper`) | Pay per event | 0 | See Store page |
+
+### Unified avenues (Apify + FMF Tools MPP / x402)
+
+Two avenues for Wikipedia extracts and public reference series. The Apify Actor searches Wikipedia, fetches ECB euro foreign-exchange reference rates, or reads the U.S. Treasury par yield curve, billed per row on Apify. FMF Tools Web & Data offers pay-per-call MPP / x402 endpoints for Wikipedia search, ECB FX rates and Treasury yields.
+
+| Service | Endpoint | Listed price | Links |
+| --- | --- | --- | --- |
+| [mpp-agent-data](https://mpp-agent-data.fmf-x402.workers.dev) | `POST /mpp/wiki/search` - Wikipedia search with extracts | $0.002 per call (mpp, x402) | [docs](https://mpp-agent-data.fmf-x402.workers.dev/docs), [MCP](https://mpp-agent-data.fmf-x402.workers.dev/mcp), [llms.txt](https://mpp-agent-data.fmf-x402.workers.dev/llms.txt) |
+| [mpp-agent-data](https://mpp-agent-data.fmf-x402.workers.dev) | `POST /mpp/fx/rates` - FX reference rates (ECB) | $0.001 per call (mpp, x402) | [docs](https://mpp-agent-data.fmf-x402.workers.dev/docs), [MCP](https://mpp-agent-data.fmf-x402.workers.dev/mcp), [llms.txt](https://mpp-agent-data.fmf-x402.workers.dev/llms.txt) |
+| [mpp-agent-data](https://mpp-agent-data.fmf-x402.workers.dev) | `POST /mpp/rates/treasury` - U.S. Treasury yield curve | $0.002 per call (mpp, x402) | [docs](https://mpp-agent-data.fmf-x402.workers.dev/docs), [MCP](https://mpp-agent-data.fmf-x402.workers.dev/mcp), [llms.txt](https://mpp-agent-data.fmf-x402.workers.dev/llms.txt) |
+
+### Apify MCP snippet
+
+```json
+{
+  "mcpServers": {
+    "apify": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@apify/actors-mcp-server",
+        "--actors",
+        "publicrecords/wikipedia-search"
+      ],
+      "env": {
+        "APIFY_TOKEN": "YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+### Apify API snippet
+
+```bash
+curl -X POST "https://api.apify.com/v2/acts/publicrecords~wikipedia-search/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{ /* use the public input form on the Actor Store page */ }'
+```
+
+Related: [crossref-papers-doi-lookup](https://geminigeorge22.github.io/publicrecords-comparisons/actors/crossref-papers-doi-lookup/)
+
+## Academic Paper Search & DOI Lookup: Crossref Citations
+
+Search over 180 million scholarly works in Crossref or look up DOIs: title, authors with ORCID, journal, date, citation counts, funders, licences and retraction flags. Clean rows for citations and research.
+
+- Store: https://apify.com/publicrecords/crossref-papers-doi-lookup
+- Actor ID: `pE2kwrXobAJ4JtYIh`
+- Comparison page: https://geminigeorge22.github.io/publicrecords-comparisons/actors/crossref-papers-doi-lookup/
+- Pricing model: Pay per event (`PAY_PER_EVENT`)
+- Users, last 30 days: 0
+- Users, all time: 1
+- Total runs: 18
+
+| Event | Primary | USD price by Store plan |
+| --- | --- | --- |
+| Paper returned (`paper-returned`) | yes | $0.0008 (FREE) / $0.00072 (Bronze) / $0.00064 (Silver) / $0.00056 (Gold+) |
+| Actor Start (`apify-actor-start`) | no | $0.001 (FREE) / $0.0009 (Bronze) / $0.0008 (Silver) / $0.0007 (Gold+) |
+
+### Store comparison
+
+| Actor | Pricing | Users, last 30 days | MCP |
+| --- | --- | --- | --- |
+| [Academic Paper Search & DOI Lookup: Crossref Citations](https://apify.com/publicrecords/crossref-papers-doi-lookup) (`publicrecords/crossref-papers-doi-lookup`) | Pay per event: Paper returned (primary): $0.0008 (FREE) / $0.00072 (Bronze) / $0.00064 (Silver) / $0.00056 (Gold+); Actor Start: $0.001 (FREE) / $0.0009 (Bronze) / $0.0008 (Silver) / $0.0007 (Gold+) | 0 | Yes - `npx @apify/actors-mcp-server --actors publicrecords/crossref-papers-doi-lookup` |
+| [Crossref Scraper | 13 Fields, 50K Works/Run, No API Key](https://apify.com/themineworks/crossref-scholarly-metadata) (`themineworks/crossref-scholarly-metadata`) | Pay per event | 13 | See Store page |
+| [Crossref Academic Paper Search](https://apify.com/ryanclinton/crossref-paper-search) (`ryanclinton/crossref-paper-search`) | Pay per event | 6 | See Store page |
+| [Crossref DOI Scraper - Scholarly Metadata & Citations](https://apify.com/thirdwatch/crossref-doi-scraper) (`thirdwatch/crossref-doi-scraper`) | Pay per event | 1 | See Store page |
+| [Crossref Scraper — Scholarly Works, DOIs & Citations](https://apify.com/hipersoft/crossref-scraper) (`hipersoft/crossref-scraper`) | Pay per event | 1 | See Store page |
+
+### Unified avenues (Apify + FMF Tools MPP / x402)
+
+Two avenues for scholarly papers and DOIs. The Apify Actor searches Crossref or looks up DOIs and returns title, authors with ORCID, journal, date, citation counts, funders, licences and retraction flags, billed per paper on Apify. FMF Tools Research offers pay-per-call MPP paper search and DOI metadata endpoints.
+
+| Service | Endpoint | Listed price | Links |
+| --- | --- | --- | --- |
+| [mpp-research](https://mpp-research.fmf-x402.workers.dev) | `POST /mpp/papers/search` - Scholarly paper search (150M+ works) | $0.002 per call (mpp, x402) | [docs](https://mpp-research.fmf-x402.workers.dev/docs), [MCP](https://mpp-research.fmf-x402.workers.dev/mcp), [llms.txt](https://mpp-research.fmf-x402.workers.dev/llms.txt) |
+| [mpp-research](https://mpp-research.fmf-x402.workers.dev) | `POST /mpp/papers/doi` - Paper metadata by DOI | $0.001 per call (mpp, x402) | [docs](https://mpp-research.fmf-x402.workers.dev/docs), [MCP](https://mpp-research.fmf-x402.workers.dev/mcp), [llms.txt](https://mpp-research.fmf-x402.workers.dev/llms.txt) |
+
+### Apify MCP snippet
+
+```json
+{
+  "mcpServers": {
+    "apify": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@apify/actors-mcp-server",
+        "--actors",
+        "publicrecords/crossref-papers-doi-lookup"
+      ],
+      "env": {
+        "APIFY_TOKEN": "YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+### Apify API snippet
+
+```bash
+curl -X POST "https://api.apify.com/v2/acts/publicrecords~crossref-papers-doi-lookup/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{ /* use the public input form on the Actor Store page */ }'
+```
+
+Related: [wikipedia-search](https://geminigeorge22.github.io/publicrecords-comparisons/actors/wikipedia-search/)
+
+## Calibration Ledger — trust a forecast, with evidence (beta)
+
+Given a claim from an organization (IMF, OECD, Fed/FOMC, SPF, ECB SPF, or a listed issuer), returns that organization's track record: error distribution, intervals, bias, band coverage, worst misses with source links — or honest 'no coverage' (free). Organizations only, never people.
+
+- Store: https://apify.com/publicrecords/calibration-ledger
+- Actor ID: `nff3bVHTmDFCfkTDA`
+- Comparison page: https://geminigeorge22.github.io/publicrecords-comparisons/actors/calibration-ledger/
+- Pricing model: Pay per event (`PAY_PER_EVENT`)
+- Users, last 30 days: 0
+- Users, all time: 1
+- Total runs: 106
+
+| Event | Primary | USD price by Store plan |
+| --- | --- | --- |
+| Score (`score`) | yes | $0.02 |
+| Actor Start (`apify-actor-start`) | no | $0.0006 |
+| Compare (`compare`) | no | $0.05 |
+| Issuer (`issuer`) | no | $0.05 |
+| Lookup (`lookup`) | no | $0.02 (FREE) / $0.018 (Bronze) / $0.016 (Silver-Diamond) |
+| Text (`text`) | no | $0.03 |
+
+### Store comparison
+
+| Actor | Pricing | Users, last 30 days | MCP |
+| --- | --- | --- | --- |
+| [Calibration Ledger — trust a forecast, with evidence (beta)](https://apify.com/publicrecords/calibration-ledger) (`publicrecords/calibration-ledger`) | Pay per event: Score (primary): $0.02; Actor Start: $0.0006; Compare: $0.05; Issuer: $0.05; Lookup: $0.02 (FREE) / $0.018 (Bronze) / $0.016 (Silver-Diamond); Text: $0.03 | 0 | Yes - `npx @apify/actors-mcp-server --actors publicrecords/calibration-ledger` |
+
+No like-for-like Apify Store comparable was present in the live Store search results for “forecast calibration”, “prediction accuracy” on 27 November 2026, 10:51-10:54 AM America/Toronto.
+
+### Apify MCP snippet
+
+```json
+{
+  "mcpServers": {
+    "apify": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@apify/actors-mcp-server",
+        "--actors",
+        "publicrecords/calibration-ledger"
+      ],
+      "env": {
+        "APIFY_TOKEN": "YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+### Apify API snippet
+
+```bash
+curl -X POST "https://api.apify.com/v2/acts/publicrecords~calibration-ledger/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{ /* use the public input form on the Actor Store page */ }'
+```
+
+Related: [wikipedia-search](https://geminigeorge22.github.io/publicrecords-comparisons/actors/wikipedia-search/), [crossref-papers-doi-lookup](https://geminigeorge22.github.io/publicrecords-comparisons/actors/crossref-papers-doi-lookup/)
+
+## Audio Transcriber: Audio to Text, Whisper Speech to Text, SRT
+
+Audio transcriber for audio and video files: speech to text with timestamps, SRT and VTT subtitles. Whisper runs inside the Actor, so there is no outside speech API.
+
+- Store: https://apify.com/publicrecords/audio-file-transcriber
+- Actor ID: `cOTnrYwewFVOfRQHY`
+- Comparison page: https://geminigeorge22.github.io/publicrecords-comparisons/actors/audio-file-transcriber/
+- Pricing model: Pay per event (`PAY_PER_EVENT`)
+- Users, last 30 days: 1
+- Users, all time: 2
+- Total runs: 29
+
+| Event | Primary | USD price by Store plan |
+| --- | --- | --- |
+| Audio minute transcribed (`audio-minute`) | yes | $0.008 (FREE) / $0.007577 (Bronze-Diamond) |
+| Actor Start (`apify-actor-start`) | no | $0.0025 (FREE) / $0.00225 (Bronze) / $0.002 (Silver) / $0.00175 (Gold+) |
+
+### Store comparison
+
+| Actor | Pricing | Users, last 30 days | MCP |
+| --- | --- | --- | --- |
+| [Audio Transcriber: Audio to Text, Whisper Speech to Text, SRT](https://apify.com/publicrecords/audio-file-transcriber) (`publicrecords/audio-file-transcriber`) | Pay per event: Audio minute transcribed (primary): $0.008 (FREE) / $0.007577 (Bronze-Diamond); Actor Start: $0.0025 (FREE) / $0.00225 (Bronze) / $0.002 (Silver) / $0.00175 (Gold+) | 1 | Yes - `npx @apify/actors-mcp-server --actors publicrecords/audio-file-transcriber` |
+| [Media Transcriber · Any URL, RSS & Podcast to Text](https://apify.com/memo23/video-audio-transcriber) (`memo23/video-audio-transcriber`) | Pay per event | 353 | See Store page |
+| [Audio Transcription - Audio to Text, Speech to Text, SRT](https://apify.com/kaz_kakyo/audio-transcriber) (`kaz_kakyo/audio-transcriber`) | Pay per event | 78 | See Store page |
+| [Audio Transcription - Speech to Text, Audio to Text, Whisper](https://apify.com/tidytools/audio-transcriber) (`tidytools/audio-transcriber`) | Pay per event | 321 | See Store page |
+| [Audio Transcriber - Speech to Text](https://apify.com/parseforge/audio-transcriber) (`parseforge/audio-transcriber`) | Pay per event | 2 | See Store page |
+
+### Unified avenues (Apify + FMF Tools MPP / x402)
+
+Two avenues for speech-to-text. The Apify Actor transcribes audio or video files to text with timestamps and SRT/VTT, billed per audio minute on Apify. FMF Tools STT and FMF Tools Doc Tools offer pay-per-call MPP / x402 transcription endpoints.
+
+| Service | Endpoint | Listed price | Links |
+| --- | --- | --- | --- |
+| [mpp-stt](https://mpp-stt.fmf-x402.workers.dev) | `POST /deepgram/transcribe` - Transcribe audio (Deepgram-compatible, Locus path) | $0.008 per call (mpp, x402) | [docs](https://mpp-stt.fmf-x402.workers.dev/docs), [MCP](https://mpp-stt.fmf-x402.workers.dev/mcp), [llms.txt](https://mpp-stt.fmf-x402.workers.dev/llms.txt) |
+| [mpp-stt](https://mpp-stt.fmf-x402.workers.dev) | `POST /v1/listen` - Transcribe audio (Deepgram /v1/listen shape) | $0.008 per call (mpp, x402) | [docs](https://mpp-stt.fmf-x402.workers.dev/docs), [MCP](https://mpp-stt.fmf-x402.workers.dev/mcp), [llms.txt](https://mpp-stt.fmf-x402.workers.dev/llms.txt) |
+| [mpp-docs](https://mpp-docs.fmf-x402.workers.dev) | `POST /mpp/audio/transcribe` - Speech to text | $0.01 per call (mpp, x402) | [docs](https://mpp-docs.fmf-x402.workers.dev/docs), [MCP](https://mpp-docs.fmf-x402.workers.dev/mcp), [llms.txt](https://mpp-docs.fmf-x402.workers.dev/llms.txt) |
+| [mpp-docs](https://mpp-docs.fmf-x402.workers.dev) | `POST /mpp/audio/transcribe-long` - Long audio transcription (up to 30 min) | $0.05 per call (mpp, x402) | [docs](https://mpp-docs.fmf-x402.workers.dev/docs), [MCP](https://mpp-docs.fmf-x402.workers.dev/mcp), [llms.txt](https://mpp-docs.fmf-x402.workers.dev/llms.txt) |
+
+### Apify MCP snippet
+
+```json
+{
+  "mcpServers": {
+    "apify": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@apify/actors-mcp-server",
+        "--actors",
+        "publicrecords/audio-file-transcriber"
+      ],
+      "env": {
+        "APIFY_TOKEN": "YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+### Apify API snippet
+
+```bash
+curl -X POST "https://api.apify.com/v2/acts/publicrecords~audio-file-transcriber/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{ /* use the public input form on the Actor Store page */ }'
+```
+
+Related: [pdf-docx-to-markdown](https://geminigeorge22.github.io/publicrecords-comparisons/actors/pdf-docx-to-markdown/)
+
+## Spotify Play Count Scraper: Monthly Listeners
+
+Spotify play count scraper for streams and monthly listeners: paste a track, album, playlist or artist link and get every track's play count, plus an artist's monthly listeners and followers. Optional streams per day. No login. Pay per track.
+
+- Store: https://apify.com/publicrecords/spotify-play-count-scraper
+- Actor ID: `0xjQlxKqcHAbogwYx`
+- Comparison page: https://geminigeorge22.github.io/publicrecords-comparisons/actors/spotify-play-count-scraper/
+- Pricing model: Pay per event (`PAY_PER_EVENT`)
+- Users, last 30 days: 0
+- Users, all time: 1
+- Total runs: 49
+
+| Event | Primary | USD price by Store plan |
+| --- | --- | --- |
+| Track (`track`) | yes | $0.002 |
+| Actor Start (`apify-actor-start`) | no | $0.002 |
+| Artist (`artist`) | no | $0.005 |
+
+### Store comparison
+
+| Actor | Pricing | Users, last 30 days | MCP |
+| --- | --- | --- | --- |
+| [Spotify Play Count Scraper: Monthly Listeners](https://apify.com/publicrecords/spotify-play-count-scraper) (`publicrecords/spotify-play-count-scraper`) | Pay per event: Track (primary): $0.002; Actor Start: $0.002; Artist: $0.005 | 0 | Yes - `npx @apify/actors-mcp-server --actors publicrecords/spotify-play-count-scraper` |
+| [Spotify Play Count Scraper](https://apify.com/beatanalytics/spotify-play-count-scraper) (`beatanalytics/spotify-play-count-scraper`) | Pay per event | 199 | See Store page |
+| [Spotify Monthly Listeners](https://apify.com/augeas/spotify-monthly-listeners) (`augeas/spotify-monthly-listeners`) | Pay per event | 63 | See Store page |
+| [Spotify Artist : Monthly Listeners & Contact Info Scraper📊📩](https://apify.com/scrapestorm/spotify-artist-monthly-listeners-contact-info-scraper) (`scrapestorm/spotify-artist-monthly-listeners-contact-info-scraper`) | Pay per event | 25 | See Store page |
+| [Spotify Monthly Listeners Scraper](https://apify.com/khadinakbar/spotify-monthly-listeners-scraper) (`khadinakbar/spotify-monthly-listeners-scraper`) | Pay per event | 22 | See Store page |
+
+### Apify MCP snippet
+
+```json
+{
+  "mcpServers": {
+    "apify": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@apify/actors-mcp-server",
+        "--actors",
+        "publicrecords/spotify-play-count-scraper"
+      ],
+      "env": {
+        "APIFY_TOKEN": "YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
+```
+
+### Apify API snippet
+
+```bash
+curl -X POST "https://api.apify.com/v2/acts/publicrecords~spotify-play-count-scraper/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{ /* use the public input form on the Actor Store page */ }'
+```
+
+Related: [audio-file-transcriber](https://geminigeorge22.github.io/publicrecords-comparisons/actors/audio-file-transcriber/)

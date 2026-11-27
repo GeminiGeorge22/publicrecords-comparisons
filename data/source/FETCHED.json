@@ -1,0 +1,24 @@
+{
+  "timezone": "America/Toronto",
+  "sources": [
+    {
+      "path": "data/source/publicrecords-store-28.json",
+      "api": "https://api.apify.com/v2/store?username=publicrecords&limit=100",
+      "fetched_at": "2026-11-27T10:50:39.259062-05:00",
+      "records": 28,
+      "note": "28 publicrecords Actors from the live Store list, written during this build."
+    },
+    {
+      "path": "data/source/store-searches.json",
+      "api": "https://api.apify.com/v2/store?search=<buyer_query>&limit=10",
+      "fetched_at": "2026-11-27T10:54:22.413345-05:00",
+      "note": "Live Store search results used to select competitor rows."
+    },
+    {
+      "path": "data/source/fmf-overlap.json",
+      "api": "/workspace/money-hunt/distribution/comparisons/inventory.json",
+      "fetched_at": "2026-11-27T10:54:06.862579-05:00",
+      "note": "11 overlapping FMF Tools MPP/x402 services, subset of inventory.json."
+    }
+  ]
+}
