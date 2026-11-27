@@ -1,0 +1,9 @@
+# Public GitHub Gists — one per category (published 27 November 2026, 11:35 AM America/Toronto)
+# Each gist links back to GitHub Pages, the Hugging Face dataset, and https://apify.com/publicrecords
+web-to-markdown-rag	https://gist.github.com/GeminiGeorge22/676e56f958d6d09ecb751fba4f1e0ced
+email-phone-dns-techstack	https://gist.github.com/GeminiGeorge22/8606004ad24d21a31f2cc7a7ab5302c1
+ats-jobs	https://gist.github.com/GeminiGeorge22/b2bfc43c3462c54035d1777a19fd88f1
+ecommerce-etsy	https://gist.github.com/GeminiGeorge22/26bc3f1c5ed8d5fd3989bee76d49aad6
+govcon-grants-public-records	https://gist.github.com/GeminiGeorge22/21fcf926f5f284c4b3b877317dd00142
+company-ads	https://gist.github.com/GeminiGeorge22/e23f729ffbf1bbfe7fd8780cdb8e8e6c
+academic-knowledge-media-odds	https://gist.github.com/GeminiGeorge22/7bd03b6fcfc2f3d52b82a1f3fc147050
