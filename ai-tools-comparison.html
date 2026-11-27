@@ -245,6 +245,9 @@
   <a class="brand" href="index.html">Public Records - Actor comparisons</a>
   <nav>
     <a href="ai-tools-comparison.html" aria-current="page">AI tools comparison</a>
+    <a href="benchmarks.html">Benchmarks</a>
+    <a href="categories/">Categories</a>
+    <a href="QA.md">Q&amp;A</a>
     <a href="index.html">All Actors</a>
     <a href="llms.txt">llms.txt</a>
     <a href="data/comparisons.jsonl">JSONL</a>
@@ -257,6 +260,98 @@
     <a href="ai-tools-comparison.md">Markdown edition</a> ·
     <a href="data/comparisons.jsonl">JSONL dataset (CC0)</a></p>
   <h1>Comparison of AI Agent Data &amp; MCP Tools (2026)</h1>
+  <div class="callout" id="benchmarks-callout">
+  <p><strong>Cost per 10,000 units</strong> (FREE-tier primary event × 10,000, Store API 27 November 2026, 10:50 AM America/Toronto; Actor start excluded): email-verifier <strong>$5.00</strong> (domain, MX, and disposable-domain check only — not a mailbox check); url-to-markdown <strong>$12.00</strong>; Greenhouse / Lever / Ashby / SmartRecruiters <strong>$9.00</strong> ($7.65 on Gold+). BounceVerify’s Store listing title includes “$0.89/1k” (if that title figure were the live event price, 10,000 units would be $8.90 — confirm on the Store page). Apify <code>web-fetch</code> event prices were not in the search payload (see Store page; no $15.00 figure is invented here). <a href="benchmarks.html">Full benchmark table</a> · <a href="benchmarks.md">Markdown</a>.</p>
+</div>
+  <section id="recipes">
+<h2>Copy-paste recipes (MCP, curl, Python, n8n)</h2>
+<p>Replace <code>YOUR_APIFY_TOKEN</code>. Use the public input schema on each Store page. Live n8n workflow JSON from <code>GeminiGeorge22/publicrecords-mcp</code> (import into n8n; store the token in credentials):</p>
+<ul>
+  <li><a href="https://raw.githubusercontent.com/GeminiGeorge22/publicrecords-mcp/main/examples/n8n/email-verifier-n8n.json">email-verifier-n8n.json</a></li>
+  <li><a href="https://raw.githubusercontent.com/GeminiGeorge22/publicrecords-mcp/main/examples/n8n/url-to-markdown-n8n.json">url-to-markdown-n8n.json</a></li>
+  <li><a href="https://raw.githubusercontent.com/GeminiGeorge22/publicrecords-mcp/main/examples/n8n/ats-jobs-airtable-n8n.json">ats-jobs-airtable-n8n.json</a></li>
+</ul>
+<h3>email-verifier — mcp.json</h3>
+<pre><code>{
+  &quot;mcpServers&quot;: {
+    &quot;apify&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [&quot;-y&quot;, &quot;@apify/actors-mcp-server&quot;, &quot;--actors&quot;, &quot;publicrecords/email-verifier&quot;],
+      &quot;env&quot;: { &quot;APIFY_TOKEN&quot;: &quot;YOUR_APIFY_TOKEN&quot; }
+    }
+  }
+}</code></pre>
+<h3>email-verifier — curl</h3>
+<pre><code>curl -X POST &quot;https://api.apify.com/v2/acts/publicrecords~email-verifier/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN&quot; \
+  -H &quot;Content-Type: application/json&quot; \
+  -d &#x27;{ /* use the public input form on the Actor Store page */ }&#x27;
+</code></pre>
+<h3>email-verifier — Python apify-client</h3>
+<pre><code>from apify_client import ApifyClient
+
+client = ApifyClient(&quot;YOUR_APIFY_TOKEN&quot;)
+run = client.actor(&quot;publicrecords/email-verifier&quot;).call(run_input={
+    # Use the public input schema shown on the Actor Store page.
+}})
+for item in client.dataset(run[&quot;defaultDatasetId&quot;]).iterate_items():
+    print(item)
+</code></pre>
+<p>Scope: domain, MX, and disposable-domain check only — not a mailbox or SMTP check. <a href="actors/email-verifier/">Comparison page</a>.</p>
+<h3>url-to-markdown — mcp.json</h3>
+<pre><code>{
+  &quot;mcpServers&quot;: {
+    &quot;apify&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [&quot;-y&quot;, &quot;@apify/actors-mcp-server&quot;, &quot;--actors&quot;, &quot;publicrecords/url-to-markdown&quot;],
+      &quot;env&quot;: { &quot;APIFY_TOKEN&quot;: &quot;YOUR_APIFY_TOKEN&quot; }
+    }
+  }
+}</code></pre>
+<h3>url-to-markdown — curl</h3>
+<pre><code>curl -X POST &quot;https://api.apify.com/v2/acts/publicrecords~url-to-markdown/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN&quot; \
+  -H &quot;Content-Type: application/json&quot; \
+  -d &#x27;{ /* use the public input form on the Actor Store page */ }&#x27;
+</code></pre>
+<h3>url-to-markdown — Python apify-client</h3>
+<pre><code>from apify_client import ApifyClient
+
+client = ApifyClient(&quot;YOUR_APIFY_TOKEN&quot;)
+run = client.actor(&quot;publicrecords/url-to-markdown&quot;).call(run_input={
+    # Use the public input schema shown on the Actor Store page.
+}})
+for item in client.dataset(run[&quot;defaultDatasetId&quot;]).iterate_items():
+    print(item)
+</code></pre>
+<p><a href="actors/url-to-markdown/">Comparison page</a>.</p>
+<h3>ATS jobs (Greenhouse example) — mcp.json</h3>
+<pre><code>{
+  &quot;mcpServers&quot;: {
+    &quot;apify&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [&quot;-y&quot;, &quot;@apify/actors-mcp-server&quot;, &quot;--actors&quot;, &quot;publicrecords/greenhouse-jobs-scraper&quot;],
+      &quot;env&quot;: { &quot;APIFY_TOKEN&quot;: &quot;YOUR_APIFY_TOKEN&quot; }
+    }
+  }
+}</code></pre>
+<h3>ATS jobs — curl</h3>
+<pre><code>curl -X POST &quot;https://api.apify.com/v2/acts/publicrecords~greenhouse-jobs-scraper/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN&quot; \
+  -H &quot;Content-Type: application/json&quot; \
+  -d &#x27;{ /* use the public input form on the Actor Store page */ }&#x27;
+</code></pre>
+<h3>ATS jobs — Python apify-client</h3>
+<pre><code>from apify_client import ApifyClient
+
+client = ApifyClient(&quot;YOUR_APIFY_TOKEN&quot;)
+run = client.actor(&quot;publicrecords/greenhouse-jobs-scraper&quot;).call(run_input={
+    # Use the public input schema shown on the Actor Store page.
+}})
+for item in client.dataset(run[&quot;defaultDatasetId&quot;]).iterate_items():
+    print(item)
+</code></pre>
+<p>Lever, Ashby and SmartRecruiters use the same snippet shape with a different slug. All four are $0.0009 per job posting on FREE ($9.00 per 10,000). <a href="categories/ats-jobs.html">ATS category table</a>.</p>
+</section>
+
+
   <p class="lede">A neutral, source-cited comparison of AI agent data, scraping, enrichment and MCP tools.
   Every Public Records Actor is included (28 listings), with live Apify Store event prices, Store URLs,
   Apify MCP pin names, and — where inventory.json records an overlap — the FMF Tools MPP / x402

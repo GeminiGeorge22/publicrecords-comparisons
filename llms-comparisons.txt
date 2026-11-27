@@ -1,0 +1,469 @@
+# Public Records comparison facts (27 November 2026, 10:50 AM America/Toronto)
+
+All Public Records prices below are FREE-tier primary events from the Apify Store API. per_1000 = primary × 1000. per_10000 = primary × 10000. Actor start is extra.
+email-verifier is a domain, MX, and disposable-domain check only — not a mailbox or SMTP check.
+
+## publicrecords/etsy-search-scraper
+title: Etsy Search Scraper — Prices, Bestsellers & Ads
+store: https://apify.com/publicrecords/etsy-search-scraper
+comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/etsy-search-scraper/
+markdown: https://geminigeorge22.github.io/publicrecords-comparisons/actors/etsy-search-scraper.md
+primary_event: Listing row $0.0052
+per_1000: $5.20
+per_10000: $52.00
+actor_start: $0.0045
+users_30_days: 16
+mcp: npx @apify/actors-mcp-server --actors publicrecords/etsy-search-scraper
+mcp_url: https://mcp.apify.com?tools=publicrecords/etsy-search-scraper
+api: POST https://api.apify.com/v2/acts/publicrecords~etsy-search-scraper/run-sync-get-dataset-items
+direct_answer: Etsy Search Scraper — Prices, Bestsellers & Ads (`publicrecords/etsy-search-scraper`) is Listing row $0.0052 on the Apify FREE plan ($5.20 per 1,000 listing rows, plus any Actor start and other events). Store: https://apify.com/publicrecords/etsy-search-scraper. Comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/etsy-search-scraper/. Call it from Apify MCP with `npx @apify/actors-mcp-server --actors publicrecords/etsy-search-scraper` or https://mcp.apify.com?tools=publicrecords/etsy-search-scraper.
+
+## publicrecords/etsy-shop-velocity
+title: Etsy Shop Daily Sales Tracker & Scraper
+store: https://apify.com/publicrecords/etsy-shop-velocity
+comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/etsy-shop-velocity/
+markdown: https://geminigeorge22.github.io/publicrecords-comparisons/actors/etsy-shop-velocity.md
+primary_event: Shop row $0.003
+per_1000: $3.00
+per_10000: $30.00
+actor_start: $0.0001
+users_30_days: 2
+mcp: npx @apify/actors-mcp-server --actors publicrecords/etsy-shop-velocity
+mcp_url: https://mcp.apify.com?tools=publicrecords/etsy-shop-velocity
+api: POST https://api.apify.com/v2/acts/publicrecords~etsy-shop-velocity/run-sync-get-dataset-items
+direct_answer: Etsy Shop Daily Sales Tracker & Scraper (`publicrecords/etsy-shop-velocity`) is Shop row $0.003 on the Apify FREE plan ($3.00 per 1,000 shop rows, plus any Actor start and other events). Store: https://apify.com/publicrecords/etsy-shop-velocity. Comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/etsy-shop-velocity/. Call it from Apify MCP with `npx @apify/actors-mcp-server --actors publicrecords/etsy-shop-velocity` or https://mcp.apify.com?tools=publicrecords/etsy-shop-velocity.
+
+fmf: etsy-movers POST /etsy/movers/today $0.01 https://etsy-movers.fmf-x402.workers.dev/docs
+
+## publicrecords/sports-odds-api
+title: Sports Odds API: BetRivers, Unibet, Paf, Svenska Spel
+store: https://apify.com/publicrecords/sports-odds-api
+comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/sports-odds-api/
+markdown: https://geminigeorge22.github.io/publicrecords-comparisons/actors/sports-odds-api.md
+primary_event: Game with main-line odds from every selected book $0.01
+per_1000: $10.00
+per_10000: $100.00
+actor_start: $0.005
+users_30_days: 2
+mcp: npx @apify/actors-mcp-server --actors publicrecords/sports-odds-api
+mcp_url: https://mcp.apify.com?tools=publicrecords/sports-odds-api
+api: POST https://api.apify.com/v2/acts/publicrecords~sports-odds-api/run-sync-get-dataset-items
+direct_answer: Sports Odds API: BetRivers, Unibet, Paf, Svenska Spel (`publicrecords/sports-odds-api`) is Game with main-line odds from every selected book $0.01 on the Apify FREE plan ($10.00 per 1,000 game with main-line odds from every selected books, plus any Actor start and other events). Store: https://apify.com/publicrecords/sports-odds-api. Comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/sports-odds-api/. Call it from Apify MCP with `npx @apify/actors-mcp-server --actors publicrecords/sports-odds-api` or https://mcp.apify.com?tools=publicrecords/sports-odds-api.
+
+## publicrecords/tennis-scores-api
+title: Tennis Scores API: ATP & WTA Live Scores, Results, Rankings
+store: https://apify.com/publicrecords/tennis-scores-api
+comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/tennis-scores-api/
+markdown: https://geminigeorge22.github.io/publicrecords-comparisons/actors/tennis-scores-api.md
+primary_event: Match or ranking row $0.002
+per_1000: $2.00
+per_10000: $20.00
+actor_start: $0.00005
+users_30_days: 1
+mcp: npx @apify/actors-mcp-server --actors publicrecords/tennis-scores-api
+mcp_url: https://mcp.apify.com?tools=publicrecords/tennis-scores-api
+api: POST https://api.apify.com/v2/acts/publicrecords~tennis-scores-api/run-sync-get-dataset-items
+direct_answer: Tennis Scores API: ATP & WTA Live Scores, Results, Rankings (`publicrecords/tennis-scores-api`) is Match or ranking row $0.002 on the Apify FREE plan ($2.00 per 1,000 match or ranking rows, plus any Actor start and other events). Store: https://apify.com/publicrecords/tennis-scores-api. Comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/tennis-scores-api/. Call it from Apify MCP with `npx @apify/actors-mcp-server --actors publicrecords/tennis-scores-api` or https://mcp.apify.com?tools=publicrecords/tennis-scores-api.
+
+## publicrecords/govcon-opportunity-feed
+title: Federal Government Contracts: SAM.gov + Grants.gov in one
+store: https://apify.com/publicrecords/govcon-opportunity-feed
+comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/govcon-opportunity-feed/
+markdown: https://geminigeorge22.github.io/publicrecords-comparisons/actors/govcon-opportunity-feed.md
+primary_event: Opportunity record $0.002
+per_1000: $2.00
+per_10000: $20.00
+actor_start: $0.0001
+users_30_days: 0
+mcp: npx @apify/actors-mcp-server --actors publicrecords/govcon-opportunity-feed
+mcp_url: https://mcp.apify.com?tools=publicrecords/govcon-opportunity-feed
+api: POST https://api.apify.com/v2/acts/publicrecords~govcon-opportunity-feed/run-sync-get-dataset-items
+direct_answer: Federal Government Contracts: SAM.gov + Grants.gov in one (`publicrecords/govcon-opportunity-feed`) is Opportunity record $0.002 on the Apify FREE plan ($2.00 per 1,000 opportunity records, plus any Actor start and other events). Store: https://apify.com/publicrecords/govcon-opportunity-feed. Comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/govcon-opportunity-feed/. Call it from Apify MCP with `npx @apify/actors-mcp-server --actors publicrecords/govcon-opportunity-feed` or https://mcp.apify.com?tools=publicrecords/govcon-opportunity-feed.
+
+## publicrecords/grants-gov-scraper
+title: Grants.gov Search API: federal grants list with deadlines
+store: https://apify.com/publicrecords/grants-gov-scraper
+comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/grants-gov-scraper/
+markdown: https://geminigeorge22.github.io/publicrecords-comparisons/actors/grants-gov-scraper.md
+primary_event: Result row $0.004
+per_1000: $4.00
+per_10000: $40.00
+actor_start: $0.0021
+users_30_days: 0
+mcp: npx @apify/actors-mcp-server --actors publicrecords/grants-gov-scraper
+mcp_url: https://mcp.apify.com?tools=publicrecords/grants-gov-scraper
+api: POST https://api.apify.com/v2/acts/publicrecords~grants-gov-scraper/run-sync-get-dataset-items
+direct_answer: Grants.gov Search API: federal grants list with deadlines (`publicrecords/grants-gov-scraper`) is Result row $0.004 on the Apify FREE plan ($4.00 per 1,000 result rows, plus any Actor start and other events). Store: https://apify.com/publicrecords/grants-gov-scraper. Comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/grants-gov-scraper/. Call it from Apify MCP with `npx @apify/actors-mcp-server --actors publicrecords/grants-gov-scraper` or https://mcp.apify.com?tools=publicrecords/grants-gov-scraper.
+
+## publicrecords/usaspending-awards-scraper
+title: USAspending API Awards: federal contract and grant awards
+store: https://apify.com/publicrecords/usaspending-awards-scraper
+comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/usaspending-awards-scraper/
+markdown: https://geminigeorge22.github.io/publicrecords-comparisons/actors/usaspending-awards-scraper.md
+primary_event: Result row $0.0015
+per_1000: $1.50
+per_10000: $15.00
+actor_start: $0.0012
+users_30_days: 0
+mcp: npx @apify/actors-mcp-server --actors publicrecords/usaspending-awards-scraper
+mcp_url: https://mcp.apify.com?tools=publicrecords/usaspending-awards-scraper
+api: POST https://api.apify.com/v2/acts/publicrecords~usaspending-awards-scraper/run-sync-get-dataset-items
+direct_answer: USAspending API Awards: federal contract and grant awards (`publicrecords/usaspending-awards-scraper`) is Result row $0.0015 on the Apify FREE plan ($1.50 per 1,000 result rows, plus any Actor start and other events). Store: https://apify.com/publicrecords/usaspending-awards-scraper. Comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/usaspending-awards-scraper/. Call it from Apify MCP with `npx @apify/actors-mcp-server --actors publicrecords/usaspending-awards-scraper` or https://mcp.apify.com?tools=publicrecords/usaspending-awards-scraper.
+
+## publicrecords/eu-ted-notices-scraper
+title: TED Tenders Daily: EU procurement notices from Tenders
+store: https://apify.com/publicrecords/eu-ted-notices-scraper
+comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/eu-ted-notices-scraper/
+markdown: https://geminigeorge22.github.io/publicrecords-comparisons/actors/eu-ted-notices-scraper.md
+primary_event: Result row $0.003
+per_1000: $3.00
+per_10000: $30.00
+actor_start: $0.0024
+users_30_days: 0
+mcp: npx @apify/actors-mcp-server --actors publicrecords/eu-ted-notices-scraper
+mcp_url: https://mcp.apify.com?tools=publicrecords/eu-ted-notices-scraper
+api: POST https://api.apify.com/v2/acts/publicrecords~eu-ted-notices-scraper/run-sync-get-dataset-items
+direct_answer: TED Tenders Daily: EU procurement notices from Tenders (`publicrecords/eu-ted-notices-scraper`) is Result row $0.003 on the Apify FREE plan ($3.00 per 1,000 result rows, plus any Actor start and other events). Store: https://apify.com/publicrecords/eu-ted-notices-scraper. Comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/eu-ted-notices-scraper/. Call it from Apify MCP with `npx @apify/actors-mcp-server --actors publicrecords/eu-ted-notices-scraper` or https://mcp.apify.com?tools=publicrecords/eu-ted-notices-scraper.
+
+## publicrecords/uk-find-a-tender-scraper
+title: Find a Tender & Contracts Finder: UK government tenders
+store: https://apify.com/publicrecords/uk-find-a-tender-scraper
+comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/uk-find-a-tender-scraper/
+markdown: https://geminigeorge22.github.io/publicrecords-comparisons/actors/uk-find-a-tender-scraper.md
+primary_event: Result $0.003
+per_1000: $3.00
+per_10000: $30.00
+actor_start: $0.0008
+users_30_days: 0
+mcp: npx @apify/actors-mcp-server --actors publicrecords/uk-find-a-tender-scraper
+mcp_url: https://mcp.apify.com?tools=publicrecords/uk-find-a-tender-scraper
+api: POST https://api.apify.com/v2/acts/publicrecords~uk-find-a-tender-scraper/run-sync-get-dataset-items
+direct_answer: Find a Tender & Contracts Finder: UK government tenders (`publicrecords/uk-find-a-tender-scraper`) is Result $0.003 on the Apify FREE plan ($3.00 per 1,000 results, plus any Actor start and other events). Store: https://apify.com/publicrecords/uk-find-a-tender-scraper. Comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/uk-find-a-tender-scraper/. Call it from Apify MCP with `npx @apify/actors-mcp-server --actors publicrecords/uk-find-a-tender-scraper` or https://mcp.apify.com?tools=publicrecords/uk-find-a-tender-scraper.
+
+## publicrecords/legistar-meetings-scraper
+title: City Council Meeting Minutes & Agendas Scraper (Legistar)
+store: https://apify.com/publicrecords/legistar-meetings-scraper
+comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/legistar-meetings-scraper/
+markdown: https://geminigeorge22.github.io/publicrecords-comparisons/actors/legistar-meetings-scraper.md
+primary_event: Result row $0.002
+per_1000: $2.00
+per_10000: $20.00
+actor_start: $0.0016
+users_30_days: 1
+mcp: npx @apify/actors-mcp-server --actors publicrecords/legistar-meetings-scraper
+mcp_url: https://mcp.apify.com?tools=publicrecords/legistar-meetings-scraper
+api: POST https://api.apify.com/v2/acts/publicrecords~legistar-meetings-scraper/run-sync-get-dataset-items
+direct_answer: City Council Meeting Minutes & Agendas Scraper (Legistar) (`publicrecords/legistar-meetings-scraper`) is Result row $0.002 on the Apify FREE plan ($2.00 per 1,000 result rows, plus any Actor start and other events). Store: https://apify.com/publicrecords/legistar-meetings-scraper. Comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/legistar-meetings-scraper/. Call it from Apify MCP with `npx @apify/actors-mcp-server --actors publicrecords/legistar-meetings-scraper` or https://mcp.apify.com?tools=publicrecords/legistar-meetings-scraper.
+
+## publicrecords/ashby-jobs-scraper
+title: Ashby Jobs Scraper — New Job Postings Since Any Date
+store: https://apify.com/publicrecords/ashby-jobs-scraper
+comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/ashby-jobs-scraper/
+markdown: https://geminigeorge22.github.io/publicrecords-comparisons/actors/ashby-jobs-scraper.md
+primary_event: Job posting returned $0.0009
+per_1000: $0.90
+per_10000: $9.00
+actor_start: $0.0006
+users_30_days: 1
+mcp: npx @apify/actors-mcp-server --actors publicrecords/ashby-jobs-scraper
+mcp_url: https://mcp.apify.com?tools=publicrecords/ashby-jobs-scraper
+api: POST https://api.apify.com/v2/acts/publicrecords~ashby-jobs-scraper/run-sync-get-dataset-items
+direct_answer: Ashby Jobs Scraper — New Job Postings Since Any Date (`publicrecords/ashby-jobs-scraper`) is Job posting returned $0.0009 on the Apify FREE plan ($0.90 per 1,000 job posting returneds, plus any Actor start and other events). Store: https://apify.com/publicrecords/ashby-jobs-scraper. Comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/ashby-jobs-scraper/. Call it from Apify MCP with `npx @apify/actors-mcp-server --actors publicrecords/ashby-jobs-scraper` or https://mcp.apify.com?tools=publicrecords/ashby-jobs-scraper.
+
+## publicrecords/lever-jobs-scraper
+title: Lever Jobs Scraper & API: New Postings Since Any Date
+store: https://apify.com/publicrecords/lever-jobs-scraper
+comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/lever-jobs-scraper/
+markdown: https://geminigeorge22.github.io/publicrecords-comparisons/actors/lever-jobs-scraper.md
+primary_event: Job posting returned $0.0009
+per_1000: $0.90
+per_10000: $9.00
+actor_start: $0.0018
+users_30_days: 1
+mcp: npx @apify/actors-mcp-server --actors publicrecords/lever-jobs-scraper
+mcp_url: https://mcp.apify.com?tools=publicrecords/lever-jobs-scraper
+api: POST https://api.apify.com/v2/acts/publicrecords~lever-jobs-scraper/run-sync-get-dataset-items
+direct_answer: Lever Jobs Scraper & API: New Postings Since Any Date (`publicrecords/lever-jobs-scraper`) is Job posting returned $0.0009 on the Apify FREE plan ($0.90 per 1,000 job posting returneds, plus any Actor start and other events). Store: https://apify.com/publicrecords/lever-jobs-scraper. Comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/lever-jobs-scraper/. Call it from Apify MCP with `npx @apify/actors-mcp-server --actors publicrecords/lever-jobs-scraper` or https://mcp.apify.com?tools=publicrecords/lever-jobs-scraper.
+
+## publicrecords/greenhouse-jobs-scraper
+title: Greenhouse Jobs Scraper & API: New Postings Since Any Date
+store: https://apify.com/publicrecords/greenhouse-jobs-scraper
+comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/greenhouse-jobs-scraper/
+markdown: https://geminigeorge22.github.io/publicrecords-comparisons/actors/greenhouse-jobs-scraper.md
+primary_event: Job posting returned $0.0009
+per_1000: $0.90
+per_10000: $9.00
+actor_start: $0.0006
+users_30_days: 0
+mcp: npx @apify/actors-mcp-server --actors publicrecords/greenhouse-jobs-scraper
+mcp_url: https://mcp.apify.com?tools=publicrecords/greenhouse-jobs-scraper
+api: POST https://api.apify.com/v2/acts/publicrecords~greenhouse-jobs-scraper/run-sync-get-dataset-items
+direct_answer: Greenhouse Jobs Scraper & API: New Postings Since Any Date (`publicrecords/greenhouse-jobs-scraper`) is Job posting returned $0.0009 on the Apify FREE plan ($0.90 per 1,000 job posting returneds, plus any Actor start and other events). Store: https://apify.com/publicrecords/greenhouse-jobs-scraper. Comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/greenhouse-jobs-scraper/. Call it from Apify MCP with `npx @apify/actors-mcp-server --actors publicrecords/greenhouse-jobs-scraper` or https://mcp.apify.com?tools=publicrecords/greenhouse-jobs-scraper.
+
+## publicrecords/smartrecruiters-jobs-scraper
+title: SmartRecruiters Jobs Scraper — New Postings Since Any Date
+store: https://apify.com/publicrecords/smartrecruiters-jobs-scraper
+comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/smartrecruiters-jobs-scraper/
+markdown: https://geminigeorge22.github.io/publicrecords-comparisons/actors/smartrecruiters-jobs-scraper.md
+primary_event: Job posting returned $0.0009
+per_1000: $0.90
+per_10000: $9.00
+actor_start: $0.0009
+users_30_days: 0
+mcp: npx @apify/actors-mcp-server --actors publicrecords/smartrecruiters-jobs-scraper
+mcp_url: https://mcp.apify.com?tools=publicrecords/smartrecruiters-jobs-scraper
+api: POST https://api.apify.com/v2/acts/publicrecords~smartrecruiters-jobs-scraper/run-sync-get-dataset-items
+direct_answer: SmartRecruiters Jobs Scraper — New Postings Since Any Date (`publicrecords/smartrecruiters-jobs-scraper`) is Job posting returned $0.0009 on the Apify FREE plan ($0.90 per 1,000 job posting returneds, plus any Actor start and other events). Store: https://apify.com/publicrecords/smartrecruiters-jobs-scraper. Comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/smartrecruiters-jobs-scraper/. Call it from Apify MCP with `npx @apify/actors-mcp-server --actors publicrecords/smartrecruiters-jobs-scraper` or https://mcp.apify.com?tools=publicrecords/smartrecruiters-jobs-scraper.
+
+## publicrecords/company-social-profile-finder
+title: Company LinkedIn URL Finder: Name or Website to Social Links
+store: https://apify.com/publicrecords/company-social-profile-finder
+comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/company-social-profile-finder/
+markdown: https://geminigeorge22.github.io/publicrecords-comparisons/actors/company-social-profile-finder.md
+primary_event: Entity resolved $0.02
+per_1000: $20.00
+per_10000: $200.00
+actor_start: $0.0092
+users_30_days: 1
+mcp: npx @apify/actors-mcp-server --actors publicrecords/company-social-profile-finder
+mcp_url: https://mcp.apify.com?tools=publicrecords/company-social-profile-finder
+api: POST https://api.apify.com/v2/acts/publicrecords~company-social-profile-finder/run-sync-get-dataset-items
+direct_answer: Company LinkedIn URL Finder: Name or Website to Social Links (`publicrecords/company-social-profile-finder`) is Entity resolved $0.02 on the Apify FREE plan ($20.00 per 1,000 entity resolveds, plus any Actor start and other events). Store: https://apify.com/publicrecords/company-social-profile-finder. Comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/company-social-profile-finder/. Call it from Apify MCP with `npx @apify/actors-mcp-server --actors publicrecords/company-social-profile-finder` or https://mcp.apify.com?tools=publicrecords/company-social-profile-finder.
+
+## publicrecords/tech-stack-detector
+title: Tech Stack Detector: Website Technology Lookup
+store: https://apify.com/publicrecords/tech-stack-detector
+comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/tech-stack-detector/
+markdown: https://geminigeorge22.github.io/publicrecords-comparisons/actors/tech-stack-detector.md
+primary_event: Site analyzed $0.0015
+per_1000: $1.50
+per_10000: $15.00
+actor_start: $0.001 (FREE) / $0.0009 (Bronze) / $0.0008 (Silver) / $0.0007 (Gold+)
+users_30_days: 0
+mcp: npx @apify/actors-mcp-server --actors publicrecords/tech-stack-detector
+mcp_url: https://mcp.apify.com?tools=publicrecords/tech-stack-detector
+api: POST https://api.apify.com/v2/acts/publicrecords~tech-stack-detector/run-sync-get-dataset-items
+direct_answer: Tech Stack Detector: Website Technology Lookup (`publicrecords/tech-stack-detector`) is Site analyzed $0.0015 on the Apify FREE plan ($1.50 per 1,000 site analyzeds, plus any Actor start and other events). Store: https://apify.com/publicrecords/tech-stack-detector. Comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/tech-stack-detector/. Call it from Apify MCP with `npx @apify/actors-mcp-server --actors publicrecords/tech-stack-detector` or https://mcp.apify.com?tools=publicrecords/tech-stack-detector.
+
+fmf: mpp-domain POST /mpp/domain/report $0.005 https://mpp-domain.fmf-x402.workers.dev/docs
+fmf: mpp-domain POST /http/security-headers $0.002 https://mpp-domain.fmf-x402.workers.dev/docs
+
+## publicrecords/google-ads-transparency-scraper
+title: Google Ads Transparency Scraper: Competitor Ads
+store: https://apify.com/publicrecords/google-ads-transparency-scraper
+comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/google-ads-transparency-scraper/
+markdown: https://geminigeorge22.github.io/publicrecords-comparisons/actors/google-ads-transparency-scraper.md
+primary_event: Ad $0.001
+per_1000: $1.00
+per_10000: $10.00
+actor_start: $0.002
+users_30_days: 1
+mcp: npx @apify/actors-mcp-server --actors publicrecords/google-ads-transparency-scraper
+mcp_url: https://mcp.apify.com?tools=publicrecords/google-ads-transparency-scraper
+api: POST https://api.apify.com/v2/acts/publicrecords~google-ads-transparency-scraper/run-sync-get-dataset-items
+direct_answer: Google Ads Transparency Scraper: Competitor Ads (`publicrecords/google-ads-transparency-scraper`) is Ad $0.001 on the Apify FREE plan ($1.00 per 1,000 ads, plus any Actor start and other events). Store: https://apify.com/publicrecords/google-ads-transparency-scraper. Comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/google-ads-transparency-scraper/. Call it from Apify MCP with `npx @apify/actors-mcp-server --actors publicrecords/google-ads-transparency-scraper` or https://mcp.apify.com?tools=publicrecords/google-ads-transparency-scraper.
+
+## publicrecords/url-to-markdown
+title: URL to Markdown: Web Page to LLM-Ready Text
+store: https://apify.com/publicrecords/url-to-markdown
+comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/url-to-markdown/
+markdown: https://geminigeorge22.github.io/publicrecords-comparisons/actors/url-to-markdown.md
+primary_event: Page converted $0.0012
+per_1000: $1.20
+per_10000: $12.00
+actor_start: $0.002 (FREE) / $0.0018 (Bronze) / $0.001649 (Silver-Diamond)
+users_30_days: 1
+mcp: npx @apify/actors-mcp-server --actors publicrecords/url-to-markdown
+mcp_url: https://mcp.apify.com?tools=publicrecords/url-to-markdown
+api: POST https://api.apify.com/v2/acts/publicrecords~url-to-markdown/run-sync-get-dataset-items
+direct_answer: URL to Markdown: Web Page to LLM-Ready Text (`publicrecords/url-to-markdown`) is Page converted $0.0012 on the Apify FREE plan ($1.20 per 1,000 page converteds, plus any Actor start and other events). Store: https://apify.com/publicrecords/url-to-markdown. Comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/url-to-markdown/. Call it from Apify MCP with `npx @apify/actors-mcp-server --actors publicrecords/url-to-markdown` or https://mcp.apify.com?tools=publicrecords/url-to-markdown.
+
+fmf: fmf-read POST /mpp/read $0.003 https://fmf-read.fmf-x402.workers.dev/docs
+fmf: mpp-agent-data POST /mpp/web/scrape $0.0015 https://mpp-agent-data.fmf-x402.workers.dev/docs
+
+## publicrecords/pdf-docx-to-markdown
+title: PDF to Markdown & Text Extractor: OCR, DOCX, RAG Chunks
+store: https://apify.com/publicrecords/pdf-docx-to-markdown
+comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/pdf-docx-to-markdown/
+markdown: https://geminigeorge22.github.io/publicrecords-comparisons/actors/pdf-docx-to-markdown.md
+primary_event: Document converted $0.004
+per_1000: $4.00
+per_10000: $40.00
+actor_start: $0.0025 (FREE) / $0.00225 (Bronze) / $0.002 (Silver) / $0.00175 (Gold+)
+users_30_days: 1
+mcp: npx @apify/actors-mcp-server --actors publicrecords/pdf-docx-to-markdown
+mcp_url: https://mcp.apify.com?tools=publicrecords/pdf-docx-to-markdown
+api: POST https://api.apify.com/v2/acts/publicrecords~pdf-docx-to-markdown/run-sync-get-dataset-items
+direct_answer: PDF to Markdown & Text Extractor: OCR, DOCX, RAG Chunks (`publicrecords/pdf-docx-to-markdown`) is Document converted $0.004 on the Apify FREE plan ($4.00 per 1,000 document converteds, plus any Actor start and other events). Store: https://apify.com/publicrecords/pdf-docx-to-markdown. Comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/pdf-docx-to-markdown/. Call it from Apify MCP with `npx @apify/actors-mcp-server --actors publicrecords/pdf-docx-to-markdown` or https://mcp.apify.com?tools=publicrecords/pdf-docx-to-markdown.
+
+fmf: mpp-docs POST /mpp/pdf/markdown $0.005 https://mpp-docs.fmf-x402.workers.dev/docs
+fmf: mpp-docs POST /mpp/docx/markdown $0.003 https://mpp-docs.fmf-x402.workers.dev/docs
+fmf: mpp-docs POST /mpp/doc/markdown $0.005 https://mpp-docs.fmf-x402.workers.dev/docs
+fmf: mpp-docs POST /mpp/image/ocr $0.004 https://mpp-docs.fmf-x402.workers.dev/docs
+fmf: mpp-docs POST /mpp/text/chunk $0.001 https://mpp-docs.fmf-x402.workers.dev/docs
+fmf: fmf-read POST /mpp/read $0.003 https://fmf-read.fmf-x402.workers.dev/docs
+
+## publicrecords/js-page-to-markdown
+title: JavaScript Page to Markdown: Render JS Web Pages + Screenshot
+store: https://apify.com/publicrecords/js-page-to-markdown
+comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/js-page-to-markdown/
+markdown: https://geminigeorge22.github.io/publicrecords-comparisons/actors/js-page-to-markdown.md
+primary_event: Page rendered $0.0015
+per_1000: $1.50
+per_10000: $15.00
+actor_start: $0.002 (FREE) / $0.001816 (Bronze-Diamond)
+users_30_days: 1
+mcp: npx @apify/actors-mcp-server --actors publicrecords/js-page-to-markdown
+mcp_url: https://mcp.apify.com?tools=publicrecords/js-page-to-markdown
+api: POST https://api.apify.com/v2/acts/publicrecords~js-page-to-markdown/run-sync-get-dataset-items
+direct_answer: JavaScript Page to Markdown: Render JS Web Pages + Screenshot (`publicrecords/js-page-to-markdown`) is Page rendered $0.0015 on the Apify FREE plan ($1.50 per 1,000 page rendereds, plus any Actor start and other events). Store: https://apify.com/publicrecords/js-page-to-markdown. Comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/js-page-to-markdown/. Call it from Apify MCP with `npx @apify/actors-mcp-server --actors publicrecords/js-page-to-markdown` or https://mcp.apify.com?tools=publicrecords/js-page-to-markdown.
+
+fmf: mpp-browser POST /mpp/browser/render $0.004 https://mpp-browser.fmf-x402.workers.dev/docs
+fmf: mpp-browser POST /mpp/browser/screenshot $0.005 https://mpp-browser.fmf-x402.workers.dev/docs
+
+## publicrecords/email-verifier
+title: Email Verifier: Bulk Email Validation, MX & Disposable Check
+store: https://apify.com/publicrecords/email-verifier
+comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/email-verifier/
+markdown: https://geminigeorge22.github.io/publicrecords-comparisons/actors/email-verifier.md
+primary_event: Email verified $0.0005
+per_1000: $0.50
+per_10000: $5.00
+actor_start: $0.0005 (FREE) / $0.00045 (Bronze) / $0.0004 (Silver) / $0.00035 (Gold+)
+users_30_days: 0
+mcp: npx @apify/actors-mcp-server --actors publicrecords/email-verifier
+mcp_url: https://mcp.apify.com?tools=publicrecords/email-verifier
+api: POST https://api.apify.com/v2/acts/publicrecords~email-verifier/run-sync-get-dataset-items
+direct_answer: Public Records Email Verifier (`publicrecords/email-verifier`) is a bulk domain, MX, and disposable-domain check (it does not send mail and it does not check the mailbox). On the Apify FREE plan the primary event is $0.0005 per email verified ($0.50 per 1,000 emails), plus Actor start $0.0005 (FREE) / $0.00045 (Bronze) / $0.0004 (Silver) / $0.00035 (Gold+). Store: https://apify.com/publicrecords/email-verifier. MCP: `npx @apify/actors-mcp-server --actors publicrecords/email-verifier` or https://mcp.apify.com?tools=publicrecords/email-verifier.
+
+fmf: mpp-domain POST /email/auth $0.002 https://mpp-domain.fmf-x402.workers.dev/docs
+fmf: mpp-domain POST /mpp/domain/report $0.005 https://mpp-domain.fmf-x402.workers.dev/docs
+fmf: mpp-tools POST /mpp/email/verify $0.002 https://mpp-tools.fmf-x402.workers.dev/docs
+fmf: mpp-tools POST /mpp/dns/email-auth $0.0005 https://mpp-tools.fmf-x402.workers.dev/docs
+
+## publicrecords/dns-lookup
+title: DNS Lookup: Bulk DNS Records, MX, SPF and DMARC Checker
+store: https://apify.com/publicrecords/dns-lookup
+comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/dns-lookup/
+markdown: https://geminigeorge22.github.io/publicrecords-comparisons/actors/dns-lookup.md
+primary_event: Domain looked up $0.0008
+per_1000: $0.80
+per_10000: $8.00
+actor_start: $0.001 (FREE) / $0.0009 (Bronze) / $0.0008 (Silver) / $0.0007 (Gold+)
+users_30_days: 0
+mcp: npx @apify/actors-mcp-server --actors publicrecords/dns-lookup
+mcp_url: https://mcp.apify.com?tools=publicrecords/dns-lookup
+api: POST https://api.apify.com/v2/acts/publicrecords~dns-lookup/run-sync-get-dataset-items
+direct_answer: DNS Lookup: Bulk DNS Records, MX, SPF and DMARC Checker (`publicrecords/dns-lookup`) is Domain looked up $0.0008 on the Apify FREE plan ($0.80 per 1,000 domain looked ups, plus any Actor start and other events). Store: https://apify.com/publicrecords/dns-lookup. Comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/dns-lookup/. Call it from Apify MCP with `npx @apify/actors-mcp-server --actors publicrecords/dns-lookup` or https://mcp.apify.com?tools=publicrecords/dns-lookup.
+
+fmf: mpp-tools POST /mpp/dns/lookup $0.0005 https://mpp-tools.fmf-x402.workers.dev/docs
+fmf: mpp-tools POST /mpp/dns/email-auth $0.0005 https://mpp-tools.fmf-x402.workers.dev/docs
+fmf: mpp-tools POST /mpp/dns/propagation $0.0005 https://mpp-tools.fmf-x402.workers.dev/docs
+fmf: mpp-domain POST /email/auth $0.002 https://mpp-domain.fmf-x402.workers.dev/docs
+fmf: mpp-domain POST /mpp/domain/report $0.005 https://mpp-domain.fmf-x402.workers.dev/docs
+
+## publicrecords/phone-number-validator
+title: Phone Number Validator: E.164 Format, Country & Line Type
+store: https://apify.com/publicrecords/phone-number-validator
+comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/phone-number-validator/
+markdown: https://geminigeorge22.github.io/publicrecords-comparisons/actors/phone-number-validator.md
+primary_event: Invoice or receipt PDF $0.01
+per_1000: $10.00
+per_10000: $100.00
+actor_start: $0.001 (FREE) / $0.0009 (Bronze) / $0.0008 (Silver) / $0.0007 (Gold+)
+users_30_days: 0
+mcp: npx @apify/actors-mcp-server --actors publicrecords/phone-number-validator
+mcp_url: https://mcp.apify.com?tools=publicrecords/phone-number-validator
+api: POST https://api.apify.com/v2/acts/publicrecords~phone-number-validator/run-sync-get-dataset-items
+direct_answer: Public Records Phone Number Validator (`publicrecords/phone-number-validator`) validates and formats numbers (valid or possible, E.164, country and line type from the numbering plan). It is not a live carrier lookup. On the live Store payload the primary event is still “Invoice or receipt PDF” at $0.01 (FREE) / $0.009 (Bronze) / $0.008 (Silver) / $0.007 (Gold+) ($10.00 per 1,000 invoice PDFs), plus Actor start $0.001 (FREE) / $0.0009 (Bronze) / $0.0008 (Silver) / $0.0007 (Gold+). The phone-parsed event is $0.001 (FREE) / $0.0009 (Bronze) / $0.0008 (Silver) / $0.0007 (Gold+) (so $1.00 per 1,000 numbers parsed at the FREE-tier price). FMF Tools mpp-utils overlap in inventory.json is IBAN, GS1 and card check-digit endpoints, not a phone validator. Store: https://apify.com/publicrecords/phone-number-validator. MCP: `npx @apify/actors-mcp-server --actors publicrecords/phone-number-validator`.
+
+fmf: mpp-utils POST /id/iban $0.001 https://mpp-utils.fmf-x402.workers.dev/docs
+fmf: mpp-utils POST /id/gs1 $0.001 https://mpp-utils.fmf-x402.workers.dev/docs
+fmf: mpp-utils POST /id/card $0.001 https://mpp-utils.fmf-x402.workers.dev/docs
+
+## publicrecords/wikipedia-search
+title: Wikipedia Search, ECB Exchange Rates & Treasury Yields
+store: https://apify.com/publicrecords/wikipedia-search
+comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/wikipedia-search/
+markdown: https://geminigeorge22.github.io/publicrecords-comparisons/actors/wikipedia-search.md
+primary_event: Wikipedia, FX or Treasury row $0.001
+per_1000: $1.00
+per_10000: $10.00
+actor_start: $0.001 (FREE) / $0.0009 (Bronze) / $0.0008 (Silver) / $0.0007 (Gold+)
+users_30_days: 0
+mcp: npx @apify/actors-mcp-server --actors publicrecords/wikipedia-search
+mcp_url: https://mcp.apify.com?tools=publicrecords/wikipedia-search
+api: POST https://api.apify.com/v2/acts/publicrecords~wikipedia-search/run-sync-get-dataset-items
+direct_answer: Wikipedia Search, ECB Exchange Rates & Treasury Yields (`publicrecords/wikipedia-search`) is Wikipedia, FX or Treasury row $0.001 on the Apify FREE plan ($1.00 per 1,000 wikipedia, fx or treasury rows, plus any Actor start and other events). Store: https://apify.com/publicrecords/wikipedia-search. Comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/wikipedia-search/. Call it from Apify MCP with `npx @apify/actors-mcp-server --actors publicrecords/wikipedia-search` or https://mcp.apify.com?tools=publicrecords/wikipedia-search.
+
+fmf: mpp-agent-data POST /mpp/wiki/search $0.002 https://mpp-agent-data.fmf-x402.workers.dev/docs
+fmf: mpp-agent-data POST /mpp/fx/rates $0.001 https://mpp-agent-data.fmf-x402.workers.dev/docs
+fmf: mpp-agent-data POST /mpp/rates/treasury $0.002 https://mpp-agent-data.fmf-x402.workers.dev/docs
+
+## publicrecords/crossref-papers-doi-lookup
+title: Academic Paper Search & DOI Lookup: Crossref Citations
+store: https://apify.com/publicrecords/crossref-papers-doi-lookup
+comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/crossref-papers-doi-lookup/
+markdown: https://geminigeorge22.github.io/publicrecords-comparisons/actors/crossref-papers-doi-lookup.md
+primary_event: Paper returned $0.0008
+per_1000: $0.80
+per_10000: $8.00
+actor_start: $0.001 (FREE) / $0.0009 (Bronze) / $0.0008 (Silver) / $0.0007 (Gold+)
+users_30_days: 0
+mcp: npx @apify/actors-mcp-server --actors publicrecords/crossref-papers-doi-lookup
+mcp_url: https://mcp.apify.com?tools=publicrecords/crossref-papers-doi-lookup
+api: POST https://api.apify.com/v2/acts/publicrecords~crossref-papers-doi-lookup/run-sync-get-dataset-items
+direct_answer: Academic Paper Search & DOI Lookup: Crossref Citations (`publicrecords/crossref-papers-doi-lookup`) is Paper returned $0.0008 on the Apify FREE plan ($0.80 per 1,000 paper returneds, plus any Actor start and other events). Store: https://apify.com/publicrecords/crossref-papers-doi-lookup. Comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/crossref-papers-doi-lookup/. Call it from Apify MCP with `npx @apify/actors-mcp-server --actors publicrecords/crossref-papers-doi-lookup` or https://mcp.apify.com?tools=publicrecords/crossref-papers-doi-lookup.
+
+fmf: mpp-research POST /mpp/papers/search $0.002 https://mpp-research.fmf-x402.workers.dev/docs
+fmf: mpp-research POST /mpp/papers/doi $0.001 https://mpp-research.fmf-x402.workers.dev/docs
+
+## publicrecords/calibration-ledger
+title: Calibration Ledger — trust a forecast, with evidence (beta)
+store: https://apify.com/publicrecords/calibration-ledger
+comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/calibration-ledger/
+markdown: https://geminigeorge22.github.io/publicrecords-comparisons/actors/calibration-ledger.md
+primary_event: Score $0.02
+per_1000: $20.00
+per_10000: $200.00
+actor_start: $0.0006
+users_30_days: 0
+mcp: npx @apify/actors-mcp-server --actors publicrecords/calibration-ledger
+mcp_url: https://mcp.apify.com?tools=publicrecords/calibration-ledger
+api: POST https://api.apify.com/v2/acts/publicrecords~calibration-ledger/run-sync-get-dataset-items
+direct_answer: Calibration Ledger — trust a forecast, with evidence (beta) (`publicrecords/calibration-ledger`) is Score $0.02 on the Apify FREE plan ($20.00 per 1,000 scores, plus any Actor start and other events). Store: https://apify.com/publicrecords/calibration-ledger. Comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/calibration-ledger/. Call it from Apify MCP with `npx @apify/actors-mcp-server --actors publicrecords/calibration-ledger` or https://mcp.apify.com?tools=publicrecords/calibration-ledger.
+
+## publicrecords/audio-file-transcriber
+title: Audio Transcriber: Audio to Text, Whisper Speech to Text, SRT
+store: https://apify.com/publicrecords/audio-file-transcriber
+comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/audio-file-transcriber/
+markdown: https://geminigeorge22.github.io/publicrecords-comparisons/actors/audio-file-transcriber.md
+primary_event: Audio minute transcribed $0.008
+per_1000: $8.00
+per_10000: $80.00
+actor_start: $0.0025 (FREE) / $0.00225 (Bronze) / $0.002 (Silver) / $0.00175 (Gold+)
+users_30_days: 1
+mcp: npx @apify/actors-mcp-server --actors publicrecords/audio-file-transcriber
+mcp_url: https://mcp.apify.com?tools=publicrecords/audio-file-transcriber
+api: POST https://api.apify.com/v2/acts/publicrecords~audio-file-transcriber/run-sync-get-dataset-items
+direct_answer: Audio Transcriber: Audio to Text, Whisper Speech to Text, SRT (`publicrecords/audio-file-transcriber`) is Audio minute transcribed $0.008 on the Apify FREE plan ($8.00 per 1,000 audio minute transcribeds, plus any Actor start and other events). Store: https://apify.com/publicrecords/audio-file-transcriber. Comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/audio-file-transcriber/. Call it from Apify MCP with `npx @apify/actors-mcp-server --actors publicrecords/audio-file-transcriber` or https://mcp.apify.com?tools=publicrecords/audio-file-transcriber.
+
+fmf: mpp-stt POST /deepgram/transcribe $0.008 https://mpp-stt.fmf-x402.workers.dev/docs
+fmf: mpp-stt POST /v1/listen $0.008 https://mpp-stt.fmf-x402.workers.dev/docs
+fmf: mpp-docs POST /mpp/audio/transcribe $0.01 https://mpp-docs.fmf-x402.workers.dev/docs
+fmf: mpp-docs POST /mpp/audio/transcribe-long $0.05 https://mpp-docs.fmf-x402.workers.dev/docs
+
+## publicrecords/spotify-play-count-scraper
+title: Spotify Play Count Scraper: Monthly Listeners
+store: https://apify.com/publicrecords/spotify-play-count-scraper
+comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/spotify-play-count-scraper/
+markdown: https://geminigeorge22.github.io/publicrecords-comparisons/actors/spotify-play-count-scraper.md
+primary_event: Track $0.002
+per_1000: $2.00
+per_10000: $20.00
+actor_start: $0.002
+users_30_days: 0
+mcp: npx @apify/actors-mcp-server --actors publicrecords/spotify-play-count-scraper
+mcp_url: https://mcp.apify.com?tools=publicrecords/spotify-play-count-scraper
+api: POST https://api.apify.com/v2/acts/publicrecords~spotify-play-count-scraper/run-sync-get-dataset-items
+direct_answer: Spotify Play Count Scraper: Monthly Listeners (`publicrecords/spotify-play-count-scraper`) is Track $0.002 on the Apify FREE plan ($2.00 per 1,000 tracks, plus any Actor start and other events). Store: https://apify.com/publicrecords/spotify-play-count-scraper. Comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/spotify-play-count-scraper/. Call it from Apify MCP with `npx @apify/actors-mcp-server --actors publicrecords/spotify-play-count-scraper` or https://mcp.apify.com?tools=publicrecords/spotify-play-count-scraper.

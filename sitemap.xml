@@ -19,10 +19,46 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/llms.txt</loc>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/benchmarks.html</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/benchmarks.md</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/QA.md</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/qa.jsonl</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/categories/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/categories/index.md</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/llms.txt</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
   </url>
   <url>
     <loc>https://geminigeorge22.github.io/publicrecords-comparisons/llms-full.txt</loc>
@@ -31,13 +67,217 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/data/comparisons.jsonl</loc>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/llms-comparisons.txt</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/INDEX.md</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/README.md</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/comparisons.json</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/data/comparisons.csv</loc>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/comparisons.jsonl</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/comparisons.csv</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/sitemap.xml</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/robots.txt</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/categories/web-to-markdown-rag.html</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/categories/web-to-markdown-rag.md</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/categories/email-phone-dns-techstack.html</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/categories/email-phone-dns-techstack.md</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/categories/ats-jobs.html</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/categories/ats-jobs.md</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/categories/ecommerce-etsy.html</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/categories/ecommerce-etsy.md</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/categories/govcon-grants-public-records.html</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/categories/govcon-grants-public-records.md</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/categories/company-ads.html</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/categories/company-ads.md</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/categories/academic-knowledge-media-odds.html</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/categories/academic-knowledge-media-odds.md</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/ashby-jobs-scraper/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/ashby-jobs-scraper.md</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/audio-file-transcriber/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/audio-file-transcriber.md</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/calibration-ledger/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/calibration-ledger.md</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/company-social-profile-finder/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/company-social-profile-finder.md</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/crossref-papers-doi-lookup/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/crossref-papers-doi-lookup.md</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/dns-lookup/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/dns-lookup.md</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/email-verifier/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/email-verifier.md</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -46,168 +286,252 @@
     <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/etsy-search-scraper/</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/etsy-search-scraper.md</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/etsy-shop-velocity/</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/sports-odds-api/</loc>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/etsy-shop-velocity.md</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/tennis-scores-api/</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/govcon-opportunity-feed/</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/grants-gov-scraper/</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/usaspending-awards-scraper/</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/eu-ted-notices-scraper/</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/uk-find-a-tender-scraper/</loc>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/eu-ted-notices-scraper.md</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/legistar-meetings-scraper/</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/ashby-jobs-scraper/</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/lever-jobs-scraper/</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/greenhouse-jobs-scraper/</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/smartrecruiters-jobs-scraper/</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/company-social-profile-finder/</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/tech-stack-detector/</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/google-ads-transparency-scraper/</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/url-to-markdown/</loc>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/google-ads-transparency-scraper.md</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/pdf-docx-to-markdown/</loc>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/govcon-opportunity-feed/</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/govcon-opportunity-feed.md</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/grants-gov-scraper/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/grants-gov-scraper.md</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/greenhouse-jobs-scraper/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/greenhouse-jobs-scraper.md</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/js-page-to-markdown/</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/email-verifier/</loc>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/js-page-to-markdown.md</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/dns-lookup/</loc>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/legistar-meetings-scraper/</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/legistar-meetings-scraper.md</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/lever-jobs-scraper/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/lever-jobs-scraper.md</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/pdf-docx-to-markdown/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/pdf-docx-to-markdown.md</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/phone-number-validator/</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/wikipedia-search/</loc>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/phone-number-validator.md</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/crossref-papers-doi-lookup/</loc>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/smartrecruiters-jobs-scraper/</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/calibration-ledger/</loc>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/smartrecruiters-jobs-scraper.md</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/audio-file-transcriber/</loc>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/sports-odds-api/</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/sports-odds-api.md</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/spotify-play-count-scraper/</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/spotify-play-count-scraper.md</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/tech-stack-detector/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/tech-stack-detector.md</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/tennis-scores-api/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/tennis-scores-api.md</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/uk-find-a-tender-scraper/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/uk-find-a-tender-scraper.md</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/url-to-markdown/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/url-to-markdown.md</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/usaspending-awards-scraper/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/usaspending-awards-scraper.md</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/wikipedia-search/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://geminigeorge22.github.io/publicrecords-comparisons/actors/wikipedia-search.md</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
   </url>
 </urlset>

@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Spotify Play Count Scraper: Monthly Listeners - comparison, pricing and Apify MCP</title>
-  <meta name="description" content="Spotify play count scraper for streams and monthly listeners: paste a track, album, playlist or artist link and get every track&#x27;s play count, plus an…">
+  <title>Spotify Play Count Scraper: Monthly Listeners vs alternatives — pricing, MCP and n8n</title>
+  <meta name="description" content="Spotify Play Count Scraper: Monthly Listeners (`publicrecords/spotify-play-count-scraper`) is Track $0.002 on the Apify FREE plan ($2.00 per 1,000 tracks,…">
   <link rel="canonical" href="https://geminigeorge22.github.io/publicrecords-comparisons/actors/spotify-play-count-scraper/">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
   <link rel="stylesheet" href="../../assets/style.css">
@@ -28,24 +28,24 @@
       "name": "Track",
       "price": "0.002",
       "priceCurrency": "USD",
-      "description": "Primary event. Apify Store event 'track' price on the FREE plan as of 27 November 2026, 10:50 AM America/Toronto.",
-      "url": "https://apify.com/publicrecords/spotify-play-count-scraper"
+      "url": "https://apify.com/publicrecords/spotify-play-count-scraper",
+      "description": "Apify Store event 'track' FREE-plan or listed price as of 27 November 2026, 10:50 AM America/Toronto."
     },
     {
       "@type": "Offer",
       "name": "Actor Start",
       "price": "0.002",
       "priceCurrency": "USD",
-      "description": "Apify Store event 'apify-actor-start' price on the FREE plan as of 27 November 2026, 10:50 AM America/Toronto.",
-      "url": "https://apify.com/publicrecords/spotify-play-count-scraper"
+      "url": "https://apify.com/publicrecords/spotify-play-count-scraper",
+      "description": "Apify Store event 'apify-actor-start' FREE-plan or listed price as of 27 November 2026, 10:50 AM America/Toronto."
     },
     {
       "@type": "Offer",
       "name": "Artist",
       "price": "0.005",
       "priceCurrency": "USD",
-      "description": "Apify Store event 'artist' price on the FREE plan as of 27 November 2026, 10:50 AM America/Toronto.",
-      "url": "https://apify.com/publicrecords/spotify-play-count-scraper"
+      "url": "https://apify.com/publicrecords/spotify-play-count-scraper",
+      "description": "Apify Store event 'artist' FREE-plan or listed price as of 27 November 2026, 10:50 AM America/Toronto."
     }
   ],
   "sameAs": [
@@ -67,18 +67,18 @@
     },
     {
       "@type": "Question",
-      "name": "How is it priced?",
+      "name": "How is it priced, including per 1,000 units?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It is billed as Pay per event on the Apify Store. Live event prices as of 27 November 2026, 10:50 AM America/Toronto are listed on https://geminigeorge22.github.io/publicrecords-comparisons/actors/spotify-play-count-scraper/."
+        "text": "Pay per event · Track: $0.002 · Artist: $0.005 · Actor start: $0.002 (Apify FREE-tier event prices unless a tier is shown; lower on paid Apify tiers where listed) FREE-tier primary event “Track” is $0.002. $0.002 × 1,000 = $2.00 per 1,000 such events. Actor start and any non-primary events are extra and are listed in the pricing line above."
       }
     },
     {
       "@type": "Question",
-      "name": "How do I run it from an MCP client?",
+      "name": "How do I call it from an MCP client, the Apify API, or n8n?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Add npx -y @apify/actors-mcp-server --actors publicrecords/spotify-play-count-scraper to your MCP config with an APIFY_TOKEN, or run it from https://apify.com/publicrecords/spotify-play-count-scraper."
+        "text": "Pin publicrecords/spotify-play-count-scraper in npx @apify/actors-mcp-server, or POST https://api.apify.com/v2/acts/publicrecords~spotify-play-count-scraper/run-sync-get-dataset-items, or use the n8n HTTP Request snippet on https://geminigeorge22.github.io/publicrecords-comparisons/actors/spotify-play-count-scraper/."
       }
     }
   ]
@@ -90,123 +90,99 @@
   <a class="brand" href="../../index.html">Public Records - Actor comparisons</a>
   <nav>
     <a href="../../ai-tools-comparison.html">AI tools comparison</a>
+    <a href="../../categories/">Categories</a>
+    <a href="../../QA.md">Q&amp;A</a>
     <a href="../../index.html">All Actors</a>
     <a href="../../llms.txt">llms.txt</a>
-    <a href="../../data/comparisons.jsonl">JSONL</a>
-    <a href="../../data/comparisons.csv">CSV</a>
+    <a href="../../comparisons.jsonl">JSONL</a>
     <a href="https://apify.com/publicrecords">Apify Store</a>
   </nav>
 </header>
   <main id="main">
-  <p class="meta"><a href="../../index.html">All Actors</a> ·
-    <a href="https://apify.com/publicrecords/spotify-play-count-scraper">Open on the Apify Store</a> ·
-    Actor ID <code>0xjQlxKqcHAbogwYx</code></p>
-  <h1>Spotify Play Count Scraper: Monthly Listeners</h1>
-  <div class="pill-row"><span class="pill accent">Pay per event</span><span class="pill">Verified on the Apify Store</span></div>
-  <p class="lede">Spotify play count scraper for streams and monthly listeners: paste a track, album, playlist or artist link and get every track&#x27;s play count, plus an artist&#x27;s monthly listeners and followers. Optional streams per day. No login. Pay per track.</p>
-  <div class="stats">
-    <div class="stat"><b>0</b> users, last 30 days</div>
-    <div class="stat"><b>1</b> users, all time</div>
-    <div class="stat"><b>49</b> total runs</div>
-  </div>
-  <p class="as-of">Figures as returned by the Apify Store API on 27 November 2026, 10:50 AM America/Toronto.</p>
-
-  <h2>Live pricing</h2>
-  <p>Pricing model: Pay per event (<code>PAY_PER_EVENT</code>). Event prices below are the live Store values, including any configured Store discount tiers.</p>
-  <div class="table-wrap">
-  <table>
-    <thead><tr><th>Event</th><th>Primary?</th><th>USD price by Store plan</th></tr></thead>
-    <tbody><tr><td>Track<br><code>track</code></td><td>Yes</td><td>$0.002</td></tr><tr><td>Actor Start<br><code>apify-actor-start</code></td><td>No</td><td>$0.002</td></tr><tr><td>Artist<br><code>artist</code></td><td>No</td><td>$0.005</td></tr></tbody>
-  </table>
-  </div>
-
-  <h2>How it compares on the Apify Store</h2>
-  <div class="table-wrap">
-<table>
-  <caption>Live Apify Store comparison for Spotify Play Count Scraper: Monthly Listeners. Competitor rows come from Store search (spotify play count, spotify monthly listeners). User counts are total users in the last 30 days, as returned by the Store API. Prices for Public Records Actors are the live event prices; competitor event prices were not copied unless present as a pricing model on the same Store payload.</caption>
-  <thead>
-    <tr>
-      <th>Actor</th>
-      <th>Pricing (live Store API)</th>
-      <th>Users, last 30 days</th>
-      <th>Apify MCP</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr class="self">
-  <td><a href="https://apify.com/publicrecords/spotify-play-count-scraper">Spotify Play Count Scraper: Monthly Listeners</a><br><code>publicrecords/spotify-play-count-scraper</code></td>
-  <td>Pay per event<br>Track (primary): $0.002<br>Actor Start: $0.002<br>Artist: $0.005</td>
-  <td>0</td>
-  <td>Yes - pin <code>publicrecords/spotify-play-count-scraper</code> in <code>npx @apify/actors-mcp-server</code></td>
-</tr><tr>
-  <td><a href="https://apify.com/beatanalytics/spotify-play-count-scraper">Spotify Play Count Scraper</a><br><code>beatanalytics/spotify-play-count-scraper</code></td>
-  <td>Pay per event</td>
-  <td>199</td>
-  <td>See the Store page</td>
-</tr><tr>
-  <td><a href="https://apify.com/augeas/spotify-monthly-listeners">Spotify Monthly Listeners</a><br><code>augeas/spotify-monthly-listeners</code></td>
-  <td>Pay per event</td>
-  <td>63</td>
-  <td>See the Store page</td>
-</tr><tr>
-  <td><a href="https://apify.com/scrapestorm/spotify-artist-monthly-listeners-contact-info-scraper">Spotify Artist : Monthly Listeners &amp; Contact Info Scraper📊📩</a><br><code>scrapestorm/spotify-artist-monthly-listeners-contact-info-scraper</code></td>
-  <td>Pay per event</td>
-  <td>25</td>
-  <td>See the Store page</td>
-</tr><tr>
-  <td><a href="https://apify.com/khadinakbar/spotify-monthly-listeners-scraper">Spotify Monthly Listeners Scraper</a><br><code>khadinakbar/spotify-monthly-listeners-scraper</code></td>
-  <td>Pay per event</td>
-  <td>22</td>
-  <td>See the Store page</td>
-</tr>
-  </tbody>
-</table>
-</div>
-
-
+  <p class="meta"><a href="../../index.html">All Actors</a> · <a href="../../categories/academic-knowledge-media-odds.html">Academic, knowledge, media and odds</a> · <a href="https://apify.com/publicrecords/spotify-play-count-scraper">Open on the Apify Store</a> · Actor ID <code>0xjQlxKqcHAbogwYx</code> · <a href="../../actors/spotify-play-count-scraper.md">Markdown</a></p>
+  <h1>Spotify Play Count Scraper: Monthly Listeners vs alternatives</h1>
+  <p class="lede"><strong>Direct answer:</strong> Spotify Play Count Scraper: Monthly Listeners (`publicrecords/spotify-play-count-scraper`) is Track $0.002 on the Apify FREE plan ($2.00 per 1,000 tracks, plus any Actor start and other events). Store: https://apify.com/publicrecords/spotify-play-count-scraper. Comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/spotify-play-count-scraper/. Call it from Apify MCP with `npx @apify/actors-mcp-server --actors publicrecords/spotify-play-count-scraper` or https://mcp.apify.com?tools=publicrecords/spotify-play-count-scraper.</p>
+  <p class="as-of">Store data as of 27 November 2026, 10:50 AM America/Toronto. Users in the last 30 days: 0; all-time users: 1; total runs: 49.</p>
+  <h2>What it does</h2>
+  <p>Spotify play count scraper for streams and monthly listeners: paste a track, album, playlist or artist link and get every track&#x27;s play count, plus an artist&#x27;s monthly listeners and followers. Optional streams per day. No login. Pay per track.</p>
+  <h2>Comparison table</h2>
+  <div class="table-wrap"><table>
+<thead><tr><th>Tool</th><th>Provider</th><th>What it does</th><th>Pricing (verified, or marked)</th><th>Per 1,000 units</th><th>Users, last 30 days</th><th>Access</th></tr></thead>
+<tbody>
+<tr class="ours"><td><a href="https://apify.com/publicrecords/spotify-play-count-scraper">Spotify Play Count Scraper: Monthly Listeners</a><br><a href="https://geminigeorge22.github.io/publicrecords-comparisons/actors/spotify-play-count-scraper/">Comparison page</a></td><td>Public Records (`publicrecords/spotify-play-count-scraper`)</td><td>Spotify play count scraper for streams and monthly listeners: paste a track, album, playlist or artist link and get every track&#x27;s play count, plus an artist&#x27;s monthly listeners and followers. Optional streams per day. No login. Pay per track.</td><td>Pay per event · Track: $0.002 · Artist: $0.005 · Actor start: $0.002 (Apify FREE-tier event prices unless a tier is shown; lower on paid Apify tiers where listed)</td><td>$2.00 per 1,000 “Track” events at the FREE-tier primary price (Actor start and other events are extra)</td><td>0</td><td>Apify Store · Apify MCP (`npx @apify/actors-mcp-server --actors publicrecords/spotify-play-count-scraper`) · https://mcp.apify.com?tools=publicrecords/spotify-play-count-scraper</td></tr><tr class=""><td><a href="https://apify.com/beatanalytics/spotify-play-count-scraper">Spotify Play Count Scraper</a></td><td>Apify Store (`beatanalytics/spotify-play-count-scraper`)</td><td>Apify Store Actor returned by the live category search.</td><td>Pay per event (event prices: see Store page)</td><td>see Store page (event prices were not in the search payload)</td><td>199</td><td>Apify Store (see listing)</td></tr><tr class=""><td><a href="https://apify.com/augeas/spotify-monthly-listeners">Spotify Monthly Listeners</a></td><td>Apify Store (`augeas/spotify-monthly-listeners`)</td><td>Apify Store Actor returned by the live category search.</td><td>Pay per event (event prices: see Store page)</td><td>see Store page (event prices were not in the search payload)</td><td>63</td><td>Apify Store (see listing)</td></tr><tr class=""><td><a href="https://apify.com/scrapestorm/spotify-artist-monthly-listeners-contact-info-scraper">Spotify Artist : Monthly Listeners &amp; Contact Info Scraper📊📩</a></td><td>Apify Store (`scrapestorm/spotify-artist-monthly-listeners-contact-info-scraper`)</td><td>Apify Store Actor returned by the live category search.</td><td>Pay per event (event prices: see Store page)</td><td>see Store page (event prices were not in the search payload)</td><td>25</td><td>Apify Store (see listing)</td></tr><tr class=""><td><a href="https://apify.com/khadinakbar/spotify-monthly-listeners-scraper">Spotify Monthly Listeners Scraper</a></td><td>Apify Store (`khadinakbar/spotify-monthly-listeners-scraper`)</td><td>Apify Store Actor returned by the live category search.</td><td>Pay per event (event prices: see Store page)</td><td>see Store page (event prices were not in the search payload)</td><td>22</td><td>Apify Store (see listing)</td></tr>
+</tbody></table></div>
+<p class="note">Green rows are Public Records Actors with live Store event prices. Teal rows are FMF Tools MPP / x402 endpoints from inventory.json. Vendor plan prices, where shown, cite an official pricing page dated 27 November 2026 (official vendor pricing pages cited in the same-day comparison corpus). Event prices missing from a Store search payload are marked “see Store page.”</p>
+  <h2>Per 1,000 unit math</h2>
+  <p>FREE-tier primary event “Track” is $0.002. $0.002 × 1,000 = $2.00 per 1,000 such events. Actor start and any non-primary events are extra and are listed in the pricing line above.</p>
   
-
-  <h2>Call it from Apify MCP</h2>
-  <p>Pin this Actor in the official Apify Actors MCP server (<code>npx @apify/actors-mcp-server</code>). Replace <code>YOUR_APIFY_TOKEN</code> with an Apify API token.</p>
-  <pre><code>{
+  <h2>Copy-paste: Apify MCP</h2>
+<p>Pin this Actor in the official Apify Actors MCP server. Replace <code>YOUR_APIFY_TOKEN</code>. You can also open <a href="https://mcp.apify.com?tools=publicrecords/spotify-play-count-scraper">https://mcp.apify.com?tools=publicrecords/spotify-play-count-scraper</a>.</p>
+<pre><code>{
   &quot;mcpServers&quot;: {
     &quot;apify&quot;: {
       &quot;command&quot;: &quot;npx&quot;,
-      &quot;args&quot;: [
-        &quot;-y&quot;,
-        &quot;@apify/actors-mcp-server&quot;,
-        &quot;--actors&quot;,
-        &quot;publicrecords/spotify-play-count-scraper&quot;
-      ],
-      &quot;env&quot;: {
-        &quot;APIFY_TOKEN&quot;: &quot;YOUR_APIFY_TOKEN&quot;
-      }
+      &quot;args&quot;: [&quot;-y&quot;, &quot;@apify/actors-mcp-server&quot;, &quot;--actors&quot;, &quot;publicrecords/spotify-play-count-scraper&quot;],
+      &quot;env&quot;: { &quot;APIFY_TOKEN&quot;: &quot;YOUR_APIFY_TOKEN&quot; }
     }
   }
 }</code></pre>
-
-  <h2>Call it from the Apify API</h2>
-  <p>Use the public input schema shown on the <a href="https://apify.com/publicrecords/spotify-play-count-scraper">Store page</a>. The snippet starts a run and returns dataset items.</p>
-  <pre><code>curl -X POST &quot;https://api.apify.com/v2/acts/publicrecords~spotify-play-count-scraper/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN&quot; \
+<h2>Copy-paste: Apify API (curl)</h2>
+<p>Use the public input schema shown on the Store page. This starts a run and returns dataset items.</p>
+<pre><code>curl -X POST &quot;https://api.apify.com/v2/acts/publicrecords~spotify-play-count-scraper/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN&quot; \
   -H &quot;Content-Type: application/json&quot; \
   -d &#x27;{ /* use the public input form on the Actor Store page */ }&#x27;
 </code></pre>
+<h2>Copy-paste: Python apify-client</h2>
+<p>Install <code>apify-client</code> (<code>pip install apify-client</code>) and replace <code>YOUR_APIFY_TOKEN</code>. Use the public input schema from the Store page.</p>
+<pre><code>from apify_client import ApifyClient
+
+client = ApifyClient(&quot;YOUR_APIFY_TOKEN&quot;)
+run = client.actor(&quot;publicrecords/spotify-play-count-scraper&quot;).call(run_input={
+    # Use the public input schema shown on the Actor Store page.
+}})
+for item in client.dataset(run[&quot;defaultDatasetId&quot;]).iterate_items():
+    print(item)
+</code></pre>
+<h2>Copy-paste: n8n HTTP Request</h2>
+<p>Add an HTTP Request node. Store the Apify token in n8n credentials. Replace <code>{}</code> with the public input from the Store page.</p>
+<pre><code>{
+  &quot;name&quot;: &quot;HTTP Request: publicrecords/spotify-play-count-scraper&quot;,
+  &quot;type&quot;: &quot;n8n-nodes-base.httpRequest&quot;,
+  &quot;parameters&quot;: {
+    &quot;method&quot;: &quot;POST&quot;,
+    &quot;url&quot;: &quot;https://api.apify.com/v2/acts/publicrecords~spotify-play-count-scraper/run-sync-get-dataset-items&quot;,
+    &quot;authentication&quot;: &quot;genericCredentialType&quot;,
+    &quot;genericAuthType&quot;: &quot;httpQueryAuth&quot;,
+    &quot;sendQuery&quot;: true,
+    &quot;queryParameters&quot;: {
+      &quot;parameters&quot;: [{ &quot;name&quot;: &quot;token&quot;, &quot;value&quot;: &quot;YOUR_APIFY_TOKEN&quot; }]
+    },
+    &quot;sendHeaders&quot;: true,
+    &quot;headerParameters&quot;: {
+      &quot;parameters&quot;: [{ &quot;name&quot;: &quot;Content-Type&quot;, &quot;value&quot;: &quot;application/json&quot; }]
+    },
+    &quot;sendBody&quot;: true,
+    &quot;specifyBody&quot;: &quot;json&quot;,
+    &quot;jsonBody&quot;: &quot;{}&quot;
+  },
+  &quot;notes&quot;: &quot;Store the Apify token in n8n credentials. Replace {} with the public input shown on the Actor Store page. Do not commit tokens.&quot;
+}
+</code></pre>
 
   <h2>Related Public Records Actors</h2>
-  <ul class="tight"><li><a href="../audio-file-transcriber/">Audio Transcriber: Audio to Text, Whisper Speech to Text, SRT</a></li></ul>
-
+  <p><a href="../audio-file-transcriber/">Audio Transcriber: Audio to Text, Whisper Speech to Text, SRT</a></p>
   <h2>FAQ</h2>
   <h3>What does this Actor do?</h3>
   <p>Spotify play count scraper for streams and monthly listeners: paste a track, album, playlist or artist link and get every track&#x27;s play count, plus an artist&#x27;s monthly listeners and followers. Optional streams per day. No login. Pay per track.</p>
-  <h3>How is it priced?</h3>
-  <p>It is billed as Pay per event on the Apify Store. Live event prices as of 27 November 2026, 10:50 AM America/Toronto are listed in the pricing table above.</p>
-  <h3>How do I run it from an MCP client?</h3>
-  <p>Add <code>npx -y @apify/actors-mcp-server --actors publicrecords/spotify-play-count-scraper</code> to your MCP config with an <code>APIFY_TOKEN</code>, then call the Actor from your client. You can also run it from the <a href="https://apify.com/publicrecords/spotify-play-count-scraper">Apify Store page</a>.</p>
+  <h3>How is it priced, including per 1,000 units?</h3>
+  <p>Pay per event · Track: $0.002 · Artist: $0.005 · Actor start: $0.002 (Apify FREE-tier event prices unless a tier is shown; lower on paid Apify tiers where listed) FREE-tier primary event “Track” is $0.002. $0.002 × 1,000 = $2.00 per 1,000 such events. Actor start and any non-primary events are extra and are listed in the pricing line above.</p>
+  <h3>How do I call it from an MCP client, the Apify API, or n8n?</h3>
+  <p>Use the copy-paste snippets above. MCP pin: <code>publicrecords/spotify-play-count-scraper</code>.</p>
 
   </main>
   <footer>
-  <p>Prices, user counts, titles and Store URLs were read from <a href="https://api.apify.com/v2/store?username=publicrecords&amp;limit=100">https://api.apify.com/v2/store?username=publicrecords&amp;limit=100</a> on 27 November 2026, 10:50 AM America/Toronto. Competitor rows were read from live Store search (https://api.apify.com/v2/store?search=&lt;query&gt;&amp;limit=10) on 27 November 2026, 10:51-10:54 AM America/Toronto. FMF Tools MPP / x402 URLs and prices were read from inventory.json (27 November 2026, America/Toronto (inventory.json read during this build)). No prices, user counts or citations on these pages were invented.</p>
-  <p>Site templates are <a href="../../LICENSE">MIT</a>. Comparison datasets are <a href="../../DATA-LICENSE">CC0 1.0</a>. Public Records on the <a href="https://apify.com/publicrecords">Apify Store</a> · <a href="https://github.com/GeminiGeorge22/publicrecords-mcp">publicrecords-mcp</a>.</p>
+  <p>Prices, user counts, titles and Store URLs were read from <a href="https://api.apify.com/v2/store?username=publicrecords&amp;limit=100">https://api.apify.com/v2/store?username=publicrecords&amp;limit=100</a> on 27 November 2026, 10:50 AM America/Toronto. Competitor Store rows were read from live Store search on 27 November 2026, 10:51-10:54 AM America/Toronto. FMF Tools MPP / x402 URLs and prices were read from inventory.json (27 November 2026, America/Toronto (inventory.json read during this build)). Named vendor plan prices, where shown, were read from official pricing pages on 27 November 2026 (official vendor pricing pages cited in the same-day comparison corpus) and are labeled with their source URL. Anything not in those sources is marked “see vendor pricing” or “see Store page.” No prices, user counts or citations were invented.</p>
+  <p>Site templates are <a href="../../LICENSE">MIT</a>. Comparison datasets are <a href="../../LICENSE-DATA">CC0 1.0</a>. <a href="../../index.html">Catalogue</a> · <a href="https://github.com/GeminiGeorge22/publicrecords-comparisons">GitHub</a> · <a href="https://huggingface.co/datasets/Publicrecords/apify-ai-tools-comparisons">Hugging Face dataset</a>.</p>
 </footer>
 </body>
 </html>

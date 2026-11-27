@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Email Verifier: Bulk Email Validation, MX &amp; Disposable Check - comparison, pricing and Apify MCP</title>
-  <meta name="description" content="Bulk email verifier: a domain, MX, and disposable-domain check for a list of email addresses, plus syntax, role accounts, SPF/DMARC and typo fixes, with a…">
+  <title>Email Verifier: Bulk Email Validation, MX &amp; Disposable Check vs alternatives — pricing, MCP and n8n</title>
+  <meta name="description" content="Public Records Email Verifier (`publicrecords/email-verifier`) is a bulk domain, MX, and disposable-domain check (it does not send mail and it does not…">
   <link rel="canonical" href="https://geminigeorge22.github.io/publicrecords-comparisons/actors/email-verifier/">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
   <link rel="stylesheet" href="../../assets/style.css">
@@ -28,16 +28,16 @@
       "name": "Email verified",
       "price": "0.0005",
       "priceCurrency": "USD",
-      "description": "Primary event. Apify Store event 'email-verified' price on the FREE plan as of 27 November 2026, 10:50 AM America/Toronto.",
-      "url": "https://apify.com/publicrecords/email-verifier"
+      "url": "https://apify.com/publicrecords/email-verifier",
+      "description": "Apify Store event 'email-verified' FREE-plan or listed price as of 27 November 2026, 10:50 AM America/Toronto."
     },
     {
       "@type": "Offer",
       "name": "Actor Start",
       "price": "0.0005",
       "priceCurrency": "USD",
-      "description": "Apify Store event 'apify-actor-start' price on the FREE plan as of 27 November 2026, 10:50 AM America/Toronto.",
-      "url": "https://apify.com/publicrecords/email-verifier"
+      "url": "https://apify.com/publicrecords/email-verifier",
+      "description": "Apify Store event 'apify-actor-start' FREE-plan or listed price as of 27 November 2026, 10:50 AM America/Toronto."
     }
   ],
   "sameAs": [
@@ -59,18 +59,18 @@
     },
     {
       "@type": "Question",
-      "name": "How is it priced?",
+      "name": "How is it priced, including per 1,000 units?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It is billed as Pay per event on the Apify Store. Live event prices as of 27 November 2026, 10:50 AM America/Toronto are listed on https://geminigeorge22.github.io/publicrecords-comparisons/actors/email-verifier/."
+        "text": "Pay per event · Email verified: $0.0005 (FREE) / $0.00045 (Bronze) / $0.0004 (Silver) / $0.00035 (Gold+) · Actor start: $0.0005 (FREE) / $0.00045 (Bronze) / $0.0004 (Silver) / $0.00035 (Gold+) (Apify FREE-tier event prices unless a tier is shown; lower on paid Apify tiers where listed) FREE-tier primary event “Email verified” is $0.0005. $0.0005 × 1,000 = $0.50 per 1,000 such events. Actor start and any non-primary events are extra and are listed in the pricing line above."
       }
     },
     {
       "@type": "Question",
-      "name": "How do I run it from an MCP client?",
+      "name": "How do I call it from an MCP client, the Apify API, or n8n?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Add npx -y @apify/actors-mcp-server --actors publicrecords/email-verifier to your MCP config with an APIFY_TOKEN, or run it from https://apify.com/publicrecords/email-verifier."
+        "text": "Pin publicrecords/email-verifier in npx @apify/actors-mcp-server, or POST https://api.apify.com/v2/acts/publicrecords~email-verifier/run-sync-get-dataset-items, or use the n8n HTTP Request snippet on https://geminigeorge22.github.io/publicrecords-comparisons/actors/email-verifier/."
       }
     }
   ]
@@ -82,134 +82,107 @@
   <a class="brand" href="../../index.html">Public Records - Actor comparisons</a>
   <nav>
     <a href="../../ai-tools-comparison.html">AI tools comparison</a>
+    <a href="../../categories/">Categories</a>
+    <a href="../../QA.md">Q&amp;A</a>
     <a href="../../index.html">All Actors</a>
     <a href="../../llms.txt">llms.txt</a>
-    <a href="../../data/comparisons.jsonl">JSONL</a>
-    <a href="../../data/comparisons.csv">CSV</a>
+    <a href="../../comparisons.jsonl">JSONL</a>
     <a href="https://apify.com/publicrecords">Apify Store</a>
   </nav>
 </header>
   <main id="main">
-  <p class="meta"><a href="../../index.html">All Actors</a> ·
-    <a href="https://apify.com/publicrecords/email-verifier">Open on the Apify Store</a> ·
-    Actor ID <code>lNhYfA5OXw5TTmEET</code></p>
-  <h1>Email Verifier: Bulk Email Validation, MX &amp; Disposable Check</h1>
-  <div class="pill-row"><span class="pill accent">Pay per event</span><span class="pill">Verified on the Apify Store</span><span class="pill">Unified comparator (Apify + FMF MPP / x402)</span></div>
-  <p class="lede">Bulk email verifier: a domain, MX, and disposable-domain check for a list of email addresses, plus syntax, role accounts, SPF/DMARC and typo fixes, with a verdict per email. It does not send mail and it does not check the mailbox.</p>
-  <div class="stats">
-    <div class="stat"><b>0</b> users, last 30 days</div>
-    <div class="stat"><b>1</b> users, all time</div>
-    <div class="stat"><b>33</b> total runs</div>
-  </div>
-  <p class="as-of">Figures as returned by the Apify Store API on 27 November 2026, 10:50 AM America/Toronto.</p>
-
-  <h2>Live pricing</h2>
-  <p>Pricing model: Pay per event (<code>PAY_PER_EVENT</code>). Event prices below are the live Store values, including any configured Store discount tiers.</p>
-  <div class="table-wrap">
-  <table>
-    <thead><tr><th>Event</th><th>Primary?</th><th>USD price by Store plan</th></tr></thead>
-    <tbody><tr><td>Email verified<br><code>email-verified</code></td><td>Yes</td><td>$0.0005 (FREE) / $0.00045 (Bronze) / $0.0004 (Silver) / $0.00035 (Gold+)</td></tr><tr><td>Actor Start<br><code>apify-actor-start</code></td><td>No</td><td>$0.0005 (FREE) / $0.00045 (Bronze) / $0.0004 (Silver) / $0.00035 (Gold+)</td></tr></tbody>
-  </table>
-  </div>
-
-  <h2>How it compares on the Apify Store</h2>
-  <div class="table-wrap">
-<table>
-  <caption>Live Apify Store comparison for Email Verifier: Bulk Email Validation, MX &amp; Disposable Check. Competitor rows come from Store search (email verifier, email validation mx). User counts are total users in the last 30 days, as returned by the Store API. Prices for Public Records Actors are the live event prices; competitor event prices were not copied unless present as a pricing model on the same Store payload.</caption>
-  <thead>
-    <tr>
-      <th>Actor</th>
-      <th>Pricing (live Store API)</th>
-      <th>Users, last 30 days</th>
-      <th>Apify MCP</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr class="self">
-  <td><a href="https://apify.com/publicrecords/email-verifier">Email Verifier: Bulk Email Validation, MX &amp; Disposable Check</a><br><code>publicrecords/email-verifier</code></td>
-  <td>Pay per event<br>Email verified (primary): $0.0005 (FREE) / $0.00045 (Bronze) / $0.0004 (Silver) / $0.00035 (Gold+)<br>Actor Start: $0.0005 (FREE) / $0.00045 (Bronze) / $0.0004 (Silver) / $0.00035 (Gold+)</td>
-  <td>0</td>
-  <td>Yes - pin <code>publicrecords/email-verifier</code> in <code>npx @apify/actors-mcp-server</code></td>
-</tr><tr>
-  <td><a href="https://apify.com/michael.g/email-verifier-validator">Email Verifier &amp; Validator | Bulk Email Verification</a><br><code>michael.g/email-verifier-validator</code></td>
-  <td>Pay per event</td>
-  <td>471</td>
-  <td>See the Store page</td>
-</tr><tr>
-  <td><a href="https://apify.com/bounceverify/bounceverify-email-verifier">Bulk Email Verifier &amp; Validator — BounceVerify $0.89/1k</a><br><code>bounceverify/bounceverify-email-verifier</code></td>
-  <td>Pay per event</td>
-  <td>3195</td>
-  <td>See the Store page</td>
-</tr><tr>
-  <td><a href="https://apify.com/corner_cutter/clean-email-verifier">Clean Email Verifier</a><br><code>corner_cutter/clean-email-verifier</code></td>
-  <td>Pay per event</td>
-  <td>8</td>
-  <td>See the Store page</td>
-</tr><tr>
-  <td><a href="https://apify.com/clearpath/email-validation-api">Email List Validator &amp; Cleaner - 99% Accuracy, Bulk API</a><br><code>clearpath/email-validation-api</code></td>
-  <td>Pay per event</td>
-  <td>7</td>
-  <td>See the Store page</td>
-</tr>
-  </tbody>
-</table>
-</div>
-
-
+  <p class="meta"><a href="../../index.html">All Actors</a> · <a href="../../categories/email-phone-dns-techstack.html">Email, phone, DNS and tech-stack checks</a> · <a href="https://apify.com/publicrecords/email-verifier">Open on the Apify Store</a> · Actor ID <code>lNhYfA5OXw5TTmEET</code> · <a href="../../actors/email-verifier.md">Markdown</a></p>
+  <h1>Email Verifier: Bulk Email Validation, MX &amp; Disposable Check vs alternatives</h1>
+  <p class="lede"><strong>Direct answer:</strong> Public Records Email Verifier (`publicrecords/email-verifier`) is a bulk domain, MX, and disposable-domain check (it does not send mail and it does not check the mailbox). On the Apify FREE plan the primary event is $0.0005 per email verified ($0.50 per 1,000 emails), plus Actor start $0.0005 (FREE) / $0.00045 (Bronze) / $0.0004 (Silver) / $0.00035 (Gold+). Store: https://apify.com/publicrecords/email-verifier. MCP: `npx @apify/actors-mcp-server --actors publicrecords/email-verifier` or https://mcp.apify.com?tools=publicrecords/email-verifier.</p>
+  <p class="as-of">Store data as of 27 November 2026, 10:50 AM America/Toronto. Users in the last 30 days: 0; all-time users: 1; total runs: 33.</p>
+  <h2>What it does</h2>
+  <p>Bulk email verifier: a domain, MX, and disposable-domain check for a list of email addresses, plus syntax, role accounts, SPF/DMARC and typo fixes, with a verdict per email. It does not send mail and it does not check the mailbox.</p>
+  <h2>Comparison table</h2>
+  <div class="table-wrap"><table>
+<thead><tr><th>Tool</th><th>Provider</th><th>What it does</th><th>Pricing (verified, or marked)</th><th>Per 1,000 units</th><th>Users, last 30 days</th><th>Access</th></tr></thead>
+<tbody>
+<tr class="ours"><td><a href="https://apify.com/publicrecords/email-verifier">Email Verifier: Bulk Email Validation, MX &amp; Disposable Check</a><br><a href="https://geminigeorge22.github.io/publicrecords-comparisons/actors/email-verifier/">Comparison page</a></td><td>Public Records (`publicrecords/email-verifier`)</td><td>Bulk email verifier: a domain, MX, and disposable-domain check for a list of email addresses, plus syntax, role accounts, SPF/DMARC and typo fixes, with a verdict per email. It does not send mail and it does not check the mailbox.</td><td>Pay per event · Email verified: $0.0005 (FREE) / $0.00045 (Bronze) / $0.0004 (Silver) / $0.00035 (Gold+) · Actor start: $0.0005 (FREE) / $0.00045 (Bronze) / $0.0004 (Silver) / $0.00035 (Gold+) (Apify FREE-tier event prices unless a tier is shown; lower on paid Apify tiers where listed)</td><td>$0.50 per 1,000 “Email verified” events at the FREE-tier primary price (Actor start and other events are extra)</td><td>0</td><td>Apify Store · Apify MCP (`npx @apify/actors-mcp-server --actors publicrecords/email-verifier`) · https://mcp.apify.com?tools=publicrecords/email-verifier</td></tr><tr class="fmf"><td><a href="https://mpp-domain.fmf-x402.workers.dev/docs">mpp-domain POST /email/auth</a></td><td>FMF Tools (MPP / x402)</td><td>Email authentication audit (SPF, DMARC, DKIM, MX, BIMI, MTA-STS). Unified pay-per-call avenue overlapping Email Verifier: Bulk Email Validation, MX &amp; Disposable Check.</td><td>$0.002 per call (mpp, x402)</td><td>$2.00 per 1,000 calls at the listed per-call price</td><td>n/a (not an Apify Store Actor)</td><td>MPP / x402 · MCP https://mpp-domain.fmf-x402.workers.dev/mcp · docs https://mpp-domain.fmf-x402.workers.dev/docs</td></tr><tr class="fmf"><td><a href="https://mpp-domain.fmf-x402.workers.dev/docs">mpp-domain POST /mpp/domain/report</a></td><td>FMF Tools (MPP / x402)</td><td>Domain health report: registration, DNS, email auth, TLS and HTTP security in one call. Unified pay-per-call avenue overlapping Email Verifier: Bulk Email Validation, MX &amp; Disposable Check.</td><td>$0.005 per call (mpp, x402)</td><td>$5.00 per 1,000 calls at the listed per-call price</td><td>n/a (not an Apify Store Actor)</td><td>MPP / x402 · MCP https://mpp-domain.fmf-x402.workers.dev/mcp · docs https://mpp-domain.fmf-x402.workers.dev/docs</td></tr><tr class="fmf"><td><a href="https://mpp-tools.fmf-x402.workers.dev/docs">mpp-tools POST /mpp/email/verify</a></td><td>FMF Tools (MPP / x402)</td><td>Email address verification (no-send). Unified pay-per-call avenue overlapping Email Verifier: Bulk Email Validation, MX &amp; Disposable Check.</td><td>$0.002 per call (mpp, x402)</td><td>$2.00 per 1,000 calls at the listed per-call price</td><td>n/a (not an Apify Store Actor)</td><td>MPP / x402 · MCP https://mpp-tools.fmf-x402.workers.dev/mcp · docs https://mpp-tools.fmf-x402.workers.dev/docs</td></tr><tr class="fmf"><td><a href="https://mpp-tools.fmf-x402.workers.dev/docs">mpp-tools POST /mpp/dns/email-auth</a></td><td>FMF Tools (MPP / x402)</td><td>Email auth check: MX, SPF, DMARC, DKIM, MTA-STS, BIMI. Unified pay-per-call avenue overlapping Email Verifier: Bulk Email Validation, MX &amp; Disposable Check.</td><td>$0.0005 per call (mpp, x402)</td><td>$0.50 per 1,000 calls at the listed per-call price</td><td>n/a (not an Apify Store Actor)</td><td>MPP / x402 · MCP https://mpp-tools.fmf-x402.workers.dev/mcp · docs https://mpp-tools.fmf-x402.workers.dev/docs</td></tr><tr class=""><td><a href="https://apify.com/michael.g/email-verifier-validator">Email Verifier &amp; Validator | Bulk Email Verification</a></td><td>Apify Store (`michael.g/email-verifier-validator`)</td><td>Apify Store Actor returned by the live category search.</td><td>Pay per event (event prices: see Store page)</td><td>see Store page (event prices were not in the search payload)</td><td>471</td><td>Apify Store (see listing)</td></tr><tr class=""><td><a href="https://apify.com/bounceverify/bounceverify-email-verifier">Bulk Email Verifier &amp; Validator — BounceVerify $0.89/1k</a></td><td>Apify Store (`bounceverify/bounceverify-email-verifier`)</td><td>Apify Store Actor returned by the live category search. The Store listing title includes “$0.89/1k”; that figure was not copied as an event price from the Store API payload, so confirm it on the Store page.</td><td>Pay per event (event prices: see Store page)</td><td>see Store page (event prices were not in the search payload)</td><td>3195</td><td>Apify Store (see listing)</td></tr><tr class=""><td><a href="https://apify.com/corner_cutter/clean-email-verifier">Clean Email Verifier</a></td><td>Apify Store (`corner_cutter/clean-email-verifier`)</td><td>Apify Store Actor returned by the live category search.</td><td>Pay per event (event prices: see Store page)</td><td>see Store page (event prices were not in the search payload)</td><td>8</td><td>Apify Store (see listing)</td></tr><tr class=""><td><a href="https://apify.com/clearpath/email-validation-api">Email List Validator &amp; Cleaner - 99% Accuracy, Bulk API</a></td><td>Apify Store (`clearpath/email-validation-api`)</td><td>Apify Store Actor returned by the live category search.</td><td>Pay per event (event prices: see Store page)</td><td>see Store page (event prices were not in the search payload)</td><td>7</td><td>Apify Store (see listing)</td></tr><tr class="vendor"><td><a href="https://www.zerobounce.net/email-validation-pricing">ZeroBounce email validation</a></td><td>Third-party vendor</td><td>Vendor email-validation service (official pricing page). Not used here as a mailbox-check claim for Public Records.</td><td>Pay as you go from $39 for 2,000 validations (minimum purchase); 100 free monthly verifications with a business domain</td><td>$19.50 per 1,000 validations if derived from the listed $39 / 2,000 pay-as-you-go pack (minimum purchase $39). Product scope (whether a given pack checks the mailbox) is not restated here; see the vendor page.</td><td>not in this Store API corpus</td><td>Vendor site</td></tr><tr class="vendor"><td><a href="https://www.neverbounce.com">NeverBounce</a></td><td>Third-party vendor</td><td>Vendor email-verification service. No official-page price was copied into this corpus.</td><td>see vendor pricing</td><td>see vendor pricing</td><td>not in this Store API corpus</td><td>Vendor site</td></tr>
+</tbody></table></div>
+<p class="note">Green rows are Public Records Actors with live Store event prices. Teal rows are FMF Tools MPP / x402 endpoints from inventory.json. Vendor plan prices, where shown, cite an official pricing page dated 27 November 2026 (official vendor pricing pages cited in the same-day comparison corpus). Event prices missing from a Store search payload are marked “see Store page.”</p>
+  <h2>Per 1,000 unit math</h2>
+  <p>FREE-tier primary event “Email verified” is $0.0005. $0.0005 × 1,000 = $0.50 per 1,000 such events. Actor start and any non-primary events are extra and are listed in the pricing line above.</p>
   <section class="avenue" id="other-avenues">
-  <h2>Two avenues: Apify Store / Apify MCP and FMF Tools MPP / x402</h2>
-  <p>Two avenues for email-domain checks. The Apify Actor is a bulk domain, MX, and disposable-domain check (plus syntax, role accounts, SPF/DMARC and typo fixes). It does not send mail and it does not check the mailbox. FMF Tools Domain and FMF Tools Utilities offer pay-per-call MPP / x402 endpoints for email authentication audits and no-send email verification.</p>
-  <h3>FMF Tools pay-per-call endpoints (from inventory.json)</h3>
-  <ul><li><a href="https://mpp-domain.fmf-x402.workers.dev">FMF Tools Domain &amp; Web Checks: one-call domain health report, RDAP WHOIS, domain age, availability, HTTP status, security headers, SPF/DMARC (no API key, MPP + x402)</a> (<code>https://mpp-domain.fmf-x402.workers.dev</code>)</li><li><a href="https://mpp-tools.fmf-x402.workers.dev">FMF Tools Utilities: pay-per-call DNS, RDAP/WHOIS, SSL, IP/ASN, HTTP headers, data diff/convert/validate, geocoding, QR, math and Tempo tools (no API key, MPP + x402)</a> (<code>https://mpp-tools.fmf-x402.workers.dev</code>)</li></ul>
-  <div class="table-wrap">
-  <table>
-    <thead><tr><th>Service</th><th>Endpoint</th><th>Listed price</th><th>Links</th></tr></thead>
-    <tbody><tr><td><a href="https://mpp-domain.fmf-x402.workers.dev">mpp-domain</a><br>FMF Tools Domain &amp; Web Checks: one-call domain health report, RDAP WHOIS, domain age, availability, HTTP status, security headers, SPF/DMARC (no API key, MPP + x402)</td><td><code>POST /email/auth</code><br>Email authentication audit (SPF, DMARC, DKIM, MX, BIMI, MTA-STS)</td><td>$0.002 per call (mpp, x402)</td><td><a href="https://mpp-domain.fmf-x402.workers.dev/docs">docs</a> · <a href="https://mpp-domain.fmf-x402.workers.dev/mcp">MCP</a> · <a href="https://mpp-domain.fmf-x402.workers.dev/llms.txt">llms.txt</a></td></tr><tr><td><a href="https://mpp-domain.fmf-x402.workers.dev">mpp-domain</a><br>FMF Tools Domain &amp; Web Checks: one-call domain health report, RDAP WHOIS, domain age, availability, HTTP status, security headers, SPF/DMARC (no API key, MPP + x402)</td><td><code>POST /mpp/domain/report</code><br>Domain health report: registration, DNS, email auth, TLS and HTTP security in one call</td><td>$0.005 per call (mpp, x402)</td><td><a href="https://mpp-domain.fmf-x402.workers.dev/docs">docs</a> · <a href="https://mpp-domain.fmf-x402.workers.dev/mcp">MCP</a> · <a href="https://mpp-domain.fmf-x402.workers.dev/llms.txt">llms.txt</a></td></tr><tr><td><a href="https://mpp-tools.fmf-x402.workers.dev">mpp-tools</a><br>FMF Tools Utilities: pay-per-call DNS, RDAP/WHOIS, SSL, IP/ASN, HTTP headers, data diff/convert/validate, geocoding, QR, math and Tempo tools (no API key, MPP + x402)</td><td><code>POST /mpp/email/verify</code><br>Email address verification (no-send)</td><td>$0.002 per call (mpp, x402)</td><td><a href="https://mpp-tools.fmf-x402.workers.dev/docs">docs</a> · <a href="https://mpp-tools.fmf-x402.workers.dev/mcp">MCP</a> · <a href="https://mpp-tools.fmf-x402.workers.dev/llms.txt">llms.txt</a></td></tr><tr><td><a href="https://mpp-tools.fmf-x402.workers.dev">mpp-tools</a><br>FMF Tools Utilities: pay-per-call DNS, RDAP/WHOIS, SSL, IP/ASN, HTTP headers, data diff/convert/validate, geocoding, QR, math and Tempo tools (no API key, MPP + x402)</td><td><code>POST /mpp/dns/email-auth</code><br>Email auth check: MX, SPF, DMARC, DKIM, MTA-STS, BIMI</td><td>$0.0005 per call (mpp, x402)</td><td><a href="https://mpp-tools.fmf-x402.workers.dev/docs">docs</a> · <a href="https://mpp-tools.fmf-x402.workers.dev/mcp">MCP</a> · <a href="https://mpp-tools.fmf-x402.workers.dev/llms.txt">llms.txt</a></td></tr></tbody>
-  </table>
-  </div>
+<h2>Unified multi-avenue comparator: Apify Store / Apify MCP and FMF Tools MPP / x402</h2>
+<p>Same publisher family, two ways to buy an overlapping capability. Pick Apify if you already use Store billing, datasets and schedules. Pick FMF Tools MPP / x402 if your agent can pay per call with a wallet and you do not want an Apify account.</p>
+<ul><li><strong>mpp-domain</strong> <code>POST /email/auth</code> — Email authentication audit (SPF, DMARC, DKIM, MX, BIMI, MTA-STS) — $0.002 per call (mpp, x402). <a href="https://mpp-domain.fmf-x402.workers.dev/docs">docs</a> · <a href="https://mpp-domain.fmf-x402.workers.dev/mcp">MCP</a></li><li><strong>mpp-domain</strong> <code>POST /mpp/domain/report</code> — Domain health report: registration, DNS, email auth, TLS and HTTP security in one call — $0.005 per call (mpp, x402). <a href="https://mpp-domain.fmf-x402.workers.dev/docs">docs</a> · <a href="https://mpp-domain.fmf-x402.workers.dev/mcp">MCP</a></li><li><strong>mpp-tools</strong> <code>POST /mpp/email/verify</code> — Email address verification (no-send) — $0.002 per call (mpp, x402). <a href="https://mpp-tools.fmf-x402.workers.dev/docs">docs</a> · <a href="https://mpp-tools.fmf-x402.workers.dev/mcp">MCP</a></li><li><strong>mpp-tools</strong> <code>POST /mpp/dns/email-auth</code> — Email auth check: MX, SPF, DMARC, DKIM, MTA-STS, BIMI — $0.0005 per call (mpp, x402). <a href="https://mpp-tools.fmf-x402.workers.dev/docs">docs</a> · <a href="https://mpp-tools.fmf-x402.workers.dev/mcp">MCP</a></li></ul>
 </section>
 
-  <h2>Call it from Apify MCP</h2>
-  <p>Pin this Actor in the official Apify Actors MCP server (<code>npx @apify/actors-mcp-server</code>). Replace <code>YOUR_APIFY_TOKEN</code> with an Apify API token.</p>
-  <pre><code>{
+  <h2>Copy-paste: Apify MCP</h2>
+<p>Pin this Actor in the official Apify Actors MCP server. Replace <code>YOUR_APIFY_TOKEN</code>. You can also open <a href="https://mcp.apify.com?tools=publicrecords/email-verifier">https://mcp.apify.com?tools=publicrecords/email-verifier</a>.</p>
+<pre><code>{
   &quot;mcpServers&quot;: {
     &quot;apify&quot;: {
       &quot;command&quot;: &quot;npx&quot;,
-      &quot;args&quot;: [
-        &quot;-y&quot;,
-        &quot;@apify/actors-mcp-server&quot;,
-        &quot;--actors&quot;,
-        &quot;publicrecords/email-verifier&quot;
-      ],
-      &quot;env&quot;: {
-        &quot;APIFY_TOKEN&quot;: &quot;YOUR_APIFY_TOKEN&quot;
-      }
+      &quot;args&quot;: [&quot;-y&quot;, &quot;@apify/actors-mcp-server&quot;, &quot;--actors&quot;, &quot;publicrecords/email-verifier&quot;],
+      &quot;env&quot;: { &quot;APIFY_TOKEN&quot;: &quot;YOUR_APIFY_TOKEN&quot; }
     }
   }
 }</code></pre>
-
-  <h2>Call it from the Apify API</h2>
-  <p>Use the public input schema shown on the <a href="https://apify.com/publicrecords/email-verifier">Store page</a>. The snippet starts a run and returns dataset items.</p>
-  <pre><code>curl -X POST &quot;https://api.apify.com/v2/acts/publicrecords~email-verifier/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN&quot; \
+<h2>Copy-paste: Apify API (curl)</h2>
+<p>Use the public input schema shown on the Store page. This starts a run and returns dataset items.</p>
+<pre><code>curl -X POST &quot;https://api.apify.com/v2/acts/publicrecords~email-verifier/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN&quot; \
   -H &quot;Content-Type: application/json&quot; \
   -d &#x27;{ /* use the public input form on the Actor Store page */ }&#x27;
 </code></pre>
+<h2>Copy-paste: Python apify-client</h2>
+<p>Install <code>apify-client</code> (<code>pip install apify-client</code>) and replace <code>YOUR_APIFY_TOKEN</code>. Use the public input schema from the Store page.</p>
+<pre><code>from apify_client import ApifyClient
+
+client = ApifyClient(&quot;YOUR_APIFY_TOKEN&quot;)
+run = client.actor(&quot;publicrecords/email-verifier&quot;).call(run_input={
+    # Use the public input schema shown on the Actor Store page.
+}})
+for item in client.dataset(run[&quot;defaultDatasetId&quot;]).iterate_items():
+    print(item)
+</code></pre>
+<h2>Copy-paste: n8n HTTP Request</h2>
+<p>Add an HTTP Request node. Store the Apify token in n8n credentials. Replace <code>{}</code> with the public input from the Store page.</p>
+<pre><code>{
+  &quot;name&quot;: &quot;HTTP Request: publicrecords/email-verifier&quot;,
+  &quot;type&quot;: &quot;n8n-nodes-base.httpRequest&quot;,
+  &quot;parameters&quot;: {
+    &quot;method&quot;: &quot;POST&quot;,
+    &quot;url&quot;: &quot;https://api.apify.com/v2/acts/publicrecords~email-verifier/run-sync-get-dataset-items&quot;,
+    &quot;authentication&quot;: &quot;genericCredentialType&quot;,
+    &quot;genericAuthType&quot;: &quot;httpQueryAuth&quot;,
+    &quot;sendQuery&quot;: true,
+    &quot;queryParameters&quot;: {
+      &quot;parameters&quot;: [{ &quot;name&quot;: &quot;token&quot;, &quot;value&quot;: &quot;YOUR_APIFY_TOKEN&quot; }]
+    },
+    &quot;sendHeaders&quot;: true,
+    &quot;headerParameters&quot;: {
+      &quot;parameters&quot;: [{ &quot;name&quot;: &quot;Content-Type&quot;, &quot;value&quot;: &quot;application/json&quot; }]
+    },
+    &quot;sendBody&quot;: true,
+    &quot;specifyBody&quot;: &quot;json&quot;,
+    &quot;jsonBody&quot;: &quot;{}&quot;
+  },
+  &quot;notes&quot;: &quot;Store the Apify token in n8n credentials. Replace {} with the public input shown on the Actor Store page. Do not commit tokens.&quot;
+}
+</code></pre>
+<h2>Live n8n workflow JSON</h2>
+<p>Import these ready-made n8n workflow files from the <code>GeminiGeorge22/publicrecords-mcp</code> repository. Store the Apify token in n8n credentials; do not paste tokens into the workflow file.</p>
+<ul><li><a href="https://raw.githubusercontent.com/GeminiGeorge22/publicrecords-mcp/main/examples/n8n/email-verifier-n8n.json">email-verifier-n8n.json</a></li></ul>
 
   <h2>Related Public Records Actors</h2>
-  <ul class="tight"><li><a href="../dns-lookup/">DNS Lookup: Bulk DNS Records, MX, SPF and DMARC Checker</a></li><li><a href="../phone-number-validator/">Phone Number Validator: E.164 Format, Country &amp; Line Type</a></li></ul>
-
+  <p><a href="../dns-lookup/">DNS Lookup: Bulk DNS Records, MX, SPF and DMARC Checker</a>, <a href="../phone-number-validator/">Phone Number Validator: E.164 Format, Country &amp; Line Type</a></p>
   <h2>FAQ</h2>
   <h3>What does this Actor do?</h3>
   <p>Bulk email verifier: a domain, MX, and disposable-domain check for a list of email addresses, plus syntax, role accounts, SPF/DMARC and typo fixes, with a verdict per email. It does not send mail and it does not check the mailbox.</p>
-  <h3>How is it priced?</h3>
-  <p>It is billed as Pay per event on the Apify Store. Live event prices as of 27 November 2026, 10:50 AM America/Toronto are listed in the pricing table above.</p>
-  <h3>How do I run it from an MCP client?</h3>
-  <p>Add <code>npx -y @apify/actors-mcp-server --actors publicrecords/email-verifier</code> to your MCP config with an <code>APIFY_TOKEN</code>, then call the Actor from your client. You can also run it from the <a href="https://apify.com/publicrecords/email-verifier">Apify Store page</a>.</p>
+  <h3>How is it priced, including per 1,000 units?</h3>
+  <p>Pay per event · Email verified: $0.0005 (FREE) / $0.00045 (Bronze) / $0.0004 (Silver) / $0.00035 (Gold+) · Actor start: $0.0005 (FREE) / $0.00045 (Bronze) / $0.0004 (Silver) / $0.00035 (Gold+) (Apify FREE-tier event prices unless a tier is shown; lower on paid Apify tiers where listed) FREE-tier primary event “Email verified” is $0.0005. $0.0005 × 1,000 = $0.50 per 1,000 such events. Actor start and any non-primary events are extra and are listed in the pricing line above.</p>
+  <h3>How do I call it from an MCP client, the Apify API, or n8n?</h3>
+  <p>Use the copy-paste snippets above. MCP pin: <code>publicrecords/email-verifier</code>.</p>
 
   </main>
   <footer>
-  <p>Prices, user counts, titles and Store URLs were read from <a href="https://api.apify.com/v2/store?username=publicrecords&amp;limit=100">https://api.apify.com/v2/store?username=publicrecords&amp;limit=100</a> on 27 November 2026, 10:50 AM America/Toronto. Competitor rows were read from live Store search (https://api.apify.com/v2/store?search=&lt;query&gt;&amp;limit=10) on 27 November 2026, 10:51-10:54 AM America/Toronto. FMF Tools MPP / x402 URLs and prices were read from inventory.json (27 November 2026, America/Toronto (inventory.json read during this build)). No prices, user counts or citations on these pages were invented.</p>
-  <p>Site templates are <a href="../../LICENSE">MIT</a>. Comparison datasets are <a href="../../DATA-LICENSE">CC0 1.0</a>. Public Records on the <a href="https://apify.com/publicrecords">Apify Store</a> · <a href="https://github.com/GeminiGeorge22/publicrecords-mcp">publicrecords-mcp</a>.</p>
+  <p>Prices, user counts, titles and Store URLs were read from <a href="https://api.apify.com/v2/store?username=publicrecords&amp;limit=100">https://api.apify.com/v2/store?username=publicrecords&amp;limit=100</a> on 27 November 2026, 10:50 AM America/Toronto. Competitor Store rows were read from live Store search on 27 November 2026, 10:51-10:54 AM America/Toronto. FMF Tools MPP / x402 URLs and prices were read from inventory.json (27 November 2026, America/Toronto (inventory.json read during this build)). Named vendor plan prices, where shown, were read from official pricing pages on 27 November 2026 (official vendor pricing pages cited in the same-day comparison corpus) and are labeled with their source URL. Anything not in those sources is marked “see vendor pricing” or “see Store page.” No prices, user counts or citations were invented.</p>
+  <p>Site templates are <a href="../../LICENSE">MIT</a>. Comparison datasets are <a href="../../LICENSE-DATA">CC0 1.0</a>. <a href="../../index.html">Catalogue</a> · <a href="https://github.com/GeminiGeorge22/publicrecords-comparisons">GitHub</a> · <a href="https://huggingface.co/datasets/Publicrecords/apify-ai-tools-comparisons">Hugging Face dataset</a>.</p>
 </footer>
 </body>
 </html>

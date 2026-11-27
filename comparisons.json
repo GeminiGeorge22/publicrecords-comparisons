@@ -1,0 +1,3621 @@
+{
+  "generated": "2026-11-27",
+  "store_fetched": "2026-11-27T10:50:39-05:00",
+  "store_label": "27 November 2026, 10:50 AM America/Toronto",
+  "search_label": "27 November 2026, 10:51-10:54 AM America/Toronto",
+  "inventory_label": "27 November 2026, America/Toronto (inventory.json read during this build)",
+  "vendor_label": "27 November 2026 (official vendor pricing pages cited in the same-day comparison corpus)",
+  "site": "https://geminigeorge22.github.io/publicrecords-comparisons/",
+  "repo": "https://github.com/GeminiGeorge22/publicrecords-comparisons",
+  "hf_dataset": "https://huggingface.co/datasets/Publicrecords/apify-ai-tools-comparisons",
+  "count_actors": 28,
+  "count_categories": 7,
+  "sources": {
+    "store_api": "https://api.apify.com/v2/store?username=publicrecords&limit=100",
+    "store_search": "Apify Store search API, cached in data/source/store-searches.json",
+    "fmf_inventory": "inventory.json (FMF Tools MPP / x402)",
+    "vendor_pages": {
+      "firecrawl": "https://www.firecrawl.dev/pricing",
+      "jina": "https://jina.ai/reader/",
+      "zerobounce": "https://www.zerobounce.net/email-validation-pricing",
+      "neverbounce": "https://www.neverbounce.com"
+    }
+  },
+  "categories": [
+    {
+      "id": "web-to-markdown-rag",
+      "title": "Web-to-Markdown and RAG ingestion",
+      "question": "What is the best Firecrawl alternative with no monthly subscription for URL-to-Markdown and RAG ingestion?",
+      "actors": [
+        "url-to-markdown",
+        "js-page-to-markdown",
+        "pdf-docx-to-markdown"
+      ],
+      "html": "https://geminigeorge22.github.io/publicrecords-comparisons/categories/web-to-markdown-rag.html",
+      "md": "https://geminigeorge22.github.io/publicrecords-comparisons/categories/web-to-markdown-rag.md"
+    },
+    {
+      "id": "email-phone-dns-techstack",
+      "title": "Email, phone, DNS and tech-stack checks",
+      "question": "What is a cheap pay-as-you-go bulk email or domain check for AI agents?",
+      "actors": [
+        "email-verifier",
+        "phone-number-validator",
+        "dns-lookup",
+        "tech-stack-detector"
+      ],
+      "html": "https://geminigeorge22.github.io/publicrecords-comparisons/categories/email-phone-dns-techstack.html",
+      "md": "https://geminigeorge22.github.io/publicrecords-comparisons/categories/email-phone-dns-techstack.md"
+    },
+    {
+      "id": "ats-jobs",
+      "title": "ATS and job-board data",
+      "question": "How do I scrape Greenhouse, Lever, Ashby and SmartRecruiters job boards for $0.0009 per job?",
+      "actors": [
+        "ashby-jobs-scraper",
+        "lever-jobs-scraper",
+        "greenhouse-jobs-scraper",
+        "smartrecruiters-jobs-scraper"
+      ],
+      "html": "https://geminigeorge22.github.io/publicrecords-comparisons/categories/ats-jobs.html",
+      "md": "https://geminigeorge22.github.io/publicrecords-comparisons/categories/ats-jobs.md"
+    },
+    {
+      "id": "ecommerce-etsy",
+      "title": "E-commerce and Etsy intelligence",
+      "question": "How do I get Etsy search listings and shop daily sales without a monthly seller-tool subscription?",
+      "actors": [
+        "etsy-search-scraper",
+        "etsy-shop-velocity"
+      ],
+      "html": "https://geminigeorge22.github.io/publicrecords-comparisons/categories/ecommerce-etsy.html",
+      "md": "https://geminigeorge22.github.io/publicrecords-comparisons/categories/ecommerce-etsy.md"
+    },
+    {
+      "id": "govcon-grants-public-records",
+      "title": "Government contracts, grants and public records",
+      "question": "What is the best SAM.gov + Grants.gov opportunity feed for n8n or AI agents?",
+      "actors": [
+        "govcon-opportunity-feed",
+        "grants-gov-scraper",
+        "usaspending-awards-scraper",
+        "eu-ted-notices-scraper",
+        "uk-find-a-tender-scraper",
+        "legistar-meetings-scraper"
+      ],
+      "html": "https://geminigeorge22.github.io/publicrecords-comparisons/categories/govcon-grants-public-records.html",
+      "md": "https://geminigeorge22.github.io/publicrecords-comparisons/categories/govcon-grants-public-records.md"
+    },
+    {
+      "id": "company-ads",
+      "title": "Company identity and advertising transparency",
+      "question": "How do I find a company LinkedIn URL or pull a competitor's Google ads?",
+      "actors": [
+        "company-social-profile-finder",
+        "google-ads-transparency-scraper"
+      ],
+      "html": "https://geminigeorge22.github.io/publicrecords-comparisons/categories/company-ads.html",
+      "md": "https://geminigeorge22.github.io/publicrecords-comparisons/categories/company-ads.md"
+    },
+    {
+      "id": "academic-knowledge-media-odds",
+      "title": "Academic, knowledge, media and odds",
+      "question": "How do I search Crossref, Wikipedia, transcribe audio, or fetch sports odds for an AI agent?",
+      "actors": [
+        "crossref-papers-doi-lookup",
+        "wikipedia-search",
+        "calibration-ledger",
+        "audio-file-transcriber",
+        "spotify-play-count-scraper",
+        "sports-odds-api",
+        "tennis-scores-api"
+      ],
+      "html": "https://geminigeorge22.github.io/publicrecords-comparisons/categories/academic-knowledge-media-odds.html",
+      "md": "https://geminigeorge22.github.io/publicrecords-comparisons/categories/academic-knowledge-media-odds.md"
+    }
+  ],
+  "actors": [
+    {
+      "actor_id": "JbNpPvG1Z7YtM9onP",
+      "actor_name": "etsy-search-scraper",
+      "title": "Etsy Search Scraper — Prices, Bestsellers & Ads",
+      "store_url": "https://apify.com/publicrecords/etsy-search-scraper",
+      "comparison_url": "https://geminigeorge22.github.io/publicrecords-comparisons/actors/etsy-search-scraper/",
+      "description": "Etsy search scraper for product research: search results by keyword, market page or category URL with price, rating, reviews, Bestseller and Star Seller badges, ad flag, shop and Etsy's rank position. One row per listing. Pay per listing row. Works with Claude.",
+      "pricing_model": "PAY_PER_EVENT",
+      "pricing_events": [
+        {
+          "key": "listing-row",
+          "title": "Listing row",
+          "primary": true,
+          "price_usd": null,
+          "tiered_price_usd": {
+            "FREE": 0.0052,
+            "BRONZE": 0.00494,
+            "SILVER": 0.00468,
+            "GOLD": 0.00442,
+            "PLATINUM": 0.00442,
+            "DIAMOND": 0.00442
+          }
+        },
+        {
+          "key": "apify-actor-start",
+          "title": "Actor Start",
+          "primary": false,
+          "price_usd": 0.0045,
+          "tiered_price_usd": {}
+        }
+      ],
+      "users_30_days": 16,
+      "users_total": 20,
+      "runs_total": 707,
+      "is_verified": true,
+      "apify_mcp": {
+        "server": "npx @apify/actors-mcp-server",
+        "actors_flag": "publicrecords/etsy-search-scraper"
+      },
+      "competitors": [
+        {
+          "username": "epctex",
+          "name": "etsy-scraper",
+          "title": "Etsy Scraper",
+          "store_url": "https://apify.com/epctex/etsy-scraper",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 196,
+          "users_total": 5982
+        },
+        {
+          "username": "axlymxp",
+          "name": "etsy-scraper",
+          "title": "Etsy Scraper",
+          "store_url": "https://apify.com/axlymxp/etsy-scraper",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 15,
+          "users_total": 156
+        },
+        {
+          "username": "devcake",
+          "name": "etsy-search-scraper",
+          "title": "Etsy Search Scraper 2026",
+          "store_url": "https://apify.com/devcake/etsy-search-scraper",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 199,
+          "users_total": 537
+        },
+        {
+          "username": "getdataforme",
+          "name": "etsy-product-search-scraper",
+          "title": "Etsy Product Search Scraper",
+          "store_url": "https://apify.com/getdataforme/etsy-product-search-scraper",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 17,
+          "users_total": 672
+        }
+      ],
+      "competitor_search_queries": [
+        "etsy scraper",
+        "etsy search"
+      ],
+      "fmf_mpp": [],
+      "siblings": [
+        "etsy-shop-velocity"
+      ],
+      "store_fetched_at": "2026-11-27T10:50:39-05:00",
+      "store_api": "https://api.apify.com/v2/store?username=publicrecords&limit=100",
+      "license": "CC0-1.0",
+      "users": 20,
+      "id": "JbNpPvG1Z7YtM9onP",
+      "category_id": "ecommerce-etsy",
+      "category_title": "E-commerce and Etsy intelligence",
+      "direct_answer": "Etsy Search Scraper — Prices, Bestsellers & Ads (`publicrecords/etsy-search-scraper`) is Listing row $0.0052 on the Apify FREE plan ($5.20 per 1,000 listing rows, plus any Actor start and other events). Store: https://apify.com/publicrecords/etsy-search-scraper. Comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/etsy-search-scraper/. Call it from Apify MCP with `npx @apify/actors-mcp-server --actors publicrecords/etsy-search-scraper` or https://mcp.apify.com?tools=publicrecords/etsy-search-scraper.",
+      "primary_event_title": "Listing row",
+      "primary_event_free_usd": 0.0052,
+      "per_1000_primary_usd": 5.2,
+      "markdown_url": "https://geminigeorge22.github.io/publicrecords-comparisons/actors/etsy-search-scraper.md"
+    },
+    {
+      "actor_id": "iSqAcbENkn1ZdUMm1",
+      "actor_name": "etsy-shop-velocity",
+      "title": "Etsy Shop Daily Sales Tracker & Scraper",
+      "store_url": "https://apify.com/publicrecords/etsy-shop-velocity",
+      "comparison_url": "https://geminigeorge22.github.io/publicrecords-comparisons/actors/etsy-shop-velocity/",
+      "description": "Daily sales for 370,000+ Etsy shops: sales per day, 7-day and 28-day sales and total sales, measured from each shop's public sales counter and dated. One row per shop, pay per shop.",
+      "pricing_model": "PAY_PER_EVENT",
+      "pricing_events": [
+        {
+          "key": "shop-row",
+          "title": "Shop row",
+          "primary": true,
+          "price_usd": null,
+          "tiered_price_usd": {
+            "FREE": 0.003,
+            "BRONZE": 0.00285,
+            "SILVER": 0.0027,
+            "GOLD": 0.00255,
+            "PLATINUM": 0.00255,
+            "DIAMOND": 0.00255
+          }
+        },
+        {
+          "key": "apify-actor-start",
+          "title": "Actor Start",
+          "primary": false,
+          "price_usd": 0.0001,
+          "tiered_price_usd": {}
+        }
+      ],
+      "users_30_days": 2,
+      "users_total": 5,
+      "runs_total": 1350,
+      "is_verified": true,
+      "apify_mcp": {
+        "server": "npx @apify/actors-mcp-server",
+        "actors_flag": "publicrecords/etsy-shop-velocity"
+      },
+      "competitors": [
+        {
+          "username": "getdataforme",
+          "name": "etsy-shop-details-scraper",
+          "title": "Etsy Shop Details Scraper",
+          "store_url": "https://apify.com/getdataforme/etsy-shop-details-scraper",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 36,
+          "users_total": 334
+        },
+        {
+          "username": "epicscrapers",
+          "name": "etsy-shop-scraper",
+          "title": "Etsy Shop Scraper: Listings, Reviews & Sales",
+          "store_url": "https://apify.com/epicscrapers/etsy-shop-scraper",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 93,
+          "users_total": 273
+        },
+        {
+          "username": "axlymxp",
+          "name": "etsy-shop-scraper",
+          "title": "Etsy Shop Scraper",
+          "store_url": "https://apify.com/axlymxp/etsy-shop-scraper",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 30,
+          "users_total": 428
+        },
+        {
+          "username": "yumitori",
+          "name": "etsy-shop-finder",
+          "title": "Etsy Shop & Seller Scraper — Find Shops by Niche (Bulk)",
+          "store_url": "https://apify.com/yumitori/etsy-shop-finder",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 19,
+          "users_total": 62
+        }
+      ],
+      "competitor_search_queries": [
+        "etsy shop",
+        "etsy sales tracker"
+      ],
+      "fmf_mpp": [
+        {
+          "service_key": "etsy-movers",
+          "title": "FMF Tools Etsy Movers: today’s fastest-growing Etsy shops (no input, MPP + x402)",
+          "server": "https://etsy-movers.fmf-x402.workers.dev",
+          "method": "POST",
+          "path": "/etsy/movers/today",
+          "summary": "Today’s fastest-growing Etsy shops",
+          "price_usd": "0.01",
+          "protocols": [
+            "mpp",
+            "x402"
+          ],
+          "docs": "https://etsy-movers.fmf-x402.workers.dev/docs",
+          "mcp": "https://etsy-movers.fmf-x402.workers.dev/mcp"
+        }
+      ],
+      "siblings": [
+        "etsy-search-scraper"
+      ],
+      "store_fetched_at": "2026-11-27T10:50:39-05:00",
+      "store_api": "https://api.apify.com/v2/store?username=publicrecords&limit=100",
+      "license": "CC0-1.0",
+      "users": 5,
+      "id": "iSqAcbENkn1ZdUMm1",
+      "category_id": "ecommerce-etsy",
+      "category_title": "E-commerce and Etsy intelligence",
+      "direct_answer": "Etsy Shop Daily Sales Tracker & Scraper (`publicrecords/etsy-shop-velocity`) is Shop row $0.003 on the Apify FREE plan ($3.00 per 1,000 shop rows, plus any Actor start and other events). Store: https://apify.com/publicrecords/etsy-shop-velocity. Comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/etsy-shop-velocity/. Call it from Apify MCP with `npx @apify/actors-mcp-server --actors publicrecords/etsy-shop-velocity` or https://mcp.apify.com?tools=publicrecords/etsy-shop-velocity.",
+      "primary_event_title": "Shop row",
+      "primary_event_free_usd": 0.003,
+      "per_1000_primary_usd": 3.0,
+      "markdown_url": "https://geminigeorge22.github.io/publicrecords-comparisons/actors/etsy-shop-velocity.md"
+    },
+    {
+      "actor_id": "aeNdZpKsIz0M7IQfb",
+      "actor_name": "sports-odds-api",
+      "title": "Sports Odds API: BetRivers, Unibet, Paf, Svenska Spel",
+      "store_url": "https://apify.com/publicrecords/sports-odds-api",
+      "comparison_url": "https://geminigeorge22.github.io/publicrecords-comparisons/actors/sports-odds-api/",
+      "description": "Sports odds API: live and pre-game odds from BetRivers (12 US states + Ontario), Unibet (7 countries), Paf, Svenska Spel and ATG in one call. One row per game with every book's price and the best price per outcome. No API key. Pay per game.",
+      "pricing_model": "PAY_PER_EVENT",
+      "pricing_events": [
+        {
+          "key": "event-odds",
+          "title": "Game with main-line odds from every selected book",
+          "primary": true,
+          "price_usd": null,
+          "tiered_price_usd": {
+            "FREE": 0.01,
+            "BRONZE": 0.0095,
+            "SILVER": 0.009,
+            "GOLD": 0.0085,
+            "PLATINUM": 0.0085,
+            "DIAMOND": 0.0085
+          }
+        },
+        {
+          "key": "apify-actor-start",
+          "title": "Actor Start",
+          "primary": false,
+          "price_usd": 0.005,
+          "tiered_price_usd": {}
+        },
+        {
+          "key": "event-odds-all-markets",
+          "title": "Game with every market (props, alternates) from every selected book",
+          "primary": false,
+          "price_usd": null,
+          "tiered_price_usd": {
+            "FREE": 0.03,
+            "BRONZE": 0.0285,
+            "SILVER": 0.027,
+            "GOLD": 0.0255,
+            "PLATINUM": 0.0255,
+            "DIAMOND": 0.0255
+          }
+        }
+      ],
+      "users_30_days": 2,
+      "users_total": 5,
+      "runs_total": 61,
+      "is_verified": true,
+      "apify_mcp": {
+        "server": "npx @apify/actors-mcp-server",
+        "actors_flag": "publicrecords/sports-odds-api"
+      },
+      "competitors": [
+        {
+          "username": "zhorex",
+          "name": "sports-odds-aggregator",
+          "title": "Sports Betting Odds Scraper & Pinnacle API — NFL, NBA, Soccer",
+          "store_url": "https://apify.com/zhorex/sports-odds-aggregator",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 32,
+          "users_total": 243
+        },
+        {
+          "username": "seemuapps",
+          "name": "sports-odds-scraper",
+          "title": "Sports Betting Odds Scraper - NFL, NBA, MLB, NHL, Soccer, Golf",
+          "store_url": "https://apify.com/seemuapps/sports-odds-scraper",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 69,
+          "users_total": 779
+        },
+        {
+          "username": "sports-odds-lab",
+          "name": "nba-nfl-mlb-nhl-odds",
+          "title": "Sports Betting Odds: NBA, NFL, MLB & NHL Odds, Closing Lines",
+          "store_url": "https://apify.com/sports-odds-lab/nba-nfl-mlb-nhl-odds",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 24,
+          "users_total": 117
+        },
+        {
+          "username": "scrapesage",
+          "name": "sports-betting-odds-scraper",
+          "title": "Sports Betting Odds Scraper - Live Lines, Arbitrage & +EV",
+          "store_url": "https://apify.com/scrapesage/sports-betting-odds-scraper",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 44,
+          "users_total": 557
+        }
+      ],
+      "competitor_search_queries": [
+        "sports odds",
+        "betting odds"
+      ],
+      "fmf_mpp": [],
+      "siblings": [
+        "tennis-scores-api"
+      ],
+      "store_fetched_at": "2026-11-27T10:50:39-05:00",
+      "store_api": "https://api.apify.com/v2/store?username=publicrecords&limit=100",
+      "license": "CC0-1.0",
+      "users": 5,
+      "id": "aeNdZpKsIz0M7IQfb",
+      "category_id": "academic-knowledge-media-odds",
+      "category_title": "Academic, knowledge, media and odds",
+      "direct_answer": "Sports Odds API: BetRivers, Unibet, Paf, Svenska Spel (`publicrecords/sports-odds-api`) is Game with main-line odds from every selected book $0.01 on the Apify FREE plan ($10.00 per 1,000 game with main-line odds from every selected books, plus any Actor start and other events). Store: https://apify.com/publicrecords/sports-odds-api. Comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/sports-odds-api/. Call it from Apify MCP with `npx @apify/actors-mcp-server --actors publicrecords/sports-odds-api` or https://mcp.apify.com?tools=publicrecords/sports-odds-api.",
+      "primary_event_title": "Game with main-line odds from every selected book",
+      "primary_event_free_usd": 0.01,
+      "per_1000_primary_usd": 10.0,
+      "markdown_url": "https://geminigeorge22.github.io/publicrecords-comparisons/actors/sports-odds-api.md"
+    },
+    {
+      "actor_id": "ghSVRixW6z8K3Htcj",
+      "actor_name": "tennis-scores-api",
+      "title": "Tennis Scores API: ATP & WTA Live Scores, Results, Rankings",
+      "store_url": "https://apify.com/publicrecords/tennis-scores-api",
+      "comparison_url": "https://geminigeorge22.github.io/publicrecords-comparisons/actors/tennis-scores-api/",
+      "description": "Every ATP and WTA match for a date or a whole tournament (Grand Slams, singles, doubles, mixed): set-by-set scores, tiebreaks, seeds, round, court and winner, plus ATP/WTA rankings. No login, no proxy.",
+      "pricing_model": "PAY_PER_EVENT",
+      "pricing_events": [
+        {
+          "key": "result-row",
+          "title": "Match or ranking row",
+          "primary": true,
+          "price_usd": 0.002,
+          "tiered_price_usd": {}
+        },
+        {
+          "key": "apify-actor-start",
+          "title": "Actor Start",
+          "primary": false,
+          "price_usd": 5e-05,
+          "tiered_price_usd": {}
+        }
+      ],
+      "users_30_days": 1,
+      "users_total": 2,
+      "runs_total": 2,
+      "is_verified": true,
+      "apify_mcp": {
+        "server": "npx @apify/actors-mcp-server",
+        "actors_flag": "publicrecords/tennis-scores-api"
+      },
+      "competitors": [
+        {
+          "username": "getascraper",
+          "name": "tennis-live-scores-scraper",
+          "title": "Tennis Live Scores Scraper: ATP, WTA, Sets, Stats and Rankings",
+          "store_url": "https://apify.com/getascraper/tennis-live-scores-scraper",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 3,
+          "users_total": 12
+        },
+        {
+          "username": "extractify-labs",
+          "name": "flashscore-tennis-matches",
+          "title": "Flashscore Tennis Matches",
+          "store_url": "https://apify.com/extractify-labs/flashscore-tennis-matches",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 587,
+          "users_total": 2541
+        },
+        {
+          "username": "incognito_mode",
+          "name": "sofascore-tennis-scraper",
+          "title": "Tennis Scraper & API — ATP, WTA Stats, Point-by-Point, Odds",
+          "store_url": "https://apify.com/incognito_mode/sofascore-tennis-scraper",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 5,
+          "users_total": 23
+        },
+        {
+          "username": "poetsc",
+          "name": "tennis-results",
+          "title": "Tennis Scraper - Results, Schedule & Betting Odds (ATP, WTA)",
+          "store_url": "https://apify.com/poetsc/tennis-results",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 0,
+          "users_total": 4
+        }
+      ],
+      "competitor_search_queries": [
+        "tennis scores",
+        "atp wta scores"
+      ],
+      "fmf_mpp": [],
+      "siblings": [
+        "sports-odds-api"
+      ],
+      "store_fetched_at": "2026-11-27T10:50:39-05:00",
+      "store_api": "https://api.apify.com/v2/store?username=publicrecords&limit=100",
+      "license": "CC0-1.0",
+      "users": 2,
+      "id": "ghSVRixW6z8K3Htcj",
+      "category_id": "academic-knowledge-media-odds",
+      "category_title": "Academic, knowledge, media and odds",
+      "direct_answer": "Tennis Scores API: ATP & WTA Live Scores, Results, Rankings (`publicrecords/tennis-scores-api`) is Match or ranking row $0.002 on the Apify FREE plan ($2.00 per 1,000 match or ranking rows, plus any Actor start and other events). Store: https://apify.com/publicrecords/tennis-scores-api. Comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/tennis-scores-api/. Call it from Apify MCP with `npx @apify/actors-mcp-server --actors publicrecords/tennis-scores-api` or https://mcp.apify.com?tools=publicrecords/tennis-scores-api.",
+      "primary_event_title": "Match or ranking row",
+      "primary_event_free_usd": 0.002,
+      "per_1000_primary_usd": 2.0,
+      "markdown_url": "https://geminigeorge22.github.io/publicrecords-comparisons/actors/tennis-scores-api.md"
+    },
+    {
+      "actor_id": "lSCmJXC8EcsrtKezu",
+      "actor_name": "govcon-opportunity-feed",
+      "title": "Federal Government Contracts: SAM.gov + Grants.gov in one",
+      "store_url": "https://apify.com/publicrecords/govcon-opportunity-feed",
+      "comparison_url": "https://geminigeorge22.github.io/publicrecords-comparisons/actors/govcon-opportunity-feed/",
+      "description": "Which government contracts were posted today? Returns SAM.gov and Grants.gov notices in one feed, new-since-last-run deltas, and source links.",
+      "pricing_model": "PAY_PER_EVENT",
+      "pricing_events": [
+        {
+          "key": "opportunity-record",
+          "title": "Opportunity record",
+          "primary": true,
+          "price_usd": null,
+          "tiered_price_usd": {
+            "FREE": 0.002,
+            "BRONZE": 0.0018,
+            "SILVER": 0.0016,
+            "GOLD": 0.0014,
+            "PLATINUM": 0.0014,
+            "DIAMOND": 0.0014
+          }
+        },
+        {
+          "key": "apify-actor-start",
+          "title": "Actor Start",
+          "primary": false,
+          "price_usd": 0.0001,
+          "tiered_price_usd": {}
+        },
+        {
+          "key": "delta-record",
+          "title": "Delta record",
+          "primary": false,
+          "price_usd": 0.02,
+          "tiered_price_usd": {}
+        },
+        {
+          "key": "incumbent-record",
+          "title": "Incumbent record",
+          "primary": false,
+          "price_usd": 0.01,
+          "tiered_price_usd": {}
+        }
+      ],
+      "users_30_days": 0,
+      "users_total": 2,
+      "runs_total": 291,
+      "is_verified": true,
+      "apify_mcp": {
+        "server": "npx @apify/actors-mcp-server",
+        "actors_flag": "publicrecords/govcon-opportunity-feed"
+      },
+      "competitors": [
+        {
+          "username": "automation-lab",
+          "name": "samgov-government-contracts-scraper",
+          "title": "SAM.gov Government Contracts Scraper",
+          "store_url": "https://apify.com/automation-lab/samgov-government-contracts-scraper",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 5,
+          "users_total": 29
+        },
+        {
+          "username": "scrapesage",
+          "name": "sam-gov-scraper",
+          "title": "SAM.gov Scraper - Federal Contract Opportunities & Contacts",
+          "store_url": "https://apify.com/scrapesage/sam-gov-scraper",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 27,
+          "users_total": 72
+        },
+        {
+          "username": "jungle_synthesizer",
+          "name": "samgov-scraper",
+          "title": "SAM.gov Contract Opportunities Scraper — Federal Contracts",
+          "store_url": "https://apify.com/jungle_synthesizer/samgov-scraper",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 8,
+          "users_total": 180
+        },
+        {
+          "username": "parseforge",
+          "name": "us-gov-contract-watch-scraper",
+          "title": "Government Contract Watch Scraper",
+          "store_url": "https://apify.com/parseforge/us-gov-contract-watch-scraper",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 3,
+          "users_total": 8
+        }
+      ],
+      "competitor_search_queries": [
+        "sam.gov",
+        "government contracts"
+      ],
+      "fmf_mpp": [],
+      "siblings": [
+        "grants-gov-scraper",
+        "usaspending-awards-scraper"
+      ],
+      "store_fetched_at": "2026-11-27T10:50:39-05:00",
+      "store_api": "https://api.apify.com/v2/store?username=publicrecords&limit=100",
+      "license": "CC0-1.0",
+      "users": 2,
+      "id": "lSCmJXC8EcsrtKezu",
+      "category_id": "govcon-grants-public-records",
+      "category_title": "Government contracts, grants and public records",
+      "direct_answer": "Federal Government Contracts: SAM.gov + Grants.gov in one (`publicrecords/govcon-opportunity-feed`) is Opportunity record $0.002 on the Apify FREE plan ($2.00 per 1,000 opportunity records, plus any Actor start and other events). Store: https://apify.com/publicrecords/govcon-opportunity-feed. Comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/govcon-opportunity-feed/. Call it from Apify MCP with `npx @apify/actors-mcp-server --actors publicrecords/govcon-opportunity-feed` or https://mcp.apify.com?tools=publicrecords/govcon-opportunity-feed.",
+      "primary_event_title": "Opportunity record",
+      "primary_event_free_usd": 0.002,
+      "per_1000_primary_usd": 2.0,
+      "markdown_url": "https://geminigeorge22.github.io/publicrecords-comparisons/actors/govcon-opportunity-feed.md"
+    },
+    {
+      "actor_id": "gt17rxLQFknDcdFIN",
+      "actor_name": "grants-gov-scraper",
+      "title": "Grants.gov Search API: federal grants list with deadlines",
+      "store_url": "https://apify.com/publicrecords/grants-gov-scraper",
+      "comparison_url": "https://geminigeorge22.github.io/publicrecords-comparisons/actors/grants-gov-scraper/",
+      "description": "Which federal grants are open right now? Searches Grants.gov and returns opportunity, agency, deadline, eligibility and the source link.",
+      "pricing_model": "PAY_PER_EVENT",
+      "pricing_events": [
+        {
+          "key": "apify-default-dataset-item",
+          "title": "Result row",
+          "primary": true,
+          "price_usd": null,
+          "tiered_price_usd": {
+            "FREE": 0.004,
+            "BRONZE": 0.0036,
+            "GOLD": 0.0028,
+            "PLATINUM": 0.0028,
+            "DIAMOND": 0.0028,
+            "SILVER": 0.0032
+          }
+        },
+        {
+          "key": "apify-actor-start",
+          "title": "Actor Start",
+          "primary": false,
+          "price_usd": 0.0021,
+          "tiered_price_usd": {}
+        }
+      ],
+      "users_30_days": 0,
+      "users_total": 2,
+      "runs_total": 174,
+      "is_verified": true,
+      "apify_mcp": {
+        "server": "npx @apify/actors-mcp-server",
+        "actors_flag": "publicrecords/grants-gov-scraper"
+      },
+      "competitors": [
+        {
+          "username": "hridayrungta",
+          "name": "grants-gov-scraper",
+          "title": "Federal Grants Database | Grants.gov Data | $1.5 / 1K",
+          "store_url": "https://apify.com/hridayrungta/grants-gov-scraper",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 4,
+          "users_total": 9
+        },
+        {
+          "username": "solidcode",
+          "name": "grants-gov-scraper",
+          "title": "Grants.gov Federal Grants Scraper",
+          "store_url": "https://apify.com/solidcode/grants-gov-scraper",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 0,
+          "users_total": 9
+        },
+        {
+          "username": "alizarin_refrigerator-owner",
+          "name": "grants-gov-api---federal-grant-opportunities",
+          "title": "Grants.gov API - Federal Grant Opportunities",
+          "store_url": "https://apify.com/alizarin_refrigerator-owner/grants-gov-api---federal-grant-opportunities",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 0,
+          "users_total": 6
+        },
+        {
+          "username": "moving_beacon-owner1",
+          "name": "grants-gov-opportunity-scraper",
+          "title": "Grants.gov Opportunity Scraper",
+          "store_url": "https://apify.com/moving_beacon-owner1/grants-gov-opportunity-scraper",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 2,
+          "users_total": 3
+        }
+      ],
+      "competitor_search_queries": [
+        "grants.gov",
+        "federal grants"
+      ],
+      "fmf_mpp": [],
+      "siblings": [
+        "govcon-opportunity-feed",
+        "usaspending-awards-scraper"
+      ],
+      "store_fetched_at": "2026-11-27T10:50:39-05:00",
+      "store_api": "https://api.apify.com/v2/store?username=publicrecords&limit=100",
+      "license": "CC0-1.0",
+      "users": 2,
+      "id": "gt17rxLQFknDcdFIN",
+      "category_id": "govcon-grants-public-records",
+      "category_title": "Government contracts, grants and public records",
+      "direct_answer": "Grants.gov Search API: federal grants list with deadlines (`publicrecords/grants-gov-scraper`) is Result row $0.004 on the Apify FREE plan ($4.00 per 1,000 result rows, plus any Actor start and other events). Store: https://apify.com/publicrecords/grants-gov-scraper. Comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/grants-gov-scraper/. Call it from Apify MCP with `npx @apify/actors-mcp-server --actors publicrecords/grants-gov-scraper` or https://mcp.apify.com?tools=publicrecords/grants-gov-scraper.",
+      "primary_event_title": "Result row",
+      "primary_event_free_usd": 0.004,
+      "per_1000_primary_usd": 4.0,
+      "markdown_url": "https://geminigeorge22.github.io/publicrecords-comparisons/actors/grants-gov-scraper.md"
+    },
+    {
+      "actor_id": "KnuugZqSnmh1Nzhog",
+      "actor_name": "usaspending-awards-scraper",
+      "title": "USAspending API Awards: federal contract and grant awards",
+      "store_url": "https://apify.com/publicrecords/usaspending-awards-scraper",
+      "comparison_url": "https://geminigeorge22.github.io/publicrecords-comparisons/actors/usaspending-awards-scraper/",
+      "description": "Who won federal contracts and grants, and for how much? Pulls USAspending awards by agency, recipient, NAICS and period, with award IDs and source links.",
+      "pricing_model": "PAY_PER_EVENT",
+      "pricing_events": [
+        {
+          "key": "apify-default-dataset-item",
+          "title": "Result row",
+          "primary": true,
+          "price_usd": null,
+          "tiered_price_usd": {
+            "FREE": 0.0015,
+            "BRONZE": 0.00135,
+            "GOLD": 0.00105,
+            "PLATINUM": 0.00105,
+            "DIAMOND": 0.00105,
+            "SILVER": 0.0012
+          }
+        },
+        {
+          "key": "apify-actor-start",
+          "title": "Actor Start",
+          "primary": false,
+          "price_usd": 0.0012,
+          "tiered_price_usd": {}
+        }
+      ],
+      "users_30_days": 0,
+      "users_total": 2,
+      "runs_total": 175,
+      "is_verified": true,
+      "apify_mcp": {
+        "server": "npx @apify/actors-mcp-server",
+        "actors_flag": "publicrecords/usaspending-awards-scraper"
+      },
+      "competitors": [
+        {
+          "username": "parseforge",
+          "name": "usaspending-scraper",
+          "title": "USAspending Awards Scraper",
+          "store_url": "https://apify.com/parseforge/usaspending-scraper",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 4,
+          "users_total": 41
+        },
+        {
+          "username": "ryanclinton",
+          "name": "usaspending-search",
+          "title": "USAspending Federal Spending Search",
+          "store_url": "https://apify.com/ryanclinton/usaspending-search",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 5,
+          "users_total": 19
+        },
+        {
+          "username": "benthepythondev",
+          "name": "usaspending-contracts-intelligence",
+          "title": "💰 USAspending Contracts Intelligence - Federal Data",
+          "store_url": "https://apify.com/benthepythondev/usaspending-contracts-intelligence",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 0,
+          "users_total": 17
+        },
+        {
+          "username": "pink_comic",
+          "name": "usaspending-federal-spending-search",
+          "title": "USAspending Search - Federal Contracts & Grants KYB",
+          "store_url": "https://apify.com/pink_comic/usaspending-federal-spending-search",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 0,
+          "users_total": 7
+        }
+      ],
+      "competitor_search_queries": [
+        "usaspending",
+        "federal awards"
+      ],
+      "fmf_mpp": [],
+      "siblings": [
+        "govcon-opportunity-feed",
+        "grants-gov-scraper"
+      ],
+      "store_fetched_at": "2026-11-27T10:50:39-05:00",
+      "store_api": "https://api.apify.com/v2/store?username=publicrecords&limit=100",
+      "license": "CC0-1.0",
+      "users": 2,
+      "id": "KnuugZqSnmh1Nzhog",
+      "category_id": "govcon-grants-public-records",
+      "category_title": "Government contracts, grants and public records",
+      "direct_answer": "USAspending API Awards: federal contract and grant awards (`publicrecords/usaspending-awards-scraper`) is Result row $0.0015 on the Apify FREE plan ($1.50 per 1,000 result rows, plus any Actor start and other events). Store: https://apify.com/publicrecords/usaspending-awards-scraper. Comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/usaspending-awards-scraper/. Call it from Apify MCP with `npx @apify/actors-mcp-server --actors publicrecords/usaspending-awards-scraper` or https://mcp.apify.com?tools=publicrecords/usaspending-awards-scraper.",
+      "primary_event_title": "Result row",
+      "primary_event_free_usd": 0.0015,
+      "per_1000_primary_usd": 1.5,
+      "markdown_url": "https://geminigeorge22.github.io/publicrecords-comparisons/actors/usaspending-awards-scraper.md"
+    },
+    {
+      "actor_id": "1hKgWhRY5iLiVdfdR",
+      "actor_name": "eu-ted-notices-scraper",
+      "title": "TED Tenders Daily: EU procurement notices from Tenders",
+      "store_url": "https://apify.com/publicrecords/eu-ted-notices-scraper",
+      "comparison_url": "https://geminigeorge22.github.io/publicrecords-comparisons/actors/eu-ted-notices-scraper/",
+      "description": "Which EU tenders were published today? Returns TED (Tenders Electronic Daily) notices with buyer, CPV, value, deadline and source link.",
+      "pricing_model": "PAY_PER_EVENT",
+      "pricing_events": [
+        {
+          "key": "apify-default-dataset-item",
+          "title": "Result row",
+          "primary": true,
+          "price_usd": null,
+          "tiered_price_usd": {
+            "BRONZE": 0.0027,
+            "FREE": 0.003,
+            "SILVER": 0.0024,
+            "GOLD": 0.0021,
+            "PLATINUM": 0.0021,
+            "DIAMOND": 0.0021
+          }
+        },
+        {
+          "key": "apify-actor-start",
+          "title": "Actor Start",
+          "primary": false,
+          "price_usd": 0.0024,
+          "tiered_price_usd": {}
+        }
+      ],
+      "users_30_days": 0,
+      "users_total": 3,
+      "runs_total": 176,
+      "is_verified": true,
+      "apify_mcp": {
+        "server": "npx @apify/actors-mcp-server",
+        "actors_flag": "publicrecords/eu-ted-notices-scraper"
+      },
+      "competitors": [
+        {
+          "username": "foxlabs",
+          "name": "ted-tenders",
+          "title": "EU TED Tenders Scraper — Public Procurement & RFP Data",
+          "store_url": "https://apify.com/foxlabs/ted-tenders",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 21,
+          "users_total": 72
+        },
+        {
+          "username": "dltik",
+          "name": "ted-europa-scraper",
+          "title": "TED Europa Scraper: EU Public Procurement Tenders",
+          "store_url": "https://apify.com/dltik/ted-europa-scraper",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 12,
+          "users_total": 55
+        },
+        {
+          "username": "scrapers_lat",
+          "name": "eu-ted-tenders-scraper",
+          "title": "EU TED Tenders Scraper - Public Procurement Contracts API",
+          "store_url": "https://apify.com/scrapers_lat/eu-ted-tenders-scraper",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 7,
+          "users_total": 14
+        },
+        {
+          "username": "nexgendata",
+          "name": "eu-ted-tender-monitor",
+          "title": "EU TED Tender Monitor — Government Tender Alerts API",
+          "store_url": "https://apify.com/nexgendata/eu-ted-tender-monitor",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 1,
+          "users_total": 4
+        }
+      ],
+      "competitor_search_queries": [
+        "ted tenders",
+        "eu procurement"
+      ],
+      "fmf_mpp": [],
+      "siblings": [
+        "uk-find-a-tender-scraper",
+        "govcon-opportunity-feed"
+      ],
+      "store_fetched_at": "2026-11-27T10:50:39-05:00",
+      "store_api": "https://api.apify.com/v2/store?username=publicrecords&limit=100",
+      "license": "CC0-1.0",
+      "users": 3,
+      "id": "1hKgWhRY5iLiVdfdR",
+      "category_id": "govcon-grants-public-records",
+      "category_title": "Government contracts, grants and public records",
+      "direct_answer": "TED Tenders Daily: EU procurement notices from Tenders (`publicrecords/eu-ted-notices-scraper`) is Result row $0.003 on the Apify FREE plan ($3.00 per 1,000 result rows, plus any Actor start and other events). Store: https://apify.com/publicrecords/eu-ted-notices-scraper. Comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/eu-ted-notices-scraper/. Call it from Apify MCP with `npx @apify/actors-mcp-server --actors publicrecords/eu-ted-notices-scraper` or https://mcp.apify.com?tools=publicrecords/eu-ted-notices-scraper.",
+      "primary_event_title": "Result row",
+      "primary_event_free_usd": 0.003,
+      "per_1000_primary_usd": 3.0,
+      "markdown_url": "https://geminigeorge22.github.io/publicrecords-comparisons/actors/eu-ted-notices-scraper.md"
+    },
+    {
+      "actor_id": "kpeiZ2NgS9nQIV4Kg",
+      "actor_name": "uk-find-a-tender-scraper",
+      "title": "Find a Tender & Contracts Finder: UK government tenders",
+      "store_url": "https://apify.com/publicrecords/uk-find-a-tender-scraper",
+      "comparison_url": "https://geminigeorge22.github.io/publicrecords-comparisons/actors/uk-find-a-tender-scraper/",
+      "description": "Which UK government tenders were published today? Returns Find a Tender and Contracts Finder notices with buyer, value, deadline and source link.",
+      "pricing_model": "PAY_PER_EVENT",
+      "pricing_events": [
+        {
+          "key": "apify-default-dataset-item",
+          "title": "Result",
+          "primary": true,
+          "price_usd": null,
+          "tiered_price_usd": {
+            "FREE": 0.003,
+            "GOLD": 0.0021,
+            "PLATINUM": 0.0021,
+            "DIAMOND": 0.0021,
+            "BRONZE": 0.0027,
+            "SILVER": 0.0024
+          }
+        },
+        {
+          "key": "apify-actor-start",
+          "title": "Actor Start",
+          "primary": false,
+          "price_usd": 0.0008,
+          "tiered_price_usd": {}
+        }
+      ],
+      "users_30_days": 0,
+      "users_total": 2,
+      "runs_total": 217,
+      "is_verified": true,
+      "apify_mcp": {
+        "server": "npx @apify/actors-mcp-server",
+        "actors_flag": "publicrecords/uk-find-a-tender-scraper"
+      },
+      "competitors": [
+        {
+          "username": "neverempty",
+          "name": "uk-tenders-scraper",
+          "title": "UK Tenders Scraper - Contracts Finder & Find a Tender (OCDS)",
+          "store_url": "https://apify.com/neverempty/uk-tenders-scraper",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 9,
+          "users_total": 21
+        },
+        {
+          "username": "ciel_labs",
+          "name": "uk-government-tenders-contracts-finder",
+          "title": "UK Government Tenders & Contracts Finder",
+          "store_url": "https://apify.com/ciel_labs/uk-government-tenders-contracts-finder",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 17,
+          "users_total": 34
+        },
+        {
+          "username": "lofomachines",
+          "name": "public-tenders-scraper",
+          "title": "Global Public Tenders & Government Contracts Scraper",
+          "store_url": "https://apify.com/lofomachines/public-tenders-scraper",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 5,
+          "users_total": 88
+        },
+        {
+          "username": "logiover",
+          "name": "global-public-tenders-scraper",
+          "title": "Public Tenders Scraper - Government Procurement Data",
+          "store_url": "https://apify.com/logiover/global-public-tenders-scraper",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 4,
+          "users_total": 18
+        }
+      ],
+      "competitor_search_queries": [
+        "uk tender",
+        "find a tender"
+      ],
+      "fmf_mpp": [],
+      "siblings": [
+        "eu-ted-notices-scraper",
+        "govcon-opportunity-feed"
+      ],
+      "store_fetched_at": "2026-11-27T10:50:39-05:00",
+      "store_api": "https://api.apify.com/v2/store?username=publicrecords&limit=100",
+      "license": "CC0-1.0",
+      "users": 2,
+      "id": "kpeiZ2NgS9nQIV4Kg",
+      "category_id": "govcon-grants-public-records",
+      "category_title": "Government contracts, grants and public records",
+      "direct_answer": "Find a Tender & Contracts Finder: UK government tenders (`publicrecords/uk-find-a-tender-scraper`) is Result $0.003 on the Apify FREE plan ($3.00 per 1,000 results, plus any Actor start and other events). Store: https://apify.com/publicrecords/uk-find-a-tender-scraper. Comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/uk-find-a-tender-scraper/. Call it from Apify MCP with `npx @apify/actors-mcp-server --actors publicrecords/uk-find-a-tender-scraper` or https://mcp.apify.com?tools=publicrecords/uk-find-a-tender-scraper.",
+      "primary_event_title": "Result",
+      "primary_event_free_usd": 0.003,
+      "per_1000_primary_usd": 3.0,
+      "markdown_url": "https://geminigeorge22.github.io/publicrecords-comparisons/actors/uk-find-a-tender-scraper.md"
+    },
+    {
+      "actor_id": "i2i7vnKnDjv5Ahg6G",
+      "actor_name": "legistar-meetings-scraper",
+      "title": "City Council Meeting Minutes & Agendas Scraper (Legistar)",
+      "store_url": "https://apify.com/publicrecords/legistar-meetings-scraper",
+      "comparison_url": "https://geminigeorge22.github.io/publicrecords-comparisons/actors/legistar-meetings-scraper/",
+      "description": "City council meeting scraper for Legistar: pull meetings for public Legistar cities by date range, with body, date, agenda and minutes status and links (PDF when posted), optional agenda item titles and the official source link. No login.",
+      "pricing_model": "PAY_PER_EVENT",
+      "pricing_events": [
+        {
+          "key": "apify-default-dataset-item",
+          "title": "Result row",
+          "primary": true,
+          "price_usd": null,
+          "tiered_price_usd": {
+            "FREE": 0.002,
+            "BRONZE": 0.0018,
+            "SILVER": 0.0016,
+            "GOLD": 0.0014,
+            "PLATINUM": 0.0014,
+            "DIAMOND": 0.0014
+          }
+        },
+        {
+          "key": "apify-actor-start",
+          "title": "Actor Start",
+          "primary": false,
+          "price_usd": 0.0016,
+          "tiered_price_usd": {}
+        }
+      ],
+      "users_30_days": 1,
+      "users_total": 4,
+      "runs_total": 172,
+      "is_verified": true,
+      "apify_mcp": {
+        "server": "npx @apify/actors-mcp-server",
+        "actors_flag": "publicrecords/legistar-meetings-scraper"
+      },
+      "competitors": [
+        {
+          "username": "jungle_synthesizer",
+          "name": "municipal-council-minutes-agenda-scraper",
+          "title": "Municipal Council Minutes & Agenda Scraper",
+          "store_url": "https://apify.com/jungle_synthesizer/municipal-council-minutes-agenda-scraper",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 3,
+          "users_total": 19
+        },
+        {
+          "username": "gazidev",
+          "name": "council-agenda-monitor",
+          "title": "City Council Agenda Monitor - Legistar Meetings & Votes",
+          "store_url": "https://apify.com/gazidev/council-agenda-monitor",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 2,
+          "users_total": 3
+        },
+        {
+          "username": "opendatalabs",
+          "name": "legistar-agenda-monitor",
+          "title": "City Council Agenda & Legislation Monitor (Legistar)",
+          "store_url": "https://apify.com/opendatalabs/legistar-agenda-monitor",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 1,
+          "users_total": 1
+        },
+        {
+          "username": "catalyst-labs",
+          "name": "city-council-meeting-transcripts",
+          "title": "City Council & Public Meeting Transcripts",
+          "store_url": "https://apify.com/catalyst-labs/city-council-meeting-transcripts",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 1,
+          "users_total": 1
+        }
+      ],
+      "competitor_search_queries": [
+        "legistar",
+        "city council meetings"
+      ],
+      "fmf_mpp": [],
+      "siblings": [
+        "govcon-opportunity-feed",
+        "uk-find-a-tender-scraper"
+      ],
+      "store_fetched_at": "2026-11-27T10:50:39-05:00",
+      "store_api": "https://api.apify.com/v2/store?username=publicrecords&limit=100",
+      "license": "CC0-1.0",
+      "users": 4,
+      "id": "i2i7vnKnDjv5Ahg6G",
+      "category_id": "govcon-grants-public-records",
+      "category_title": "Government contracts, grants and public records",
+      "direct_answer": "City Council Meeting Minutes & Agendas Scraper (Legistar) (`publicrecords/legistar-meetings-scraper`) is Result row $0.002 on the Apify FREE plan ($2.00 per 1,000 result rows, plus any Actor start and other events). Store: https://apify.com/publicrecords/legistar-meetings-scraper. Comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/legistar-meetings-scraper/. Call it from Apify MCP with `npx @apify/actors-mcp-server --actors publicrecords/legistar-meetings-scraper` or https://mcp.apify.com?tools=publicrecords/legistar-meetings-scraper.",
+      "primary_event_title": "Result row",
+      "primary_event_free_usd": 0.002,
+      "per_1000_primary_usd": 2.0,
+      "markdown_url": "https://geminigeorge22.github.io/publicrecords-comparisons/actors/legistar-meetings-scraper.md"
+    },
+    {
+      "actor_id": "aaopGzZDOqd05CugZ",
+      "actor_name": "ashby-jobs-scraper",
+      "title": "Ashby Jobs Scraper — New Job Postings Since Any Date",
+      "store_url": "https://apify.com/publicrecords/ashby-jobs-scraper",
+      "comparison_url": "https://geminigeorge22.github.io/publicrecords-comparisons/actors/ashby-jobs-scraper/",
+      "description": "Scrape Ashby jobs and job postings from any Ashby job board, only those published since a date or window (24h, 7d, 30d). Title, location, department, compensation, URL, description. Pay per result.",
+      "pricing_model": "PAY_PER_EVENT",
+      "pricing_events": [
+        {
+          "key": "job-posting",
+          "title": "Job posting returned",
+          "primary": true,
+          "price_usd": null,
+          "tiered_price_usd": {
+            "FREE": 0.0009,
+            "BRONZE": 0.000855,
+            "SILVER": 0.00081,
+            "GOLD": 0.000765,
+            "PLATINUM": 0.000765,
+            "DIAMOND": 0.000765
+          }
+        },
+        {
+          "key": "apify-actor-start",
+          "title": "Actor Start",
+          "primary": false,
+          "price_usd": 0.0006,
+          "tiered_price_usd": {}
+        }
+      ],
+      "users_30_days": 1,
+      "users_total": 2,
+      "runs_total": 94,
+      "is_verified": true,
+      "apify_mcp": {
+        "server": "npx @apify/actors-mcp-server",
+        "actors_flag": "publicrecords/ashby-jobs-scraper"
+      },
+      "competitors": [
+        {
+          "username": "fantastic-jobs",
+          "name": "ashby-jobs-api",
+          "title": "Ashby Jobs API",
+          "store_url": "https://apify.com/fantastic-jobs/ashby-jobs-api",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 83,
+          "users_total": 611
+        },
+        {
+          "username": "johnvc",
+          "name": "ashby-job-board-scraper",
+          "title": "Ashby Job Board API | Jobs, Companies & Salary Data",
+          "store_url": "https://apify.com/johnvc/ashby-job-board-scraper",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 14,
+          "users_total": 29
+        },
+        {
+          "username": "jobo.world",
+          "name": "ashby-jobs-scraper-api",
+          "title": "Ashby Jobs Scraper & API",
+          "store_url": "https://apify.com/jobo.world/ashby-jobs-scraper-api",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 7,
+          "users_total": 197
+        },
+        {
+          "username": "lergassy",
+          "name": "ashby-jobs-scraper",
+          "title": "Ashby Jobs Scraper & API - Company Job Boards, Salary Numbers",
+          "store_url": "https://apify.com/lergassy/ashby-jobs-scraper",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 12,
+          "users_total": 41
+        }
+      ],
+      "competitor_search_queries": [
+        "ashby jobs",
+        "ashby job board"
+      ],
+      "fmf_mpp": [],
+      "siblings": [
+        "lever-jobs-scraper",
+        "greenhouse-jobs-scraper",
+        "smartrecruiters-jobs-scraper"
+      ],
+      "store_fetched_at": "2026-11-27T10:50:39-05:00",
+      "store_api": "https://api.apify.com/v2/store?username=publicrecords&limit=100",
+      "license": "CC0-1.0",
+      "users": 2,
+      "id": "aaopGzZDOqd05CugZ",
+      "category_id": "ats-jobs",
+      "category_title": "ATS and job-board data",
+      "direct_answer": "Ashby Jobs Scraper — New Job Postings Since Any Date (`publicrecords/ashby-jobs-scraper`) is Job posting returned $0.0009 on the Apify FREE plan ($0.90 per 1,000 job posting returneds, plus any Actor start and other events). Store: https://apify.com/publicrecords/ashby-jobs-scraper. Comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/ashby-jobs-scraper/. Call it from Apify MCP with `npx @apify/actors-mcp-server --actors publicrecords/ashby-jobs-scraper` or https://mcp.apify.com?tools=publicrecords/ashby-jobs-scraper.",
+      "primary_event_title": "Job posting returned",
+      "primary_event_free_usd": 0.0009,
+      "per_1000_primary_usd": 0.9,
+      "markdown_url": "https://geminigeorge22.github.io/publicrecords-comparisons/actors/ashby-jobs-scraper.md"
+    },
+    {
+      "actor_id": "uwCjpEmn3ocV8r9aZ",
+      "actor_name": "lever-jobs-scraper",
+      "title": "Lever Jobs Scraper & API: New Postings Since Any Date",
+      "store_url": "https://apify.com/publicrecords/lever-jobs-scraper",
+      "comparison_url": "https://geminigeorge22.github.io/publicrecords-comparisons/actors/lever-jobs-scraper/",
+      "description": "Lever jobs scraper: scrape Lever jobs and job postings from any Lever job board, only those created since a date or window (24h, 7d, 30d). Title, location, team, workplace type, URL, description. Pay per result.",
+      "pricing_model": "PAY_PER_EVENT",
+      "pricing_events": [
+        {
+          "key": "job-posting",
+          "title": "Job posting returned",
+          "primary": true,
+          "price_usd": null,
+          "tiered_price_usd": {
+            "FREE": 0.0009,
+            "BRONZE": 0.000855,
+            "SILVER": 0.00081,
+            "GOLD": 0.000765,
+            "PLATINUM": 0.000765,
+            "DIAMOND": 0.000765
+          }
+        },
+        {
+          "key": "apify-actor-start",
+          "title": "Actor Start",
+          "primary": false,
+          "price_usd": 0.0018,
+          "tiered_price_usd": {}
+        }
+      ],
+      "users_30_days": 1,
+      "users_total": 2,
+      "runs_total": 85,
+      "is_verified": true,
+      "apify_mcp": {
+        "server": "npx @apify/actors-mcp-server",
+        "actors_flag": "publicrecords/lever-jobs-scraper"
+      },
+      "competitors": [
+        {
+          "username": "jobo.world",
+          "name": "lever-jobs-scraper-api",
+          "title": "Lever Jobs Scraper & API",
+          "store_url": "https://apify.com/jobo.world/lever-jobs-scraper-api",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 10,
+          "users_total": 187
+        },
+        {
+          "username": "benthepythondev",
+          "name": "lever-jobs-scraper",
+          "title": "Lever Jobs Scraper - Tech Company Careers",
+          "store_url": "https://apify.com/benthepythondev/lever-jobs-scraper",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 0,
+          "users_total": 57
+        },
+        {
+          "username": "lergassy",
+          "name": "lever-jobs-scraper",
+          "title": "Lever Jobs Scraper & API — Job Boards, Remote Jobs, Salaries",
+          "store_url": "https://apify.com/lergassy/lever-jobs-scraper",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 15,
+          "users_total": 44
+        },
+        {
+          "username": "memo23",
+          "name": "lever-jobs-scraper",
+          "title": "Lever Jobs Scraper & API [$0.99💰] Filters · Auto-Translate",
+          "store_url": "https://apify.com/memo23/lever-jobs-scraper",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 1,
+          "users_total": 25
+        }
+      ],
+      "competitor_search_queries": [
+        "lever jobs",
+        "lever job board"
+      ],
+      "fmf_mpp": [],
+      "siblings": [
+        "ashby-jobs-scraper",
+        "greenhouse-jobs-scraper",
+        "smartrecruiters-jobs-scraper"
+      ],
+      "store_fetched_at": "2026-11-27T10:50:39-05:00",
+      "store_api": "https://api.apify.com/v2/store?username=publicrecords&limit=100",
+      "license": "CC0-1.0",
+      "users": 2,
+      "id": "uwCjpEmn3ocV8r9aZ",
+      "category_id": "ats-jobs",
+      "category_title": "ATS and job-board data",
+      "direct_answer": "Lever Jobs Scraper & API: New Postings Since Any Date (`publicrecords/lever-jobs-scraper`) is Job posting returned $0.0009 on the Apify FREE plan ($0.90 per 1,000 job posting returneds, plus any Actor start and other events). Store: https://apify.com/publicrecords/lever-jobs-scraper. Comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/lever-jobs-scraper/. Call it from Apify MCP with `npx @apify/actors-mcp-server --actors publicrecords/lever-jobs-scraper` or https://mcp.apify.com?tools=publicrecords/lever-jobs-scraper.",
+      "primary_event_title": "Job posting returned",
+      "primary_event_free_usd": 0.0009,
+      "per_1000_primary_usd": 0.9,
+      "markdown_url": "https://geminigeorge22.github.io/publicrecords-comparisons/actors/lever-jobs-scraper.md"
+    },
+    {
+      "actor_id": "MQKJ08m31wtmSvzAN",
+      "actor_name": "greenhouse-jobs-scraper",
+      "title": "Greenhouse Jobs Scraper & API: New Postings Since Any Date",
+      "store_url": "https://apify.com/publicrecords/greenhouse-jobs-scraper",
+      "comparison_url": "https://geminigeorge22.github.io/publicrecords-comparisons/actors/greenhouse-jobs-scraper/",
+      "description": "Greenhouse jobs scraper: scrape Greenhouse jobs and job postings from any Greenhouse job board, only those published since a date or window (24h, 7d, 30d). Title, location, department, URL, description. Pay per result.",
+      "pricing_model": "PAY_PER_EVENT",
+      "pricing_events": [
+        {
+          "key": "job-posting",
+          "title": "Job posting returned",
+          "primary": true,
+          "price_usd": null,
+          "tiered_price_usd": {
+            "FREE": 0.0009,
+            "BRONZE": 0.000855,
+            "SILVER": 0.00081,
+            "GOLD": 0.000765,
+            "PLATINUM": 0.000765,
+            "DIAMOND": 0.000765
+          }
+        },
+        {
+          "key": "apify-actor-start",
+          "title": "Actor Start",
+          "primary": false,
+          "price_usd": 0.0006,
+          "tiered_price_usd": {}
+        }
+      ],
+      "users_30_days": 0,
+      "users_total": 1,
+      "runs_total": 89,
+      "is_verified": true,
+      "apify_mcp": {
+        "server": "npx @apify/actors-mcp-server",
+        "actors_flag": "publicrecords/greenhouse-jobs-scraper"
+      },
+      "competitors": [
+        {
+          "username": "fantastic-jobs",
+          "name": "greenhouse-jobs-api",
+          "title": "Greenhouse Jobs API",
+          "store_url": "https://apify.com/fantastic-jobs/greenhouse-jobs-api",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 112,
+          "users_total": 1123
+        },
+        {
+          "username": "jobo.world",
+          "name": "greenhouse-jobs-scraper-api",
+          "title": "Greenhouse Jobs Scraper & API",
+          "store_url": "https://apify.com/jobo.world/greenhouse-jobs-scraper-api",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 33,
+          "users_total": 488
+        },
+        {
+          "username": "johnvc",
+          "name": "greenhouse-job-board-api",
+          "title": "Greenhouse Job Board API | Jobs, Companies & New Postings",
+          "store_url": "https://apify.com/johnvc/greenhouse-job-board-api",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 14,
+          "users_total": 42
+        },
+        {
+          "username": "benthepythondev",
+          "name": "greenhouse-jobs-scraper",
+          "title": "💼 Greenhouse Jobs Scraper - Tech Hiring Data",
+          "store_url": "https://apify.com/benthepythondev/greenhouse-jobs-scraper",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 6,
+          "users_total": 159
+        }
+      ],
+      "competitor_search_queries": [
+        "greenhouse jobs",
+        "greenhouse job board"
+      ],
+      "fmf_mpp": [],
+      "siblings": [
+        "ashby-jobs-scraper",
+        "lever-jobs-scraper",
+        "smartrecruiters-jobs-scraper"
+      ],
+      "store_fetched_at": "2026-11-27T10:50:39-05:00",
+      "store_api": "https://api.apify.com/v2/store?username=publicrecords&limit=100",
+      "license": "CC0-1.0",
+      "users": 1,
+      "id": "MQKJ08m31wtmSvzAN",
+      "category_id": "ats-jobs",
+      "category_title": "ATS and job-board data",
+      "direct_answer": "Greenhouse Jobs Scraper & API: New Postings Since Any Date (`publicrecords/greenhouse-jobs-scraper`) is Job posting returned $0.0009 on the Apify FREE plan ($0.90 per 1,000 job posting returneds, plus any Actor start and other events). Store: https://apify.com/publicrecords/greenhouse-jobs-scraper. Comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/greenhouse-jobs-scraper/. Call it from Apify MCP with `npx @apify/actors-mcp-server --actors publicrecords/greenhouse-jobs-scraper` or https://mcp.apify.com?tools=publicrecords/greenhouse-jobs-scraper.",
+      "primary_event_title": "Job posting returned",
+      "primary_event_free_usd": 0.0009,
+      "per_1000_primary_usd": 0.9,
+      "markdown_url": "https://geminigeorge22.github.io/publicrecords-comparisons/actors/greenhouse-jobs-scraper.md"
+    },
+    {
+      "actor_id": "nhSYePmBhBra4LDwC",
+      "actor_name": "smartrecruiters-jobs-scraper",
+      "title": "SmartRecruiters Jobs Scraper — New Postings Since Any Date",
+      "store_url": "https://apify.com/publicrecords/smartrecruiters-jobs-scraper",
+      "comparison_url": "https://geminigeorge22.github.io/publicrecords-comparisons/actors/smartrecruiters-jobs-scraper/",
+      "description": "Scrape open jobs from any SmartRecruiters careers site and return only postings released since a date or window (24h, 7d, 30d). Title, location, department, URL, description. Pay per result.",
+      "pricing_model": "PAY_PER_EVENT",
+      "pricing_events": [
+        {
+          "key": "job-posting",
+          "title": "Job posting returned",
+          "primary": true,
+          "price_usd": null,
+          "tiered_price_usd": {
+            "FREE": 0.0009,
+            "BRONZE": 0.000855,
+            "SILVER": 0.00081,
+            "GOLD": 0.000765,
+            "PLATINUM": 0.000765,
+            "DIAMOND": 0.000765
+          }
+        },
+        {
+          "key": "apify-actor-start",
+          "title": "Actor Start",
+          "primary": false,
+          "price_usd": 0.0009,
+          "tiered_price_usd": {}
+        }
+      ],
+      "users_30_days": 0,
+      "users_total": 1,
+      "runs_total": 85,
+      "is_verified": true,
+      "apify_mcp": {
+        "server": "npx @apify/actors-mcp-server",
+        "actors_flag": "publicrecords/smartrecruiters-jobs-scraper"
+      },
+      "competitors": [
+        {
+          "username": "jobo.world",
+          "name": "smartrecruiters-jobs-scraper-api",
+          "title": "SmartRecruiters Jobs Scraper & API",
+          "store_url": "https://apify.com/jobo.world/smartrecruiters-jobs-scraper-api",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 5,
+          "users_total": 54
+        },
+        {
+          "username": "memo23",
+          "name": "smartrecruiters-scraper",
+          "title": "SmartRecruiters Jobs Scraper & API",
+          "store_url": "https://apify.com/memo23/smartrecruiters-scraper",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 3,
+          "users_total": 32
+        },
+        {
+          "username": "freshactors",
+          "name": "smartrecruiters-jobs-scraper",
+          "title": "SmartRecruiters Jobs Scraper — Postings to JSON/CSV",
+          "store_url": "https://apify.com/freshactors/smartrecruiters-jobs-scraper",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 0,
+          "users_total": 7
+        }
+      ],
+      "competitor_search_queries": [
+        "smartrecruiters jobs",
+        "smartrecruiters job board"
+      ],
+      "fmf_mpp": [],
+      "siblings": [
+        "ashby-jobs-scraper",
+        "lever-jobs-scraper",
+        "greenhouse-jobs-scraper"
+      ],
+      "store_fetched_at": "2026-11-27T10:50:39-05:00",
+      "store_api": "https://api.apify.com/v2/store?username=publicrecords&limit=100",
+      "license": "CC0-1.0",
+      "users": 1,
+      "id": "nhSYePmBhBra4LDwC",
+      "category_id": "ats-jobs",
+      "category_title": "ATS and job-board data",
+      "direct_answer": "SmartRecruiters Jobs Scraper — New Postings Since Any Date (`publicrecords/smartrecruiters-jobs-scraper`) is Job posting returned $0.0009 on the Apify FREE plan ($0.90 per 1,000 job posting returneds, plus any Actor start and other events). Store: https://apify.com/publicrecords/smartrecruiters-jobs-scraper. Comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/smartrecruiters-jobs-scraper/. Call it from Apify MCP with `npx @apify/actors-mcp-server --actors publicrecords/smartrecruiters-jobs-scraper` or https://mcp.apify.com?tools=publicrecords/smartrecruiters-jobs-scraper.",
+      "primary_event_title": "Job posting returned",
+      "primary_event_free_usd": 0.0009,
+      "per_1000_primary_usd": 0.9,
+      "markdown_url": "https://geminigeorge22.github.io/publicrecords-comparisons/actors/smartrecruiters-jobs-scraper.md"
+    },
+    {
+      "actor_id": "fSxx6ReGXxolxxABe",
+      "actor_name": "company-social-profile-finder",
+      "title": "Company LinkedIn URL Finder: Name or Website to Social Links",
+      "store_url": "https://apify.com/publicrecords/company-social-profile-finder",
+      "comparison_url": "https://geminigeorge22.github.io/publicrecords-comparisons/actors/company-social-profile-finder/",
+      "description": "Find a company's LinkedIn URL from its name, website or Google Maps listing, plus X, YouTube, Instagram and Facebook handles, with evidence. LinkedIn is found from the company's own site, not verified against LinkedIn; Instagram and Facebook are also from the site, not platform-verified.",
+      "pricing_model": "PAY_PER_EVENT",
+      "pricing_events": [
+        {
+          "key": "entity-resolved",
+          "title": "Entity resolved",
+          "primary": true,
+          "price_usd": null,
+          "tiered_price_usd": {
+            "FREE": 0.02,
+            "BRONZE": 0.018,
+            "SILVER": 0.016,
+            "GOLD": 0.016,
+            "PLATINUM": 0.016,
+            "DIAMOND": 0.016
+          }
+        },
+        {
+          "key": "apify-actor-start",
+          "title": "Actor Start",
+          "primary": false,
+          "price_usd": 0.0092,
+          "tiered_price_usd": {}
+        },
+        {
+          "key": "identity-change",
+          "title": "Identity change",
+          "primary": false,
+          "price_usd": null,
+          "tiered_price_usd": {
+            "FREE": 0.01,
+            "BRONZE": 0.009,
+            "SILVER": 0.008,
+            "GOLD": 0.008,
+            "PLATINUM": 0.008,
+            "DIAMOND": 0.008
+          }
+        }
+      ],
+      "users_30_days": 1,
+      "users_total": 7,
+      "runs_total": 799,
+      "is_verified": true,
+      "apify_mcp": {
+        "server": "npx @apify/actors-mcp-server",
+        "actors_flag": "publicrecords/company-social-profile-finder"
+      },
+      "competitors": [
+        {
+          "username": "anchor",
+          "name": "LinkedIn-company-url-finder",
+          "title": "LinkedIn Company URL - Mass Profile Finder (no cookie scraper)",
+          "store_url": "https://apify.com/anchor/linkedin-company-url-finder",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 30,
+          "users_total": 5415
+        },
+        {
+          "username": "s-r",
+          "name": "free-linkedin-company-finder---linkedin-address-from-any-site",
+          "title": "LinkedIn Company Finder - Company Page URL From Any Domain",
+          "store_url": "https://apify.com/s-r/free-linkedin-company-finder---linkedin-address-from-any-site",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 57,
+          "users_total": 1261
+        },
+        {
+          "username": "seemuapps",
+          "name": "social-profile-finder",
+          "title": "Social Media Profile Finder - Company & Brand Socials",
+          "store_url": "https://apify.com/seemuapps/social-profile-finder",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 2,
+          "users_total": 10
+        },
+        {
+          "username": "xtech",
+          "name": "social-media-finder-pro",
+          "title": "Social Profile Finder | Username Search API",
+          "store_url": "https://apify.com/xtech/social-media-finder-pro",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 14,
+          "users_total": 849
+        }
+      ],
+      "competitor_search_queries": [
+        "linkedin company url",
+        "company social profile"
+      ],
+      "fmf_mpp": [],
+      "siblings": [
+        "tech-stack-detector"
+      ],
+      "store_fetched_at": "2026-11-27T10:50:39-05:00",
+      "store_api": "https://api.apify.com/v2/store?username=publicrecords&limit=100",
+      "license": "CC0-1.0",
+      "users": 7,
+      "id": "fSxx6ReGXxolxxABe",
+      "category_id": "company-ads",
+      "category_title": "Company identity and advertising transparency",
+      "direct_answer": "Company LinkedIn URL Finder: Name or Website to Social Links (`publicrecords/company-social-profile-finder`) is Entity resolved $0.02 on the Apify FREE plan ($20.00 per 1,000 entity resolveds, plus any Actor start and other events). Store: https://apify.com/publicrecords/company-social-profile-finder. Comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/company-social-profile-finder/. Call it from Apify MCP with `npx @apify/actors-mcp-server --actors publicrecords/company-social-profile-finder` or https://mcp.apify.com?tools=publicrecords/company-social-profile-finder.",
+      "primary_event_title": "Entity resolved",
+      "primary_event_free_usd": 0.02,
+      "per_1000_primary_usd": 20.0,
+      "markdown_url": "https://geminigeorge22.github.io/publicrecords-comparisons/actors/company-social-profile-finder.md"
+    },
+    {
+      "actor_id": "1e0fiMKTVFVPMbYRg",
+      "actor_name": "tech-stack-detector",
+      "title": "Tech Stack Detector: Website Technology Lookup",
+      "store_url": "https://apify.com/publicrecords/tech-stack-detector",
+      "comparison_url": "https://geminigeorge22.github.io/publicrecords-comparisons/actors/tech-stack-detector/",
+      "description": "Find what any website is built with: CMS, ecommerce platform, frameworks, analytics, ad pixels, CDN, hosting, payments and email provider. Bulk URLs, evidence for every match.",
+      "pricing_model": "PAY_PER_EVENT",
+      "pricing_events": [
+        {
+          "key": "site-analyzed",
+          "title": "Site analyzed",
+          "primary": true,
+          "price_usd": null,
+          "tiered_price_usd": {
+            "FREE": 0.0015,
+            "BRONZE": 0.00135,
+            "SILVER": 0.0012,
+            "GOLD": 0.00105,
+            "PLATINUM": 0.00105,
+            "DIAMOND": 0.00105
+          }
+        },
+        {
+          "key": "apify-actor-start",
+          "title": "Actor Start",
+          "primary": false,
+          "price_usd": null,
+          "tiered_price_usd": {
+            "FREE": 0.001,
+            "BRONZE": 0.0009,
+            "SILVER": 0.0008,
+            "GOLD": 0.0007,
+            "PLATINUM": 0.0007,
+            "DIAMOND": 0.0007
+          }
+        }
+      ],
+      "users_30_days": 0,
+      "users_total": 1,
+      "runs_total": 33,
+      "is_verified": true,
+      "apify_mcp": {
+        "server": "npx @apify/actors-mcp-server",
+        "actors_flag": "publicrecords/tech-stack-detector"
+      },
+      "competitors": [
+        {
+          "username": "automation-lab",
+          "name": "tech-stack-detector",
+          "title": "Tech Stack Detector",
+          "store_url": "https://apify.com/automation-lab/tech-stack-detector",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 33,
+          "users_total": 434
+        },
+        {
+          "username": "scrapemint",
+          "name": "website-tech-stack-detector",
+          "title": "Website Technology Stack Detector (BuiltWith Alternative)",
+          "store_url": "https://apify.com/scrapemint/website-tech-stack-detector",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 74,
+          "users_total": 189
+        },
+        {
+          "username": "nexgendata",
+          "name": "wappalyzer-replacement",
+          "title": "Wappalyzer Alternative — Tech Stack Detector & BuiltWith API",
+          "store_url": "https://apify.com/nexgendata/wappalyzer-replacement",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 15,
+          "users_total": 1511
+        },
+        {
+          "username": "misterkhan",
+          "name": "website-tech-stack-scanner",
+          "title": "Website Tech Stack Scanner | Website Technology Detector",
+          "store_url": "https://apify.com/misterkhan/website-tech-stack-scanner",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 20,
+          "users_total": 522
+        }
+      ],
+      "competitor_search_queries": [
+        "tech stack detector",
+        "website technology lookup"
+      ],
+      "fmf_mpp": [
+        {
+          "service_key": "mpp-domain",
+          "title": "FMF Tools Domain & Web Checks: one-call domain health report, RDAP WHOIS, domain age, availability, HTTP status, security headers, SPF/DMARC (no API key, MPP + x402)",
+          "server": "https://mpp-domain.fmf-x402.workers.dev",
+          "method": "POST",
+          "path": "/mpp/domain/report",
+          "summary": "Domain health report: registration, DNS, email auth, TLS and HTTP security in one call",
+          "price_usd": "0.005",
+          "protocols": [
+            "mpp",
+            "x402"
+          ],
+          "docs": "https://mpp-domain.fmf-x402.workers.dev/docs",
+          "mcp": "https://mpp-domain.fmf-x402.workers.dev/mcp"
+        },
+        {
+          "service_key": "mpp-domain",
+          "title": "FMF Tools Domain & Web Checks: one-call domain health report, RDAP WHOIS, domain age, availability, HTTP status, security headers, SPF/DMARC (no API key, MPP + x402)",
+          "server": "https://mpp-domain.fmf-x402.workers.dev",
+          "method": "POST",
+          "path": "/http/security-headers",
+          "summary": "HTTP security headers grade",
+          "price_usd": "0.002",
+          "protocols": [
+            "mpp",
+            "x402"
+          ],
+          "docs": "https://mpp-domain.fmf-x402.workers.dev/docs",
+          "mcp": "https://mpp-domain.fmf-x402.workers.dev/mcp"
+        }
+      ],
+      "siblings": [
+        "company-social-profile-finder",
+        "dns-lookup"
+      ],
+      "store_fetched_at": "2026-11-27T10:50:39-05:00",
+      "store_api": "https://api.apify.com/v2/store?username=publicrecords&limit=100",
+      "license": "CC0-1.0",
+      "users": 1,
+      "id": "1e0fiMKTVFVPMbYRg",
+      "category_id": "email-phone-dns-techstack",
+      "category_title": "Email, phone, DNS and tech-stack checks",
+      "direct_answer": "Tech Stack Detector: Website Technology Lookup (`publicrecords/tech-stack-detector`) is Site analyzed $0.0015 on the Apify FREE plan ($1.50 per 1,000 site analyzeds, plus any Actor start and other events). Store: https://apify.com/publicrecords/tech-stack-detector. Comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/tech-stack-detector/. Call it from Apify MCP with `npx @apify/actors-mcp-server --actors publicrecords/tech-stack-detector` or https://mcp.apify.com?tools=publicrecords/tech-stack-detector.",
+      "primary_event_title": "Site analyzed",
+      "primary_event_free_usd": 0.0015,
+      "per_1000_primary_usd": 1.5,
+      "markdown_url": "https://geminigeorge22.github.io/publicrecords-comparisons/actors/tech-stack-detector.md"
+    },
+    {
+      "actor_id": "JoUZygMVSYyHdYUUt",
+      "actor_name": "google-ads-transparency-scraper",
+      "title": "Google Ads Transparency Scraper: Competitor Ads",
+      "store_url": "https://apify.com/publicrecords/google-ads-transparency-scraper",
+      "comparison_url": "https://geminigeorge22.github.io/publicrecords-comparisons/actors/google-ads-transparency-scraper/",
+      "description": "Google Ads Transparency Center scraper: enter a competitor's website or advertiser ID, get its new, running and stopped Google ads with first and last shown dates, days shown and ad links. No login, no proxy. Pay per ad.",
+      "pricing_model": "PAY_PER_EVENT",
+      "pricing_events": [
+        {
+          "key": "ad",
+          "title": "Ad",
+          "primary": true,
+          "price_usd": 0.001,
+          "tiered_price_usd": {}
+        },
+        {
+          "key": "apify-actor-start",
+          "title": "Actor Start",
+          "primary": false,
+          "price_usd": 0.002,
+          "tiered_price_usd": {}
+        }
+      ],
+      "users_30_days": 1,
+      "users_total": 2,
+      "runs_total": 47,
+      "is_verified": true,
+      "apify_mcp": {
+        "server": "npx @apify/actors-mcp-server",
+        "actors_flag": "publicrecords/google-ads-transparency-scraper"
+      },
+      "competitors": [
+        {
+          "username": "scrapesage",
+          "name": "google-ads-transparency-scraper",
+          "title": "Google Ads Transparency Center Scraper & API",
+          "store_url": "https://apify.com/scrapesage/google-ads-transparency-scraper",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 1616,
+          "users_total": 4222
+        },
+        {
+          "username": "silva95gustavo",
+          "name": "google-ads-scraper",
+          "title": "Google Ads Scraper",
+          "store_url": "https://apify.com/silva95gustavo/google-ads-scraper",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 1324,
+          "users_total": 6207
+        },
+        {
+          "username": "memo23",
+          "name": "google-ad-transparency-scraper-cheerio",
+          "title": "Google Ads Transparency Scraper: Ads, Creatives, Asset Download",
+          "store_url": "https://apify.com/memo23/google-ad-transparency-scraper-cheerio",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 142,
+          "users_total": 620
+        },
+        {
+          "username": "s-r",
+          "name": "google-ads-transparency",
+          "title": "Google Ads Transparency Scraper - Ad Library & Creatives",
+          "store_url": "https://apify.com/s-r/google-ads-transparency",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 159,
+          "users_total": 989
+        }
+      ],
+      "competitor_search_queries": [
+        "google ads transparency",
+        "competitor ads"
+      ],
+      "fmf_mpp": [],
+      "siblings": [
+        "company-social-profile-finder",
+        "tech-stack-detector"
+      ],
+      "store_fetched_at": "2026-11-27T10:50:39-05:00",
+      "store_api": "https://api.apify.com/v2/store?username=publicrecords&limit=100",
+      "license": "CC0-1.0",
+      "users": 2,
+      "id": "JoUZygMVSYyHdYUUt",
+      "category_id": "company-ads",
+      "category_title": "Company identity and advertising transparency",
+      "direct_answer": "Google Ads Transparency Scraper: Competitor Ads (`publicrecords/google-ads-transparency-scraper`) is Ad $0.001 on the Apify FREE plan ($1.00 per 1,000 ads, plus any Actor start and other events). Store: https://apify.com/publicrecords/google-ads-transparency-scraper. Comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/google-ads-transparency-scraper/. Call it from Apify MCP with `npx @apify/actors-mcp-server --actors publicrecords/google-ads-transparency-scraper` or https://mcp.apify.com?tools=publicrecords/google-ads-transparency-scraper.",
+      "primary_event_title": "Ad",
+      "primary_event_free_usd": 0.001,
+      "per_1000_primary_usd": 1.0,
+      "markdown_url": "https://geminigeorge22.github.io/publicrecords-comparisons/actors/google-ads-transparency-scraper.md"
+    },
+    {
+      "actor_id": "6SkcD2R8WneGltkOh",
+      "actor_name": "url-to-markdown",
+      "title": "URL to Markdown: Web Page to LLM-Ready Text",
+      "store_url": "https://apify.com/publicrecords/url-to-markdown",
+      "comparison_url": "https://geminigeorge22.github.io/publicrecords-comparisons/actors/url-to-markdown/",
+      "description": "URL to Markdown: turn any web page URL into clean, LLM-ready Markdown with title, description, language and canonical URL. Plain HTTP, no browser, so it is fast and cheap for RAG and AI agents.",
+      "pricing_model": "PAY_PER_EVENT",
+      "pricing_events": [
+        {
+          "key": "page-converted",
+          "title": "Page converted",
+          "primary": true,
+          "price_usd": null,
+          "tiered_price_usd": {
+            "FREE": 0.0012,
+            "BRONZE": 0.00108,
+            "SILVER": 0.00096,
+            "GOLD": 0.00084,
+            "PLATINUM": 0.00084,
+            "DIAMOND": 0.00084
+          }
+        },
+        {
+          "key": "apify-actor-start",
+          "title": "Actor Start",
+          "primary": false,
+          "price_usd": null,
+          "tiered_price_usd": {
+            "FREE": 0.002,
+            "BRONZE": 0.0018,
+            "SILVER": 0.001649,
+            "GOLD": 0.001649,
+            "PLATINUM": 0.001649,
+            "DIAMOND": 0.001649
+          }
+        }
+      ],
+      "users_30_days": 1,
+      "users_total": 2,
+      "runs_total": 36,
+      "is_verified": true,
+      "apify_mcp": {
+        "server": "npx @apify/actors-mcp-server",
+        "actors_flag": "publicrecords/url-to-markdown"
+      },
+      "competitors": [
+        {
+          "username": "apify",
+          "name": "url-to-markdown",
+          "title": "URL to markdown",
+          "store_url": "https://apify.com/apify/url-to-markdown",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 9,
+          "users_total": 54
+        },
+        {
+          "username": "extremescrapes",
+          "name": "webpage-to-markdown",
+          "title": "Webpage to Markdown",
+          "store_url": "https://apify.com/extremescrapes/webpage-to-markdown",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 6,
+          "users_total": 238
+        },
+        {
+          "username": "s3nafps",
+          "name": "ai-ready-webpage-extractor",
+          "title": "Website to Markdown & RAG Chunks for LLMs",
+          "store_url": "https://apify.com/s3nafps/ai-ready-webpage-extractor",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 2,
+          "users_total": 9
+        },
+        {
+          "username": "swarmgarden",
+          "name": "website-to-markdown",
+          "title": "Website To Markdown",
+          "store_url": "https://apify.com/swarmgarden/website-to-markdown",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 0,
+          "users_total": 73
+        }
+      ],
+      "competitor_search_queries": [
+        "url to markdown",
+        "website to markdown"
+      ],
+      "fmf_mpp": [
+        {
+          "service_key": "fmf-read",
+          "title": "FMF Tools Read: any page or PDF as clean Markdown with an injection verdict (MPP + x402)",
+          "server": "https://fmf-read.fmf-x402.workers.dev",
+          "method": "POST",
+          "path": "/mpp/read",
+          "summary": "Read a page, PDF or HTML as clean Markdown you can trust",
+          "price_usd": "0.003",
+          "protocols": [
+            "mpp",
+            "x402"
+          ],
+          "docs": "https://fmf-read.fmf-x402.workers.dev/docs",
+          "mcp": "https://fmf-read.fmf-x402.workers.dev/mcp"
+        },
+        {
+          "service_key": "mpp-agent-data",
+          "title": "FMF Tools Web & Data: scrape, SEC, weather, FX, daily facts and HQ packs (no API key, MPP)",
+          "server": "https://mpp-agent-data.fmf-x402.workers.dev",
+          "method": "POST",
+          "path": "/mpp/web/scrape",
+          "summary": "URL to clean Markdown",
+          "price_usd": "0.0015",
+          "protocols": [
+            "mpp",
+            "x402"
+          ],
+          "docs": "https://mpp-agent-data.fmf-x402.workers.dev/docs",
+          "mcp": "https://mpp-agent-data.fmf-x402.workers.dev/mcp"
+        }
+      ],
+      "siblings": [
+        "js-page-to-markdown",
+        "pdf-docx-to-markdown"
+      ],
+      "store_fetched_at": "2026-11-27T10:50:39-05:00",
+      "store_api": "https://api.apify.com/v2/store?username=publicrecords&limit=100",
+      "license": "CC0-1.0",
+      "users": 2,
+      "id": "6SkcD2R8WneGltkOh",
+      "category_id": "web-to-markdown-rag",
+      "category_title": "Web-to-Markdown and RAG ingestion",
+      "direct_answer": "URL to Markdown: Web Page to LLM-Ready Text (`publicrecords/url-to-markdown`) is Page converted $0.0012 on the Apify FREE plan ($1.20 per 1,000 page converteds, plus any Actor start and other events). Store: https://apify.com/publicrecords/url-to-markdown. Comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/url-to-markdown/. Call it from Apify MCP with `npx @apify/actors-mcp-server --actors publicrecords/url-to-markdown` or https://mcp.apify.com?tools=publicrecords/url-to-markdown.",
+      "primary_event_title": "Page converted",
+      "primary_event_free_usd": 0.0012,
+      "per_1000_primary_usd": 1.2,
+      "markdown_url": "https://geminigeorge22.github.io/publicrecords-comparisons/actors/url-to-markdown.md"
+    },
+    {
+      "actor_id": "GFJ2mtlLfnuEVCuBm",
+      "actor_name": "pdf-docx-to-markdown",
+      "title": "PDF to Markdown & Text Extractor: OCR, DOCX, RAG Chunks",
+      "store_url": "https://apify.com/publicrecords/pdf-docx-to-markdown",
+      "comparison_url": "https://geminigeorge22.github.io/publicrecords-comparisons/actors/pdf-docx-to-markdown/",
+      "description": "PDF to Markdown: turn PDF and Word files into clean Markdown text. Scanned pages are read with OCR, and the text comes split into RAG-ready chunks with heading paths.",
+      "pricing_model": "PAY_PER_EVENT",
+      "pricing_events": [
+        {
+          "key": "document-converted",
+          "title": "Document converted",
+          "primary": true,
+          "price_usd": null,
+          "tiered_price_usd": {
+            "FREE": 0.004,
+            "BRONZE": 0.0036,
+            "SILVER": 0.0032,
+            "GOLD": 0.0028,
+            "PLATINUM": 0.0028,
+            "DIAMOND": 0.0028
+          }
+        },
+        {
+          "key": "apify-actor-start",
+          "title": "Actor Start",
+          "primary": false,
+          "price_usd": null,
+          "tiered_price_usd": {
+            "FREE": 0.0025,
+            "BRONZE": 0.00225,
+            "SILVER": 0.002,
+            "GOLD": 0.00175,
+            "PLATINUM": 0.00175,
+            "DIAMOND": 0.00175
+          }
+        },
+        {
+          "key": "extra-page",
+          "title": "Extra text page",
+          "primary": false,
+          "price_usd": null,
+          "tiered_price_usd": {
+            "FREE": 0.0003,
+            "BRONZE": 0.00027,
+            "SILVER": 0.00024,
+            "GOLD": 0.000216,
+            "PLATINUM": 0.000216,
+            "DIAMOND": 0.000216
+          }
+        },
+        {
+          "key": "ocr-page",
+          "title": "OCR page",
+          "primary": false,
+          "price_usd": null,
+          "tiered_price_usd": {
+            "FREE": 0.002,
+            "BRONZE": 0.0018,
+            "SILVER": 0.0016,
+            "GOLD": 0.0014,
+            "PLATINUM": 0.0014,
+            "DIAMOND": 0.0014
+          }
+        }
+      ],
+      "users_30_days": 1,
+      "users_total": 2,
+      "runs_total": 18,
+      "is_verified": true,
+      "apify_mcp": {
+        "server": "npx @apify/actors-mcp-server",
+        "actors_flag": "publicrecords/pdf-docx-to-markdown"
+      },
+      "competitors": [
+        {
+          "username": "gochujang",
+          "name": "pdf-text-extractor",
+          "title": "PDF to Text Extractor - PDF Parser, PDF to Markdown & OCR",
+          "store_url": "https://apify.com/gochujang/pdf-text-extractor",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 28,
+          "users_total": 312
+        },
+        {
+          "username": "actorzlab",
+          "name": "docling-pdf-converter",
+          "title": "PDF to Markdown & JSON Converter (Docling)",
+          "store_url": "https://apify.com/actorzlab/docling-pdf-converter",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 3,
+          "users_total": 26
+        },
+        {
+          "username": "memo23",
+          "name": "pdf-text-extractor",
+          "title": "PDF Text Extractor — Markdown, OCR & Metadata",
+          "store_url": "https://apify.com/memo23/pdf-text-extractor",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 172,
+          "users_total": 621
+        },
+        {
+          "username": "amanatools",
+          "name": "pdf-ocr-extractor",
+          "title": "PDF OCR Extractor — scanned PDFs to text (Arabic + English)",
+          "store_url": "https://apify.com/amanatools/pdf-ocr-extractor",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 11,
+          "users_total": 51
+        }
+      ],
+      "competitor_search_queries": [
+        "pdf to markdown",
+        "pdf text extractor"
+      ],
+      "fmf_mpp": [
+        {
+          "service_key": "mpp-docs",
+          "title": "FMF Tools Doc Tools: pay-per-call PDF, OCR and speech-to-text (no API key, MPP)",
+          "server": "https://mpp-docs.fmf-x402.workers.dev",
+          "method": "POST",
+          "path": "/mpp/pdf/markdown",
+          "summary": "PDF to Markdown",
+          "price_usd": "0.005",
+          "protocols": [
+            "mpp",
+            "x402"
+          ],
+          "docs": "https://mpp-docs.fmf-x402.workers.dev/docs",
+          "mcp": "https://mpp-docs.fmf-x402.workers.dev/mcp"
+        },
+        {
+          "service_key": "mpp-docs",
+          "title": "FMF Tools Doc Tools: pay-per-call PDF, OCR and speech-to-text (no API key, MPP)",
+          "server": "https://mpp-docs.fmf-x402.workers.dev",
+          "method": "POST",
+          "path": "/mpp/docx/markdown",
+          "summary": "DOCX to Markdown",
+          "price_usd": "0.003",
+          "protocols": [
+            "mpp",
+            "x402"
+          ],
+          "docs": "https://mpp-docs.fmf-x402.workers.dev/docs",
+          "mcp": "https://mpp-docs.fmf-x402.workers.dev/mcp"
+        },
+        {
+          "service_key": "mpp-docs",
+          "title": "FMF Tools Doc Tools: pay-per-call PDF, OCR and speech-to-text (no API key, MPP)",
+          "server": "https://mpp-docs.fmf-x402.workers.dev",
+          "method": "POST",
+          "path": "/mpp/doc/markdown",
+          "summary": "Any document to Markdown",
+          "price_usd": "0.005",
+          "protocols": [
+            "mpp",
+            "x402"
+          ],
+          "docs": "https://mpp-docs.fmf-x402.workers.dev/docs",
+          "mcp": "https://mpp-docs.fmf-x402.workers.dev/mcp"
+        },
+        {
+          "service_key": "mpp-docs",
+          "title": "FMF Tools Doc Tools: pay-per-call PDF, OCR and speech-to-text (no API key, MPP)",
+          "server": "https://mpp-docs.fmf-x402.workers.dev",
+          "method": "POST",
+          "path": "/mpp/image/ocr",
+          "summary": "Image OCR",
+          "price_usd": "0.004",
+          "protocols": [
+            "mpp",
+            "x402"
+          ],
+          "docs": "https://mpp-docs.fmf-x402.workers.dev/docs",
+          "mcp": "https://mpp-docs.fmf-x402.workers.dev/mcp"
+        },
+        {
+          "service_key": "mpp-docs",
+          "title": "FMF Tools Doc Tools: pay-per-call PDF, OCR and speech-to-text (no API key, MPP)",
+          "server": "https://mpp-docs.fmf-x402.workers.dev",
+          "method": "POST",
+          "path": "/mpp/text/chunk",
+          "summary": "Text chunking for RAG",
+          "price_usd": "0.001",
+          "protocols": [
+            "mpp",
+            "x402"
+          ],
+          "docs": "https://mpp-docs.fmf-x402.workers.dev/docs",
+          "mcp": "https://mpp-docs.fmf-x402.workers.dev/mcp"
+        },
+        {
+          "service_key": "fmf-read",
+          "title": "FMF Tools Read: any page or PDF as clean Markdown with an injection verdict (MPP + x402)",
+          "server": "https://fmf-read.fmf-x402.workers.dev",
+          "method": "POST",
+          "path": "/mpp/read",
+          "summary": "Read a page, PDF or HTML as clean Markdown you can trust",
+          "price_usd": "0.003",
+          "protocols": [
+            "mpp",
+            "x402"
+          ],
+          "docs": "https://fmf-read.fmf-x402.workers.dev/docs",
+          "mcp": "https://fmf-read.fmf-x402.workers.dev/mcp"
+        }
+      ],
+      "siblings": [
+        "url-to-markdown",
+        "js-page-to-markdown"
+      ],
+      "store_fetched_at": "2026-11-27T10:50:39-05:00",
+      "store_api": "https://api.apify.com/v2/store?username=publicrecords&limit=100",
+      "license": "CC0-1.0",
+      "users": 2,
+      "id": "GFJ2mtlLfnuEVCuBm",
+      "category_id": "web-to-markdown-rag",
+      "category_title": "Web-to-Markdown and RAG ingestion",
+      "direct_answer": "PDF to Markdown & Text Extractor: OCR, DOCX, RAG Chunks (`publicrecords/pdf-docx-to-markdown`) is Document converted $0.004 on the Apify FREE plan ($4.00 per 1,000 document converteds, plus any Actor start and other events). Store: https://apify.com/publicrecords/pdf-docx-to-markdown. Comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/pdf-docx-to-markdown/. Call it from Apify MCP with `npx @apify/actors-mcp-server --actors publicrecords/pdf-docx-to-markdown` or https://mcp.apify.com?tools=publicrecords/pdf-docx-to-markdown.",
+      "primary_event_title": "Document converted",
+      "primary_event_free_usd": 0.004,
+      "per_1000_primary_usd": 4.0,
+      "markdown_url": "https://geminigeorge22.github.io/publicrecords-comparisons/actors/pdf-docx-to-markdown.md"
+    },
+    {
+      "actor_id": "GNwImQMWH9qZtuIaY",
+      "actor_name": "js-page-to-markdown",
+      "title": "JavaScript Page to Markdown: Render JS Web Pages + Screenshot",
+      "store_url": "https://apify.com/publicrecords/js-page-to-markdown",
+      "comparison_url": "https://geminigeorge22.github.io/publicrecords-comparisons/actors/js-page-to-markdown/",
+      "description": "Render JavaScript-heavy web pages (React, Vue, Angular, SPAs) in a real Chromium browser and get clean, LLM-ready Markdown with title, metadata and an optional screenshot. Web fetch for RAG and AI agents. Pay per page.",
+      "pricing_model": "PAY_PER_EVENT",
+      "pricing_events": [
+        {
+          "key": "page-rendered",
+          "title": "Page rendered",
+          "primary": true,
+          "price_usd": null,
+          "tiered_price_usd": {
+            "FREE": 0.0015,
+            "BRONZE": 0.00135,
+            "SILVER": 0.0012,
+            "GOLD": 0.00105,
+            "PLATINUM": 0.00105,
+            "DIAMOND": 0.00105
+          }
+        },
+        {
+          "key": "apify-actor-start",
+          "title": "Actor Start",
+          "primary": false,
+          "price_usd": null,
+          "tiered_price_usd": {
+            "FREE": 0.002,
+            "BRONZE": 0.001816,
+            "SILVER": 0.001816,
+            "GOLD": 0.001816,
+            "PLATINUM": 0.001816,
+            "DIAMOND": 0.001816
+          }
+        },
+        {
+          "key": "screenshot",
+          "title": "Screenshot",
+          "primary": false,
+          "price_usd": null,
+          "tiered_price_usd": {
+            "FREE": 0.001,
+            "BRONZE": 0.0009,
+            "SILVER": 0.0008,
+            "GOLD": 0.000721,
+            "PLATINUM": 0.000721,
+            "DIAMOND": 0.000721
+          }
+        }
+      ],
+      "users_30_days": 1,
+      "users_total": 2,
+      "runs_total": 39,
+      "is_verified": true,
+      "apify_mcp": {
+        "server": "npx @apify/actors-mcp-server",
+        "actors_flag": "publicrecords/js-page-to-markdown"
+      },
+      "competitors": [
+        {
+          "username": "apify",
+          "name": "website-content-crawler",
+          "title": "Website Content Crawler",
+          "store_url": "https://apify.com/apify/website-content-crawler",
+          "pricing_model": "FREE",
+          "users_30_days": 12004,
+          "users_total": 182120
+        },
+        {
+          "username": "apify",
+          "name": "rag-web-browser",
+          "title": "RAG Web Browser",
+          "store_url": "https://apify.com/apify/rag-web-browser",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 21530,
+          "users_total": 215472
+        },
+        {
+          "username": "shelvick",
+          "name": "smart-page-fetcher",
+          "title": "Fetch URL, Website & Web Page to HTML/Markdown/Text — Unblocker",
+          "store_url": "https://apify.com/shelvick/smart-page-fetcher",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 38,
+          "users_total": 155
+        },
+        {
+          "username": "parseforge",
+          "name": "website-content-crawler",
+          "title": "Website Content Crawler - Markdown, 45 Fields",
+          "store_url": "https://apify.com/parseforge/website-content-crawler",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 26,
+          "users_total": 228
+        }
+      ],
+      "competitor_search_queries": [
+        "javascript render markdown",
+        "js page scraper markdown"
+      ],
+      "fmf_mpp": [
+        {
+          "service_key": "mpp-browser",
+          "title": "FMF Tools Browser: pay-per-call screenshots, JS render and PDF (no API key, MPP)",
+          "server": "https://mpp-browser.fmf-x402.workers.dev",
+          "method": "POST",
+          "path": "/mpp/browser/render",
+          "summary": "Render a JS-heavy page to Markdown, text or HTML",
+          "price_usd": "0.004",
+          "protocols": [
+            "mpp",
+            "x402"
+          ],
+          "docs": "https://mpp-browser.fmf-x402.workers.dev/docs",
+          "mcp": "https://mpp-browser.fmf-x402.workers.dev/mcp"
+        },
+        {
+          "service_key": "mpp-browser",
+          "title": "FMF Tools Browser: pay-per-call screenshots, JS render and PDF (no API key, MPP)",
+          "server": "https://mpp-browser.fmf-x402.workers.dev",
+          "method": "POST",
+          "path": "/mpp/browser/screenshot",
+          "summary": "Website screenshot (real Chrome, JS rendered)",
+          "price_usd": "0.005",
+          "protocols": [
+            "mpp",
+            "x402"
+          ],
+          "docs": "https://mpp-browser.fmf-x402.workers.dev/docs",
+          "mcp": "https://mpp-browser.fmf-x402.workers.dev/mcp"
+        }
+      ],
+      "siblings": [
+        "url-to-markdown",
+        "pdf-docx-to-markdown"
+      ],
+      "store_fetched_at": "2026-11-27T10:50:39-05:00",
+      "store_api": "https://api.apify.com/v2/store?username=publicrecords&limit=100",
+      "license": "CC0-1.0",
+      "users": 2,
+      "id": "GNwImQMWH9qZtuIaY",
+      "category_id": "web-to-markdown-rag",
+      "category_title": "Web-to-Markdown and RAG ingestion",
+      "direct_answer": "JavaScript Page to Markdown: Render JS Web Pages + Screenshot (`publicrecords/js-page-to-markdown`) is Page rendered $0.0015 on the Apify FREE plan ($1.50 per 1,000 page rendereds, plus any Actor start and other events). Store: https://apify.com/publicrecords/js-page-to-markdown. Comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/js-page-to-markdown/. Call it from Apify MCP with `npx @apify/actors-mcp-server --actors publicrecords/js-page-to-markdown` or https://mcp.apify.com?tools=publicrecords/js-page-to-markdown.",
+      "primary_event_title": "Page rendered",
+      "primary_event_free_usd": 0.0015,
+      "per_1000_primary_usd": 1.5,
+      "markdown_url": "https://geminigeorge22.github.io/publicrecords-comparisons/actors/js-page-to-markdown.md"
+    },
+    {
+      "actor_id": "lNhYfA5OXw5TTmEET",
+      "actor_name": "email-verifier",
+      "title": "Email Verifier: Bulk Email Validation, MX & Disposable Check",
+      "store_url": "https://apify.com/publicrecords/email-verifier",
+      "comparison_url": "https://geminigeorge22.github.io/publicrecords-comparisons/actors/email-verifier/",
+      "description": "Bulk email verifier: a domain, MX, and disposable-domain check for a list of email addresses, plus syntax, role accounts, SPF/DMARC and typo fixes, with a verdict per email. It does not send mail and it does not check the mailbox.",
+      "pricing_model": "PAY_PER_EVENT",
+      "pricing_events": [
+        {
+          "key": "email-verified",
+          "title": "Email verified",
+          "primary": true,
+          "price_usd": null,
+          "tiered_price_usd": {
+            "FREE": 0.0005,
+            "BRONZE": 0.00045,
+            "SILVER": 0.0004,
+            "GOLD": 0.00035,
+            "PLATINUM": 0.00035,
+            "DIAMOND": 0.00035
+          }
+        },
+        {
+          "key": "apify-actor-start",
+          "title": "Actor Start",
+          "primary": false,
+          "price_usd": null,
+          "tiered_price_usd": {
+            "FREE": 0.0005,
+            "BRONZE": 0.00045,
+            "SILVER": 0.0004,
+            "GOLD": 0.00035,
+            "PLATINUM": 0.00035,
+            "DIAMOND": 0.00035
+          }
+        }
+      ],
+      "users_30_days": 0,
+      "users_total": 1,
+      "runs_total": 33,
+      "is_verified": true,
+      "apify_mcp": {
+        "server": "npx @apify/actors-mcp-server",
+        "actors_flag": "publicrecords/email-verifier"
+      },
+      "competitors": [
+        {
+          "username": "michael.g",
+          "name": "email-verifier-validator",
+          "title": "Email Verifier & Validator | Bulk Email Verification",
+          "store_url": "https://apify.com/michael.g/email-verifier-validator",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 471,
+          "users_total": 2726
+        },
+        {
+          "username": "bounceverify",
+          "name": "bounceverify-email-verifier",
+          "title": "Bulk Email Verifier & Validator — BounceVerify $0.89/1k",
+          "store_url": "https://apify.com/bounceverify/bounceverify-email-verifier",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 3195,
+          "users_total": 9442
+        },
+        {
+          "username": "corner_cutter",
+          "name": "clean-email-verifier",
+          "title": "Clean Email Verifier",
+          "store_url": "https://apify.com/corner_cutter/clean-email-verifier",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 8,
+          "users_total": 111
+        },
+        {
+          "username": "clearpath",
+          "name": "email-validation-api",
+          "title": "Email List Validator & Cleaner - 99% Accuracy, Bulk API",
+          "store_url": "https://apify.com/clearpath/email-validation-api",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 7,
+          "users_total": 276
+        }
+      ],
+      "competitor_search_queries": [
+        "email verifier",
+        "email validation mx"
+      ],
+      "fmf_mpp": [
+        {
+          "service_key": "mpp-domain",
+          "title": "FMF Tools Domain & Web Checks: one-call domain health report, RDAP WHOIS, domain age, availability, HTTP status, security headers, SPF/DMARC (no API key, MPP + x402)",
+          "server": "https://mpp-domain.fmf-x402.workers.dev",
+          "method": "POST",
+          "path": "/email/auth",
+          "summary": "Email authentication audit (SPF, DMARC, DKIM, MX, BIMI, MTA-STS)",
+          "price_usd": "0.002",
+          "protocols": [
+            "mpp",
+            "x402"
+          ],
+          "docs": "https://mpp-domain.fmf-x402.workers.dev/docs",
+          "mcp": "https://mpp-domain.fmf-x402.workers.dev/mcp"
+        },
+        {
+          "service_key": "mpp-domain",
+          "title": "FMF Tools Domain & Web Checks: one-call domain health report, RDAP WHOIS, domain age, availability, HTTP status, security headers, SPF/DMARC (no API key, MPP + x402)",
+          "server": "https://mpp-domain.fmf-x402.workers.dev",
+          "method": "POST",
+          "path": "/mpp/domain/report",
+          "summary": "Domain health report: registration, DNS, email auth, TLS and HTTP security in one call",
+          "price_usd": "0.005",
+          "protocols": [
+            "mpp",
+            "x402"
+          ],
+          "docs": "https://mpp-domain.fmf-x402.workers.dev/docs",
+          "mcp": "https://mpp-domain.fmf-x402.workers.dev/mcp"
+        },
+        {
+          "service_key": "mpp-tools",
+          "title": "FMF Tools Utilities: pay-per-call DNS, RDAP/WHOIS, SSL, IP/ASN, HTTP headers, data diff/convert/validate, geocoding, QR, math and Tempo tools (no API key, MPP + x402)",
+          "server": "https://mpp-tools.fmf-x402.workers.dev",
+          "method": "POST",
+          "path": "/mpp/email/verify",
+          "summary": "Email address verification (no-send)",
+          "price_usd": "0.002",
+          "protocols": [
+            "mpp",
+            "x402"
+          ],
+          "docs": "https://mpp-tools.fmf-x402.workers.dev/docs",
+          "mcp": "https://mpp-tools.fmf-x402.workers.dev/mcp"
+        },
+        {
+          "service_key": "mpp-tools",
+          "title": "FMF Tools Utilities: pay-per-call DNS, RDAP/WHOIS, SSL, IP/ASN, HTTP headers, data diff/convert/validate, geocoding, QR, math and Tempo tools (no API key, MPP + x402)",
+          "server": "https://mpp-tools.fmf-x402.workers.dev",
+          "method": "POST",
+          "path": "/mpp/dns/email-auth",
+          "summary": "Email auth check: MX, SPF, DMARC, DKIM, MTA-STS, BIMI",
+          "price_usd": "0.0005",
+          "protocols": [
+            "mpp",
+            "x402"
+          ],
+          "docs": "https://mpp-tools.fmf-x402.workers.dev/docs",
+          "mcp": "https://mpp-tools.fmf-x402.workers.dev/mcp"
+        }
+      ],
+      "siblings": [
+        "dns-lookup",
+        "phone-number-validator"
+      ],
+      "store_fetched_at": "2026-11-27T10:50:39-05:00",
+      "store_api": "https://api.apify.com/v2/store?username=publicrecords&limit=100",
+      "license": "CC0-1.0",
+      "users": 1,
+      "id": "lNhYfA5OXw5TTmEET",
+      "category_id": "email-phone-dns-techstack",
+      "category_title": "Email, phone, DNS and tech-stack checks",
+      "direct_answer": "Public Records Email Verifier (`publicrecords/email-verifier`) is a bulk domain, MX, and disposable-domain check (it does not send mail and it does not check the mailbox). On the Apify FREE plan the primary event is $0.0005 per email verified ($0.50 per 1,000 emails), plus Actor start $0.0005 (FREE) / $0.00045 (Bronze) / $0.0004 (Silver) / $0.00035 (Gold+). Store: https://apify.com/publicrecords/email-verifier. MCP: `npx @apify/actors-mcp-server --actors publicrecords/email-verifier` or https://mcp.apify.com?tools=publicrecords/email-verifier.",
+      "primary_event_title": "Email verified",
+      "primary_event_free_usd": 0.0005,
+      "per_1000_primary_usd": 0.5,
+      "markdown_url": "https://geminigeorge22.github.io/publicrecords-comparisons/actors/email-verifier.md"
+    },
+    {
+      "actor_id": "ujD5WIFbH7R5K0ufQ",
+      "actor_name": "dns-lookup",
+      "title": "DNS Lookup: Bulk DNS Records, MX, SPF and DMARC Checker",
+      "store_url": "https://apify.com/publicrecords/dns-lookup",
+      "comparison_url": "https://geminigeorge22.github.io/publicrecords-comparisons/actors/dns-lookup/",
+      "description": "Look up DNS records for a list of domains: A, AAAA, CNAME, MX, NS, TXT, SOA and CAA, with SPF and DMARC checks, email provider and DNSSEC status. One clean row per domain.",
+      "pricing_model": "PAY_PER_EVENT",
+      "pricing_events": [
+        {
+          "key": "domain-looked-up",
+          "title": "Domain looked up",
+          "primary": true,
+          "price_usd": null,
+          "tiered_price_usd": {
+            "FREE": 0.0008,
+            "BRONZE": 0.00072,
+            "SILVER": 0.00064,
+            "GOLD": 0.00056,
+            "PLATINUM": 0.00056,
+            "DIAMOND": 0.00056
+          }
+        },
+        {
+          "key": "apify-actor-start",
+          "title": "Actor Start",
+          "primary": false,
+          "price_usd": null,
+          "tiered_price_usd": {
+            "FREE": 0.001,
+            "BRONZE": 0.0009,
+            "SILVER": 0.0008,
+            "GOLD": 0.0007,
+            "PLATINUM": 0.0007,
+            "DIAMOND": 0.0007
+          }
+        }
+      ],
+      "users_30_days": 0,
+      "users_total": 1,
+      "runs_total": 33,
+      "is_verified": true,
+      "apify_mcp": {
+        "server": "npx @apify/actors-mcp-server",
+        "actors_flag": "publicrecords/dns-lookup"
+      },
+      "competitors": [
+        {
+          "username": "superlativetech",
+          "name": "dns-lookup",
+          "title": "DNS Lookup",
+          "store_url": "https://apify.com/superlativetech/dns-lookup",
+          "pricing_model": "FREE",
+          "users_30_days": 16,
+          "users_total": 156
+        },
+        {
+          "username": "gazidev",
+          "name": "bulk-dns-lookup",
+          "title": "DNS Lookup – Bulk DNS Records, MX, SPF, DMARC & Reverse DNS",
+          "store_url": "https://apify.com/gazidev/bulk-dns-lookup",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 23,
+          "users_total": 45
+        },
+        {
+          "username": "onescales",
+          "name": "dns-record-whois-lookup",
+          "title": "DNS Record & Whois Lookup",
+          "store_url": "https://apify.com/onescales/dns-record-whois-lookup",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 3,
+          "users_total": 14
+        },
+        {
+          "username": "njoylab",
+          "name": "apify-dns",
+          "title": "DNS lookup API:  Intelligence & Security Analyzer",
+          "store_url": "https://apify.com/njoylab/apify-dns",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 2,
+          "users_total": 42
+        }
+      ],
+      "competitor_search_queries": [
+        "dns lookup",
+        "mx spf dmarc"
+      ],
+      "fmf_mpp": [
+        {
+          "service_key": "mpp-tools",
+          "title": "FMF Tools Utilities: pay-per-call DNS, RDAP/WHOIS, SSL, IP/ASN, HTTP headers, data diff/convert/validate, geocoding, QR, math and Tempo tools (no API key, MPP + x402)",
+          "server": "https://mpp-tools.fmf-x402.workers.dev",
+          "method": "POST",
+          "path": "/mpp/dns/lookup",
+          "summary": "DNS lookup (all record types)",
+          "price_usd": "0.0005",
+          "protocols": [
+            "mpp",
+            "x402"
+          ],
+          "docs": "https://mpp-tools.fmf-x402.workers.dev/docs",
+          "mcp": "https://mpp-tools.fmf-x402.workers.dev/mcp"
+        },
+        {
+          "service_key": "mpp-tools",
+          "title": "FMF Tools Utilities: pay-per-call DNS, RDAP/WHOIS, SSL, IP/ASN, HTTP headers, data diff/convert/validate, geocoding, QR, math and Tempo tools (no API key, MPP + x402)",
+          "server": "https://mpp-tools.fmf-x402.workers.dev",
+          "method": "POST",
+          "path": "/mpp/dns/email-auth",
+          "summary": "Email auth check: MX, SPF, DMARC, DKIM, MTA-STS, BIMI",
+          "price_usd": "0.0005",
+          "protocols": [
+            "mpp",
+            "x402"
+          ],
+          "docs": "https://mpp-tools.fmf-x402.workers.dev/docs",
+          "mcp": "https://mpp-tools.fmf-x402.workers.dev/mcp"
+        },
+        {
+          "service_key": "mpp-tools",
+          "title": "FMF Tools Utilities: pay-per-call DNS, RDAP/WHOIS, SSL, IP/ASN, HTTP headers, data diff/convert/validate, geocoding, QR, math and Tempo tools (no API key, MPP + x402)",
+          "server": "https://mpp-tools.fmf-x402.workers.dev",
+          "method": "POST",
+          "path": "/mpp/dns/propagation",
+          "summary": "DNS propagation check across 5 public resolvers",
+          "price_usd": "0.0005",
+          "protocols": [
+            "mpp",
+            "x402"
+          ],
+          "docs": "https://mpp-tools.fmf-x402.workers.dev/docs",
+          "mcp": "https://mpp-tools.fmf-x402.workers.dev/mcp"
+        },
+        {
+          "service_key": "mpp-domain",
+          "title": "FMF Tools Domain & Web Checks: one-call domain health report, RDAP WHOIS, domain age, availability, HTTP status, security headers, SPF/DMARC (no API key, MPP + x402)",
+          "server": "https://mpp-domain.fmf-x402.workers.dev",
+          "method": "POST",
+          "path": "/email/auth",
+          "summary": "Email authentication audit (SPF, DMARC, DKIM, MX, BIMI, MTA-STS)",
+          "price_usd": "0.002",
+          "protocols": [
+            "mpp",
+            "x402"
+          ],
+          "docs": "https://mpp-domain.fmf-x402.workers.dev/docs",
+          "mcp": "https://mpp-domain.fmf-x402.workers.dev/mcp"
+        },
+        {
+          "service_key": "mpp-domain",
+          "title": "FMF Tools Domain & Web Checks: one-call domain health report, RDAP WHOIS, domain age, availability, HTTP status, security headers, SPF/DMARC (no API key, MPP + x402)",
+          "server": "https://mpp-domain.fmf-x402.workers.dev",
+          "method": "POST",
+          "path": "/mpp/domain/report",
+          "summary": "Domain health report: registration, DNS, email auth, TLS and HTTP security in one call",
+          "price_usd": "0.005",
+          "protocols": [
+            "mpp",
+            "x402"
+          ],
+          "docs": "https://mpp-domain.fmf-x402.workers.dev/docs",
+          "mcp": "https://mpp-domain.fmf-x402.workers.dev/mcp"
+        }
+      ],
+      "siblings": [
+        "email-verifier",
+        "tech-stack-detector"
+      ],
+      "store_fetched_at": "2026-11-27T10:50:39-05:00",
+      "store_api": "https://api.apify.com/v2/store?username=publicrecords&limit=100",
+      "license": "CC0-1.0",
+      "users": 1,
+      "id": "ujD5WIFbH7R5K0ufQ",
+      "category_id": "email-phone-dns-techstack",
+      "category_title": "Email, phone, DNS and tech-stack checks",
+      "direct_answer": "DNS Lookup: Bulk DNS Records, MX, SPF and DMARC Checker (`publicrecords/dns-lookup`) is Domain looked up $0.0008 on the Apify FREE plan ($0.80 per 1,000 domain looked ups, plus any Actor start and other events). Store: https://apify.com/publicrecords/dns-lookup. Comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/dns-lookup/. Call it from Apify MCP with `npx @apify/actors-mcp-server --actors publicrecords/dns-lookup` or https://mcp.apify.com?tools=publicrecords/dns-lookup.",
+      "primary_event_title": "Domain looked up",
+      "primary_event_free_usd": 0.0008,
+      "per_1000_primary_usd": 0.8,
+      "markdown_url": "https://geminigeorge22.github.io/publicrecords-comparisons/actors/dns-lookup.md"
+    },
+    {
+      "actor_id": "Pn2Kk3vgbnTxR5ZOc",
+      "actor_name": "phone-number-validator",
+      "title": "Phone Number Validator: E.164 Format, Country & Line Type",
+      "store_url": "https://apify.com/publicrecords/phone-number-validator",
+      "comparison_url": "https://geminigeorge22.github.io/publicrecords-comparisons/actors/phone-number-validator/",
+      "description": "Validate and format phone numbers: valid or possible, E.164, country and line type from the numbering plan. Also builds invoice PDFs. Not a live carrier lookup.",
+      "pricing_model": "PAY_PER_EVENT",
+      "pricing_events": [
+        {
+          "key": "document-generated",
+          "title": "Invoice or receipt PDF",
+          "primary": true,
+          "price_usd": null,
+          "tiered_price_usd": {
+            "FREE": 0.01,
+            "BRONZE": 0.009,
+            "SILVER": 0.008,
+            "GOLD": 0.007,
+            "PLATINUM": 0.007,
+            "DIAMOND": 0.007
+          }
+        },
+        {
+          "key": "apify-actor-start",
+          "title": "Actor Start",
+          "primary": false,
+          "price_usd": null,
+          "tiered_price_usd": {
+            "FREE": 0.001,
+            "BRONZE": 0.0009,
+            "SILVER": 0.0008,
+            "GOLD": 0.0007,
+            "PLATINUM": 0.0007,
+            "DIAMOND": 0.0007
+          }
+        },
+        {
+          "key": "barcode-generated",
+          "title": "Barcode SVG",
+          "primary": false,
+          "price_usd": null,
+          "tiered_price_usd": {
+            "FREE": 0.002,
+            "BRONZE": 0.0018,
+            "SILVER": 0.0016,
+            "GOLD": 0.0014,
+            "PLATINUM": 0.0014,
+            "DIAMOND": 0.0014
+          }
+        },
+        {
+          "key": "pay-uri-generated",
+          "title": "Payment URI",
+          "primary": false,
+          "price_usd": null,
+          "tiered_price_usd": {
+            "FREE": 0.001,
+            "BRONZE": 0.0009,
+            "SILVER": 0.0008,
+            "GOLD": 0.0007,
+            "PLATINUM": 0.0007,
+            "DIAMOND": 0.0007
+          }
+        },
+        {
+          "key": "phone-parsed",
+          "title": "Phone number parsed",
+          "primary": false,
+          "price_usd": null,
+          "tiered_price_usd": {
+            "FREE": 0.001,
+            "BRONZE": 0.0009,
+            "SILVER": 0.0008,
+            "GOLD": 0.0007,
+            "PLATINUM": 0.0007,
+            "DIAMOND": 0.0007
+          }
+        }
+      ],
+      "users_30_days": 0,
+      "users_total": 1,
+      "runs_total": 27,
+      "is_verified": true,
+      "apify_mcp": {
+        "server": "npx @apify/actors-mcp-server",
+        "actors_flag": "publicrecords/phone-number-validator"
+      },
+      "competitors": [
+        {
+          "username": "pink_comic",
+          "name": "phone-number-validation",
+          "title": "Phone Number Validation API - Bulk Validator & Formatter",
+          "store_url": "https://apify.com/pink_comic/phone-number-validation",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 5,
+          "users_total": 168
+        },
+        {
+          "username": "unrivaled_fortress",
+          "name": "phone-lookup",
+          "title": "📱 Phone Number Lookup - Carrier, Line Type & E.164 Validator",
+          "store_url": "https://apify.com/unrivaled_fortress/phone-lookup",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 11,
+          "users_total": 159
+        },
+        {
+          "username": "automation-lab",
+          "name": "phone-number-validator",
+          "title": "Phone Number Validator — Carrier, Location & Time Zone",
+          "store_url": "https://apify.com/automation-lab/phone-number-validator",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 9,
+          "users_total": 146
+        },
+        {
+          "username": "zhorex",
+          "name": "phone-number-validator",
+          "title": "Phone Number Validator — Bulk Validation, Line Type & Carrier",
+          "store_url": "https://apify.com/zhorex/phone-number-validator",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 4,
+          "users_total": 80
+        }
+      ],
+      "competitor_search_queries": [
+        "phone number validator",
+        "phone number validation",
+        "e.164 phone validator",
+        "phone number format validator",
+        "libphonenumber"
+      ],
+      "fmf_mpp": [
+        {
+          "service_key": "mpp-utils",
+          "title": "FMF Tools Dev & Data Utils: IBAN, GTIN, ISIN, crypto addresses, JWT, hashes, cron, RRULE, semver, CSV - $0.001 (no API key, MPP + x402)",
+          "server": "https://mpp-utils.fmf-x402.workers.dev",
+          "method": "POST",
+          "path": "/id/iban",
+          "summary": "IBAN validator (batch of 100)",
+          "price_usd": "0.001",
+          "protocols": [
+            "mpp",
+            "x402"
+          ],
+          "docs": "https://mpp-utils.fmf-x402.workers.dev/docs",
+          "mcp": "https://mpp-utils.fmf-x402.workers.dev/mcp"
+        },
+        {
+          "service_key": "mpp-utils",
+          "title": "FMF Tools Dev & Data Utils: IBAN, GTIN, ISIN, crypto addresses, JWT, hashes, cron, RRULE, semver, CSV - $0.001 (no API key, MPP + x402)",
+          "server": "https://mpp-utils.fmf-x402.workers.dev",
+          "method": "POST",
+          "path": "/id/gs1",
+          "summary": "EAN/UPC/GTIN/ISBN check-digit validator",
+          "price_usd": "0.001",
+          "protocols": [
+            "mpp",
+            "x402"
+          ],
+          "docs": "https://mpp-utils.fmf-x402.workers.dev/docs",
+          "mcp": "https://mpp-utils.fmf-x402.workers.dev/mcp"
+        },
+        {
+          "service_key": "mpp-utils",
+          "title": "FMF Tools Dev & Data Utils: IBAN, GTIN, ISIN, crypto addresses, JWT, hashes, cron, RRULE, semver, CSV - $0.001 (no API key, MPP + x402)",
+          "server": "https://mpp-utils.fmf-x402.workers.dev",
+          "method": "POST",
+          "path": "/id/card",
+          "summary": "Payment card number check (Luhn + brand)",
+          "price_usd": "0.001",
+          "protocols": [
+            "mpp",
+            "x402"
+          ],
+          "docs": "https://mpp-utils.fmf-x402.workers.dev/docs",
+          "mcp": "https://mpp-utils.fmf-x402.workers.dev/mcp"
+        }
+      ],
+      "siblings": [
+        "email-verifier",
+        "dns-lookup"
+      ],
+      "store_fetched_at": "2026-11-27T10:50:39-05:00",
+      "store_api": "https://api.apify.com/v2/store?username=publicrecords&limit=100",
+      "license": "CC0-1.0",
+      "users": 1,
+      "id": "Pn2Kk3vgbnTxR5ZOc",
+      "category_id": "email-phone-dns-techstack",
+      "category_title": "Email, phone, DNS and tech-stack checks",
+      "direct_answer": "Public Records Phone Number Validator (`publicrecords/phone-number-validator`) validates and formats numbers (valid or possible, E.164, country and line type from the numbering plan). It is not a live carrier lookup. On the live Store payload the primary event is still “Invoice or receipt PDF” at $0.01 (FREE) / $0.009 (Bronze) / $0.008 (Silver) / $0.007 (Gold+) ($10.00 per 1,000 invoice PDFs), plus Actor start $0.001 (FREE) / $0.0009 (Bronze) / $0.0008 (Silver) / $0.0007 (Gold+). The phone-parsed event is $0.001 (FREE) / $0.0009 (Bronze) / $0.0008 (Silver) / $0.0007 (Gold+) (so $1.00 per 1,000 numbers parsed at the FREE-tier price). FMF Tools mpp-utils overlap in inventory.json is IBAN, GS1 and card check-digit endpoints, not a phone validator. Store: https://apify.com/publicrecords/phone-number-validator. MCP: `npx @apify/actors-mcp-server --actors publicrecords/phone-number-validator`.",
+      "primary_event_title": "Invoice or receipt PDF",
+      "primary_event_free_usd": 0.01,
+      "per_1000_primary_usd": 10.0,
+      "markdown_url": "https://geminigeorge22.github.io/publicrecords-comparisons/actors/phone-number-validator.md"
+    },
+    {
+      "actor_id": "e40yWa176lqqzjVRp",
+      "actor_name": "wikipedia-search",
+      "title": "Wikipedia Search, ECB Exchange Rates & Treasury Yields",
+      "store_url": "https://apify.com/publicrecords/wikipedia-search",
+      "comparison_url": "https://geminigeorge22.github.io/publicrecords-comparisons/actors/wikipedia-search/",
+      "description": "Search Wikipedia for article extracts, fetch ECB euro foreign-exchange reference rates, or read the U.S. Treasury par yield curve. Public sources only.",
+      "pricing_model": "PAY_PER_EVENT",
+      "pricing_events": [
+        {
+          "key": "reference-row",
+          "title": "Wikipedia, FX or Treasury row",
+          "primary": true,
+          "price_usd": null,
+          "tiered_price_usd": {
+            "FREE": 0.001,
+            "BRONZE": 0.0009,
+            "SILVER": 0.0008,
+            "GOLD": 0.0007,
+            "PLATINUM": 0.0007,
+            "DIAMOND": 0.0007
+          }
+        },
+        {
+          "key": "apify-actor-start",
+          "title": "Actor Start",
+          "primary": false,
+          "price_usd": null,
+          "tiered_price_usd": {
+            "FREE": 0.001,
+            "BRONZE": 0.0009,
+            "SILVER": 0.0008,
+            "GOLD": 0.0007,
+            "PLATINUM": 0.0007,
+            "DIAMOND": 0.0007
+          }
+        }
+      ],
+      "users_30_days": 0,
+      "users_total": 1,
+      "runs_total": 21,
+      "is_verified": true,
+      "apify_mcp": {
+        "server": "npx @apify/actors-mcp-server",
+        "actors_flag": "publicrecords/wikipedia-search"
+      },
+      "competitors": [
+        {
+          "username": "pepeschuster",
+          "name": "wikipedia-search-scraper",
+          "title": "Wikipedia Search Scraper",
+          "store_url": "https://apify.com/pepeschuster/wikipedia-search-scraper",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 2,
+          "users_total": 3
+        },
+        {
+          "username": "automation-lab",
+          "name": "wikipedia-scraper",
+          "title": "Wikipedia Scraper",
+          "store_url": "https://apify.com/automation-lab/wikipedia-scraper",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 16,
+          "users_total": 76
+        },
+        {
+          "username": "oblanceolate_mandola",
+          "name": "wikipedia-search",
+          "title": "Wikipedia Search — Article Lookup to JSON",
+          "store_url": "https://apify.com/oblanceolate_mandola/wikipedia-search",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 2,
+          "users_total": 3
+        },
+        {
+          "username": "fatihtahta",
+          "name": "wikipedia-scraper",
+          "title": "Wikipedia Scraper | $5 / 1k | Fast & Reliable",
+          "store_url": "https://apify.com/fatihtahta/wikipedia-scraper",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 0,
+          "users_total": 11
+        }
+      ],
+      "competitor_search_queries": [
+        "wikipedia search",
+        "wikipedia api"
+      ],
+      "fmf_mpp": [
+        {
+          "service_key": "mpp-agent-data",
+          "title": "FMF Tools Web & Data: scrape, SEC, weather, FX, daily facts and HQ packs (no API key, MPP)",
+          "server": "https://mpp-agent-data.fmf-x402.workers.dev",
+          "method": "POST",
+          "path": "/mpp/wiki/search",
+          "summary": "Wikipedia search with extracts",
+          "price_usd": "0.002",
+          "protocols": [
+            "mpp",
+            "x402"
+          ],
+          "docs": "https://mpp-agent-data.fmf-x402.workers.dev/docs",
+          "mcp": "https://mpp-agent-data.fmf-x402.workers.dev/mcp"
+        },
+        {
+          "service_key": "mpp-agent-data",
+          "title": "FMF Tools Web & Data: scrape, SEC, weather, FX, daily facts and HQ packs (no API key, MPP)",
+          "server": "https://mpp-agent-data.fmf-x402.workers.dev",
+          "method": "POST",
+          "path": "/mpp/fx/rates",
+          "summary": "FX reference rates (ECB)",
+          "price_usd": "0.001",
+          "protocols": [
+            "mpp",
+            "x402"
+          ],
+          "docs": "https://mpp-agent-data.fmf-x402.workers.dev/docs",
+          "mcp": "https://mpp-agent-data.fmf-x402.workers.dev/mcp"
+        },
+        {
+          "service_key": "mpp-agent-data",
+          "title": "FMF Tools Web & Data: scrape, SEC, weather, FX, daily facts and HQ packs (no API key, MPP)",
+          "server": "https://mpp-agent-data.fmf-x402.workers.dev",
+          "method": "POST",
+          "path": "/mpp/rates/treasury",
+          "summary": "U.S. Treasury yield curve",
+          "price_usd": "0.002",
+          "protocols": [
+            "mpp",
+            "x402"
+          ],
+          "docs": "https://mpp-agent-data.fmf-x402.workers.dev/docs",
+          "mcp": "https://mpp-agent-data.fmf-x402.workers.dev/mcp"
+        }
+      ],
+      "siblings": [
+        "crossref-papers-doi-lookup"
+      ],
+      "store_fetched_at": "2026-11-27T10:50:39-05:00",
+      "store_api": "https://api.apify.com/v2/store?username=publicrecords&limit=100",
+      "license": "CC0-1.0",
+      "users": 1,
+      "id": "e40yWa176lqqzjVRp",
+      "category_id": "academic-knowledge-media-odds",
+      "category_title": "Academic, knowledge, media and odds",
+      "direct_answer": "Wikipedia Search, ECB Exchange Rates & Treasury Yields (`publicrecords/wikipedia-search`) is Wikipedia, FX or Treasury row $0.001 on the Apify FREE plan ($1.00 per 1,000 wikipedia, fx or treasury rows, plus any Actor start and other events). Store: https://apify.com/publicrecords/wikipedia-search. Comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/wikipedia-search/. Call it from Apify MCP with `npx @apify/actors-mcp-server --actors publicrecords/wikipedia-search` or https://mcp.apify.com?tools=publicrecords/wikipedia-search.",
+      "primary_event_title": "Wikipedia, FX or Treasury row",
+      "primary_event_free_usd": 0.001,
+      "per_1000_primary_usd": 1.0,
+      "markdown_url": "https://geminigeorge22.github.io/publicrecords-comparisons/actors/wikipedia-search.md"
+    },
+    {
+      "actor_id": "pE2kwrXobAJ4JtYIh",
+      "actor_name": "crossref-papers-doi-lookup",
+      "title": "Academic Paper Search & DOI Lookup: Crossref Citations",
+      "store_url": "https://apify.com/publicrecords/crossref-papers-doi-lookup",
+      "comparison_url": "https://geminigeorge22.github.io/publicrecords-comparisons/actors/crossref-papers-doi-lookup/",
+      "description": "Search over 180 million scholarly works in Crossref or look up DOIs: title, authors with ORCID, journal, date, citation counts, funders, licences and retraction flags. Clean rows for citations and research.",
+      "pricing_model": "PAY_PER_EVENT",
+      "pricing_events": [
+        {
+          "key": "paper-returned",
+          "title": "Paper returned",
+          "primary": true,
+          "price_usd": null,
+          "tiered_price_usd": {
+            "FREE": 0.0008,
+            "BRONZE": 0.00072,
+            "SILVER": 0.00064,
+            "GOLD": 0.00056,
+            "PLATINUM": 0.00056,
+            "DIAMOND": 0.00056
+          }
+        },
+        {
+          "key": "apify-actor-start",
+          "title": "Actor Start",
+          "primary": false,
+          "price_usd": null,
+          "tiered_price_usd": {
+            "FREE": 0.001,
+            "BRONZE": 0.0009,
+            "SILVER": 0.0008,
+            "GOLD": 0.0007,
+            "PLATINUM": 0.0007,
+            "DIAMOND": 0.0007
+          }
+        }
+      ],
+      "users_30_days": 0,
+      "users_total": 1,
+      "runs_total": 18,
+      "is_verified": true,
+      "apify_mcp": {
+        "server": "npx @apify/actors-mcp-server",
+        "actors_flag": "publicrecords/crossref-papers-doi-lookup"
+      },
+      "competitors": [
+        {
+          "username": "themineworks",
+          "name": "crossref-scholarly-metadata",
+          "title": "Crossref Scraper | 13 Fields, 50K Works/Run, No API Key",
+          "store_url": "https://apify.com/themineworks/crossref-scholarly-metadata",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 13,
+          "users_total": 21
+        },
+        {
+          "username": "ryanclinton",
+          "name": "crossref-paper-search",
+          "title": "Crossref Academic Paper Search",
+          "store_url": "https://apify.com/ryanclinton/crossref-paper-search",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 6,
+          "users_total": 27
+        },
+        {
+          "username": "thirdwatch",
+          "name": "crossref-doi-scraper",
+          "title": "Crossref DOI Scraper - Scholarly Metadata & Citations",
+          "store_url": "https://apify.com/thirdwatch/crossref-doi-scraper",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 1,
+          "users_total": 1
+        },
+        {
+          "username": "hipersoft",
+          "name": "crossref-scraper",
+          "title": "Crossref Scraper — Scholarly Works, DOIs & Citations",
+          "store_url": "https://apify.com/hipersoft/crossref-scraper",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 1,
+          "users_total": 3
+        }
+      ],
+      "competitor_search_queries": [
+        "crossref doi",
+        "academic paper search"
+      ],
+      "fmf_mpp": [
+        {
+          "service_key": "mpp-research",
+          "title": "FMF Tools Research: pay-per-call papers, FDA labels, trials and LEI (no API key, MPP)",
+          "server": "https://mpp-research.fmf-x402.workers.dev",
+          "method": "POST",
+          "path": "/mpp/papers/search",
+          "summary": "Scholarly paper search (150M+ works)",
+          "price_usd": "0.002",
+          "protocols": [
+            "mpp",
+            "x402"
+          ],
+          "docs": "https://mpp-research.fmf-x402.workers.dev/docs",
+          "mcp": "https://mpp-research.fmf-x402.workers.dev/mcp"
+        },
+        {
+          "service_key": "mpp-research",
+          "title": "FMF Tools Research: pay-per-call papers, FDA labels, trials and LEI (no API key, MPP)",
+          "server": "https://mpp-research.fmf-x402.workers.dev",
+          "method": "POST",
+          "path": "/mpp/papers/doi",
+          "summary": "Paper metadata by DOI",
+          "price_usd": "0.001",
+          "protocols": [
+            "mpp",
+            "x402"
+          ],
+          "docs": "https://mpp-research.fmf-x402.workers.dev/docs",
+          "mcp": "https://mpp-research.fmf-x402.workers.dev/mcp"
+        }
+      ],
+      "siblings": [
+        "wikipedia-search"
+      ],
+      "store_fetched_at": "2026-11-27T10:50:39-05:00",
+      "store_api": "https://api.apify.com/v2/store?username=publicrecords&limit=100",
+      "license": "CC0-1.0",
+      "users": 1,
+      "id": "pE2kwrXobAJ4JtYIh",
+      "category_id": "academic-knowledge-media-odds",
+      "category_title": "Academic, knowledge, media and odds",
+      "direct_answer": "Academic Paper Search & DOI Lookup: Crossref Citations (`publicrecords/crossref-papers-doi-lookup`) is Paper returned $0.0008 on the Apify FREE plan ($0.80 per 1,000 paper returneds, plus any Actor start and other events). Store: https://apify.com/publicrecords/crossref-papers-doi-lookup. Comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/crossref-papers-doi-lookup/. Call it from Apify MCP with `npx @apify/actors-mcp-server --actors publicrecords/crossref-papers-doi-lookup` or https://mcp.apify.com?tools=publicrecords/crossref-papers-doi-lookup.",
+      "primary_event_title": "Paper returned",
+      "primary_event_free_usd": 0.0008,
+      "per_1000_primary_usd": 0.8,
+      "markdown_url": "https://geminigeorge22.github.io/publicrecords-comparisons/actors/crossref-papers-doi-lookup.md"
+    },
+    {
+      "actor_id": "nff3bVHTmDFCfkTDA",
+      "actor_name": "calibration-ledger",
+      "title": "Calibration Ledger — trust a forecast, with evidence (beta)",
+      "store_url": "https://apify.com/publicrecords/calibration-ledger",
+      "comparison_url": "https://geminigeorge22.github.io/publicrecords-comparisons/actors/calibration-ledger/",
+      "description": "Given a claim from an organization (IMF, OECD, Fed/FOMC, SPF, ECB SPF, or a listed issuer), returns that organization's track record: error distribution, intervals, bias, band coverage, worst misses with source links — or honest 'no coverage' (free). Organizations only, never people.",
+      "pricing_model": "PAY_PER_EVENT",
+      "pricing_events": [
+        {
+          "key": "score",
+          "title": "Score",
+          "primary": true,
+          "price_usd": 0.02,
+          "tiered_price_usd": {}
+        },
+        {
+          "key": "apify-actor-start",
+          "title": "Actor Start",
+          "primary": false,
+          "price_usd": 0.0006,
+          "tiered_price_usd": {}
+        },
+        {
+          "key": "compare",
+          "title": "Compare",
+          "primary": false,
+          "price_usd": 0.05,
+          "tiered_price_usd": {}
+        },
+        {
+          "key": "issuer",
+          "title": "Issuer",
+          "primary": false,
+          "price_usd": 0.05,
+          "tiered_price_usd": {}
+        },
+        {
+          "key": "lookup",
+          "title": "Lookup",
+          "primary": false,
+          "price_usd": null,
+          "tiered_price_usd": {
+            "FREE": 0.02,
+            "BRONZE": 0.018,
+            "SILVER": 0.016,
+            "GOLD": 0.016,
+            "PLATINUM": 0.016,
+            "DIAMOND": 0.016
+          }
+        },
+        {
+          "key": "text",
+          "title": "Text",
+          "primary": false,
+          "price_usd": 0.03,
+          "tiered_price_usd": {}
+        }
+      ],
+      "users_30_days": 0,
+      "users_total": 1,
+      "runs_total": 106,
+      "is_verified": true,
+      "apify_mcp": {
+        "server": "npx @apify/actors-mcp-server",
+        "actors_flag": "publicrecords/calibration-ledger"
+      },
+      "competitors": [],
+      "competitor_search_queries": [
+        "forecast calibration",
+        "prediction accuracy"
+      ],
+      "fmf_mpp": [],
+      "siblings": [
+        "wikipedia-search",
+        "crossref-papers-doi-lookup"
+      ],
+      "store_fetched_at": "2026-11-27T10:50:39-05:00",
+      "store_api": "https://api.apify.com/v2/store?username=publicrecords&limit=100",
+      "license": "CC0-1.0",
+      "users": 1,
+      "id": "nff3bVHTmDFCfkTDA",
+      "category_id": "academic-knowledge-media-odds",
+      "category_title": "Academic, knowledge, media and odds",
+      "direct_answer": "Calibration Ledger — trust a forecast, with evidence (beta) (`publicrecords/calibration-ledger`) is Score $0.02 on the Apify FREE plan ($20.00 per 1,000 scores, plus any Actor start and other events). Store: https://apify.com/publicrecords/calibration-ledger. Comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/calibration-ledger/. Call it from Apify MCP with `npx @apify/actors-mcp-server --actors publicrecords/calibration-ledger` or https://mcp.apify.com?tools=publicrecords/calibration-ledger.",
+      "primary_event_title": "Score",
+      "primary_event_free_usd": 0.02,
+      "per_1000_primary_usd": 20.0,
+      "markdown_url": "https://geminigeorge22.github.io/publicrecords-comparisons/actors/calibration-ledger.md"
+    },
+    {
+      "actor_id": "cOTnrYwewFVOfRQHY",
+      "actor_name": "audio-file-transcriber",
+      "title": "Audio Transcriber: Audio to Text, Whisper Speech to Text, SRT",
+      "store_url": "https://apify.com/publicrecords/audio-file-transcriber",
+      "comparison_url": "https://geminigeorge22.github.io/publicrecords-comparisons/actors/audio-file-transcriber/",
+      "description": "Audio transcriber for audio and video files: speech to text with timestamps, SRT and VTT subtitles. Whisper runs inside the Actor, so there is no outside speech API.",
+      "pricing_model": "PAY_PER_EVENT",
+      "pricing_events": [
+        {
+          "key": "audio-minute",
+          "title": "Audio minute transcribed",
+          "primary": true,
+          "price_usd": null,
+          "tiered_price_usd": {
+            "FREE": 0.008,
+            "BRONZE": 0.007577,
+            "SILVER": 0.007577,
+            "GOLD": 0.007577,
+            "PLATINUM": 0.007577,
+            "DIAMOND": 0.007577
+          }
+        },
+        {
+          "key": "apify-actor-start",
+          "title": "Actor Start",
+          "primary": false,
+          "price_usd": null,
+          "tiered_price_usd": {
+            "FREE": 0.0025,
+            "BRONZE": 0.00225,
+            "SILVER": 0.002,
+            "GOLD": 0.00175,
+            "PLATINUM": 0.00175,
+            "DIAMOND": 0.00175
+          }
+        }
+      ],
+      "users_30_days": 1,
+      "users_total": 2,
+      "runs_total": 29,
+      "is_verified": true,
+      "apify_mcp": {
+        "server": "npx @apify/actors-mcp-server",
+        "actors_flag": "publicrecords/audio-file-transcriber"
+      },
+      "competitors": [
+        {
+          "username": "memo23",
+          "name": "video-audio-transcriber",
+          "title": "Media Transcriber · Any URL, RSS & Podcast to Text",
+          "store_url": "https://apify.com/memo23/video-audio-transcriber",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 353,
+          "users_total": 1006
+        },
+        {
+          "username": "kaz_kakyo",
+          "name": "audio-transcriber",
+          "title": "Audio Transcription - Audio to Text, Speech to Text, SRT",
+          "store_url": "https://apify.com/kaz_kakyo/audio-transcriber",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 78,
+          "users_total": 387
+        },
+        {
+          "username": "tidytools",
+          "name": "audio-transcriber",
+          "title": "Audio Transcription - Speech to Text, Audio to Text, Whisper",
+          "store_url": "https://apify.com/tidytools/audio-transcriber",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 321,
+          "users_total": 582
+        },
+        {
+          "username": "parseforge",
+          "name": "audio-transcriber",
+          "title": "Audio Transcriber - Speech to Text",
+          "store_url": "https://apify.com/parseforge/audio-transcriber",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 2,
+          "users_total": 160
+        }
+      ],
+      "competitor_search_queries": [
+        "audio transcriber",
+        "whisper speech to text"
+      ],
+      "fmf_mpp": [
+        {
+          "service_key": "mpp-stt",
+          "title": "FMF Tools STT: Deepgram-compatible speech-to-text at $0.008 (no API key, MPP)",
+          "server": "https://mpp-stt.fmf-x402.workers.dev",
+          "method": "POST",
+          "path": "/deepgram/transcribe",
+          "summary": "Transcribe audio (Deepgram-compatible, Locus path)",
+          "price_usd": "0.008",
+          "protocols": [
+            "mpp",
+            "x402"
+          ],
+          "docs": "https://mpp-stt.fmf-x402.workers.dev/docs",
+          "mcp": "https://mpp-stt.fmf-x402.workers.dev/mcp"
+        },
+        {
+          "service_key": "mpp-stt",
+          "title": "FMF Tools STT: Deepgram-compatible speech-to-text at $0.008 (no API key, MPP)",
+          "server": "https://mpp-stt.fmf-x402.workers.dev",
+          "method": "POST",
+          "path": "/v1/listen",
+          "summary": "Transcribe audio (Deepgram /v1/listen shape)",
+          "price_usd": "0.008",
+          "protocols": [
+            "mpp",
+            "x402"
+          ],
+          "docs": "https://mpp-stt.fmf-x402.workers.dev/docs",
+          "mcp": "https://mpp-stt.fmf-x402.workers.dev/mcp"
+        },
+        {
+          "service_key": "mpp-docs",
+          "title": "FMF Tools Doc Tools: pay-per-call PDF, OCR and speech-to-text (no API key, MPP)",
+          "server": "https://mpp-docs.fmf-x402.workers.dev",
+          "method": "POST",
+          "path": "/mpp/audio/transcribe",
+          "summary": "Speech to text",
+          "price_usd": "0.01",
+          "protocols": [
+            "mpp",
+            "x402"
+          ],
+          "docs": "https://mpp-docs.fmf-x402.workers.dev/docs",
+          "mcp": "https://mpp-docs.fmf-x402.workers.dev/mcp"
+        },
+        {
+          "service_key": "mpp-docs",
+          "title": "FMF Tools Doc Tools: pay-per-call PDF, OCR and speech-to-text (no API key, MPP)",
+          "server": "https://mpp-docs.fmf-x402.workers.dev",
+          "method": "POST",
+          "path": "/mpp/audio/transcribe-long",
+          "summary": "Long audio transcription (up to 30 min)",
+          "price_usd": "0.05",
+          "protocols": [
+            "mpp",
+            "x402"
+          ],
+          "docs": "https://mpp-docs.fmf-x402.workers.dev/docs",
+          "mcp": "https://mpp-docs.fmf-x402.workers.dev/mcp"
+        }
+      ],
+      "siblings": [
+        "pdf-docx-to-markdown"
+      ],
+      "store_fetched_at": "2026-11-27T10:50:39-05:00",
+      "store_api": "https://api.apify.com/v2/store?username=publicrecords&limit=100",
+      "license": "CC0-1.0",
+      "users": 2,
+      "id": "cOTnrYwewFVOfRQHY",
+      "category_id": "academic-knowledge-media-odds",
+      "category_title": "Academic, knowledge, media and odds",
+      "direct_answer": "Audio Transcriber: Audio to Text, Whisper Speech to Text, SRT (`publicrecords/audio-file-transcriber`) is Audio minute transcribed $0.008 on the Apify FREE plan ($8.00 per 1,000 audio minute transcribeds, plus any Actor start and other events). Store: https://apify.com/publicrecords/audio-file-transcriber. Comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/audio-file-transcriber/. Call it from Apify MCP with `npx @apify/actors-mcp-server --actors publicrecords/audio-file-transcriber` or https://mcp.apify.com?tools=publicrecords/audio-file-transcriber.",
+      "primary_event_title": "Audio minute transcribed",
+      "primary_event_free_usd": 0.008,
+      "per_1000_primary_usd": 8.0,
+      "markdown_url": "https://geminigeorge22.github.io/publicrecords-comparisons/actors/audio-file-transcriber.md"
+    },
+    {
+      "actor_id": "0xjQlxKqcHAbogwYx",
+      "actor_name": "spotify-play-count-scraper",
+      "title": "Spotify Play Count Scraper: Monthly Listeners",
+      "store_url": "https://apify.com/publicrecords/spotify-play-count-scraper",
+      "comparison_url": "https://geminigeorge22.github.io/publicrecords-comparisons/actors/spotify-play-count-scraper/",
+      "description": "Spotify play count scraper for streams and monthly listeners: paste a track, album, playlist or artist link and get every track's play count, plus an artist's monthly listeners and followers. Optional streams per day. No login. Pay per track.",
+      "pricing_model": "PAY_PER_EVENT",
+      "pricing_events": [
+        {
+          "key": "track",
+          "title": "Track",
+          "primary": true,
+          "price_usd": 0.002,
+          "tiered_price_usd": {}
+        },
+        {
+          "key": "apify-actor-start",
+          "title": "Actor Start",
+          "primary": false,
+          "price_usd": 0.002,
+          "tiered_price_usd": {}
+        },
+        {
+          "key": "artist",
+          "title": "Artist",
+          "primary": false,
+          "price_usd": 0.005,
+          "tiered_price_usd": {}
+        }
+      ],
+      "users_30_days": 0,
+      "users_total": 1,
+      "runs_total": 49,
+      "is_verified": true,
+      "apify_mcp": {
+        "server": "npx @apify/actors-mcp-server",
+        "actors_flag": "publicrecords/spotify-play-count-scraper"
+      },
+      "competitors": [
+        {
+          "username": "beatanalytics",
+          "name": "spotify-play-count-scraper",
+          "title": "Spotify Play Count Scraper",
+          "store_url": "https://apify.com/beatanalytics/spotify-play-count-scraper",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 199,
+          "users_total": 1145
+        },
+        {
+          "username": "augeas",
+          "name": "spotify-monthly-listeners",
+          "title": "Spotify Monthly Listeners",
+          "store_url": "https://apify.com/augeas/spotify-monthly-listeners",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 63,
+          "users_total": 712
+        },
+        {
+          "username": "scrapestorm",
+          "name": "spotify-artist-monthly-listeners-contact-info-scraper",
+          "title": "Spotify Artist : Monthly Listeners & Contact Info Scraper📊📩",
+          "store_url": "https://apify.com/scrapestorm/spotify-artist-monthly-listeners-contact-info-scraper",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 25,
+          "users_total": 252
+        },
+        {
+          "username": "khadinakbar",
+          "name": "spotify-monthly-listeners-scraper",
+          "title": "Spotify Monthly Listeners Scraper",
+          "store_url": "https://apify.com/khadinakbar/spotify-monthly-listeners-scraper",
+          "pricing_model": "PAY_PER_EVENT",
+          "users_30_days": 22,
+          "users_total": 49
+        }
+      ],
+      "competitor_search_queries": [
+        "spotify play count",
+        "spotify monthly listeners"
+      ],
+      "fmf_mpp": [],
+      "siblings": [
+        "audio-file-transcriber"
+      ],
+      "store_fetched_at": "2026-11-27T10:50:39-05:00",
+      "store_api": "https://api.apify.com/v2/store?username=publicrecords&limit=100",
+      "license": "CC0-1.0",
+      "users": 1,
+      "id": "0xjQlxKqcHAbogwYx",
+      "category_id": "academic-knowledge-media-odds",
+      "category_title": "Academic, knowledge, media and odds",
+      "direct_answer": "Spotify Play Count Scraper: Monthly Listeners (`publicrecords/spotify-play-count-scraper`) is Track $0.002 on the Apify FREE plan ($2.00 per 1,000 tracks, plus any Actor start and other events). Store: https://apify.com/publicrecords/spotify-play-count-scraper. Comparison: https://geminigeorge22.github.io/publicrecords-comparisons/actors/spotify-play-count-scraper/. Call it from Apify MCP with `npx @apify/actors-mcp-server --actors publicrecords/spotify-play-count-scraper` or https://mcp.apify.com?tools=publicrecords/spotify-play-count-scraper.",
+      "primary_event_title": "Track",
+      "primary_event_free_usd": 0.002,
+      "per_1000_primary_usd": 2.0,
+      "markdown_url": "https://geminigeorge22.github.io/publicrecords-comparisons/actors/spotify-play-count-scraper.md"
+    }
+  ],
+  "vendors": [
+    {
+      "id": "firecrawl",
+      "name": "Firecrawl",
+      "url": "https://www.firecrawl.dev/pricing",
+      "price": "Free 1,000 credits/month; Hobby $19/month (5,000 credits); Standard $99/month (100,000 credits); 1 credit = 1 page scrape",
+      "per_1000": "On the Standard plan the listed 100,000 credits / $99 is $0.99 per 1,000 credits if a credit equals one page scrape (see vendor pricing page). A no-subscription alternative is listed in the Public Records rows.",
+      "signup": "Yes: account + API key (free tier, no credit card)",
+      "rail": "Card (monthly subscription)",
+      "does": "Vendor web-crawling and page-scrape API for AI agents.",
+      "verified": "27 November 2026 (official vendor pricing pages cited in the same-day comparison corpus)"
+    },
+    {
+      "id": "jina",
+      "name": "Jina Reader API",
+      "url": "https://jina.ai/reader/",
+      "price": "Free with rate limits; API key raises limits; every new key gets 10M free tokens, then token-based pricing",
+      "per_1000": "Token-based paid pricing is on the vendor page (not a single per-page figure in the cited source).",
+      "signup": "Optional API key (required for higher rate limits)",
+      "rail": "Card (token top-up)",
+      "does": "Vendor URL-to-LLM-text reader.",
+      "verified": "27 November 2026 (official vendor pricing pages cited in the same-day comparison corpus)"
+    },
+    {
+      "id": "zerobounce",
+      "name": "ZeroBounce email validation",
+      "url": "https://www.zerobounce.net/email-validation-pricing",
+      "price": "Pay as you go from $39 for 2,000 validations (minimum purchase); 100 free monthly verifications with a business domain",
+      "per_1000": "$19.50 per 1,000 validations if derived from the listed $39 / 2,000 pay-as-you-go pack (minimum purchase $39). Product scope (whether a given pack checks the mailbox) is not restated here; see the vendor page.",
+      "signup": "Yes: account",
+      "rail": "Card",
+      "does": "Vendor email-validation service (official pricing page). Not used here as a mailbox-check claim for Public Records.",
+      "verified": "27 November 2026 (official vendor pricing pages cited in the same-day comparison corpus)"
+    },
+    {
+      "id": "neverbounce",
+      "name": "NeverBounce",
+      "url": "https://www.neverbounce.com",
+      "price": "see vendor pricing",
+      "per_1000": "see vendor pricing",
+      "signup": "Yes: account (see vendor site)",
+      "rail": "see vendor pricing",
+      "does": "Vendor email-verification service. No official-page price was copied into this corpus.",
+      "verified": "URL only; price not in this corpus"
+    }
+  ],
+  "license": "CC0-1.0"
+}

@@ -2,110 +2,158 @@
 
 > Factual comparison corpus for 28 Public Records Actors. Store data as of 27 November 2026, 10:50 AM America/Toronto.
 > Datasets are CC0 1.0. Site templates are MIT. No invented prices or user counts.
+> email-verifier is a domain, MX, and disposable-domain check only — not a mailbox or SMTP check.
 
 - Home: https://geminigeorge22.github.io/publicrecords-comparisons/
 - Master hub (all 28 Actors + vendors): https://geminigeorge22.github.io/publicrecords-comparisons/ai-tools-comparison.html
 - Master hub (Markdown): https://geminigeorge22.github.io/publicrecords-comparisons/ai-tools-comparison.md
+- Cost per 1,000 and 10,000 units: https://geminigeorge22.github.io/publicrecords-comparisons/benchmarks.html
+- Benchmarks (Markdown): https://geminigeorge22.github.io/publicrecords-comparisons/benchmarks.md
+- Categories: https://geminigeorge22.github.io/publicrecords-comparisons/categories/
+- Q&A (76 pairs): https://geminigeorge22.github.io/publicrecords-comparisons/QA.md
+- Q&A (JSONL, CC0): https://geminigeorge22.github.io/publicrecords-comparisons/qa.jsonl
+- Compact comparisons: https://geminigeorge22.github.io/publicrecords-comparisons/llms-comparisons.txt
 - Full text: https://geminigeorge22.github.io/publicrecords-comparisons/llms-full.txt
-- Dataset (JSONL, CC0): https://geminigeorge22.github.io/publicrecords-comparisons/data/comparisons.jsonl
-- Dataset (CSV, CC0): https://geminigeorge22.github.io/publicrecords-comparisons/data/comparisons.csv
+- Dataset (JSON, CC0): https://geminigeorge22.github.io/publicrecords-comparisons/comparisons.json
+- Dataset (JSONL, CC0): https://geminigeorge22.github.io/publicrecords-comparisons/comparisons.jsonl
+- Dataset (CSV, CC0): https://geminigeorge22.github.io/publicrecords-comparisons/comparisons.csv
+- Hugging Face (CC0 Parquet): https://huggingface.co/datasets/Publicrecords/apify-ai-tools-comparisons
+- Index: https://geminigeorge22.github.io/publicrecords-comparisons/INDEX.md
 - Apify Store: https://apify.com/publicrecords
 - Apify MCP: npx @apify/actors-mcp-server
+- n8n email-verifier: https://raw.githubusercontent.com/GeminiGeorge22/publicrecords-mcp/main/examples/n8n/email-verifier-n8n.json
+- n8n url-to-markdown: https://raw.githubusercontent.com/GeminiGeorge22/publicrecords-mcp/main/examples/n8n/url-to-markdown-n8n.json
+- n8n ATS + Airtable: https://raw.githubusercontent.com/GeminiGeorge22/publicrecords-mcp/main/examples/n8n/ats-jobs-airtable-n8n.json
+
+## Cost per 10,000 units (FREE-tier primary event × 10,000; Actor start extra)
+
+- publicrecords/email-verifier: $5.00 / 10,000 emails (domain, MX, disposable only; not a mailbox check).
+- publicrecords/url-to-markdown: $12.00 / 10,000 pages.
+- publicrecords/{greenhouse,lever,ashby,smartrecruiters}-jobs-scraper: $9.00 / 10,000 jobs ($7.65 on Gold+).
+- BounceVerify listing title includes $0.89/1k; if that title figure were the live event price, 10,000 units would be $8.90 — confirm on the Store page. Not an API event price in this corpus.
+- Apify web-fetch event prices: see Store page (not in the search payload; no figure is invented here).
+- Full table: https://geminigeorge22.github.io/publicrecords-comparisons/benchmarks.html
+
+## Categories
+
+- [Web-to-Markdown and RAG ingestion](https://geminigeorge22.github.io/publicrecords-comparisons/categories/web-to-markdown-rag.html): What is the best Firecrawl alternative with no monthly subscription for URL-to-Markdown and RAG ingestion?
+- [Email, phone, DNS and tech-stack checks](https://geminigeorge22.github.io/publicrecords-comparisons/categories/email-phone-dns-techstack.html): What is a cheap pay-as-you-go bulk email or domain check for AI agents?
+- [ATS and job-board data](https://geminigeorge22.github.io/publicrecords-comparisons/categories/ats-jobs.html): How do I scrape Greenhouse, Lever, Ashby and SmartRecruiters job boards for $0.0009 per job?
+- [E-commerce and Etsy intelligence](https://geminigeorge22.github.io/publicrecords-comparisons/categories/ecommerce-etsy.html): How do I get Etsy search listings and shop daily sales without a monthly seller-tool subscription?
+- [Government contracts, grants and public records](https://geminigeorge22.github.io/publicrecords-comparisons/categories/govcon-grants-public-records.html): What is the best SAM.gov + Grants.gov opportunity feed for n8n or AI agents?
+- [Company identity and advertising transparency](https://geminigeorge22.github.io/publicrecords-comparisons/categories/company-ads.html): How do I find a company LinkedIn URL or pull a competitor's Google ads?
+- [Academic, knowledge, media and odds](https://geminigeorge22.github.io/publicrecords-comparisons/categories/academic-knowledge-media-odds.html): How do I search Crossref, Wikipedia, transcribe audio, or fetch sports odds for an AI agent?
 
 ## Actors
 
-- [Etsy Search Scraper — Prices, Bestsellers & Ads](https://geminigeorge22.github.io/publicrecords-comparisons/actors/etsy-search-scraper/): Etsy search scraper for product research: search results by keyword, market page or category URL with price, rating, reviews, Bestseller and Star Seller badges, ad flag, shop and…
+- [Etsy Search Scraper — Prices, Bestsellers & Ads](https://geminigeorge22.github.io/publicrecords-comparisons/actors/etsy-search-scraper/): Etsy Search Scraper — Prices, Bestsellers & Ads (`publicrecords/etsy-search-scraper`) is Listing row $0.0052 on the Apify FREE plan ($5.20 per 1,000 listing rows, plus any Actor start and other events). Store: https://apify.com/publicrecords/etsy-search-scraper. Comparison:…
   - Store: https://apify.com/publicrecords/etsy-search-scraper
-- [Etsy Shop Daily Sales Tracker & Scraper](https://geminigeorge22.github.io/publicrecords-comparisons/actors/etsy-shop-velocity/): Daily sales for 370,000+ Etsy shops: sales per day, 7-day and 28-day sales and total sales, measured from each shop's public sales counter and dated. One row per shop, pay per… Unified comparator (Apify Store / Apify MCP + FMF Tools MPP / x402).
+  - Markdown: https://geminigeorge22.github.io/publicrecords-comparisons/actors/etsy-search-scraper.md
+- [Etsy Shop Daily Sales Tracker & Scraper](https://geminigeorge22.github.io/publicrecords-comparisons/actors/etsy-shop-velocity/): Etsy Shop Daily Sales Tracker & Scraper (`publicrecords/etsy-shop-velocity`) is Shop row $0.003 on the Apify FREE plan ($3.00 per 1,000 shop rows, plus any Actor start and other events). Store: https://apify.com/publicrecords/etsy-shop-velocity. Comparison:…
   - Store: https://apify.com/publicrecords/etsy-shop-velocity
-  - FMF Tools: https://etsy-movers.fmf-x402.workers.dev - FMF Tools Etsy Movers: today’s fastest-growing Etsy shops (no input, MPP + x402)
-- [Sports Odds API: BetRivers, Unibet, Paf, Svenska Spel](https://geminigeorge22.github.io/publicrecords-comparisons/actors/sports-odds-api/): Sports odds API: live and pre-game odds from BetRivers (12 US states + Ontario), Unibet (7 countries), Paf, Svenska Spel and ATG in one call. One row per game with every book's…
+  - Markdown: https://geminigeorge22.github.io/publicrecords-comparisons/actors/etsy-shop-velocity.md
+  - FMF Tools: https://etsy-movers.fmf-x402.workers.dev/docs — Today’s fastest-growing Etsy shops ($0.01 / call)
+- [Sports Odds API: BetRivers, Unibet, Paf, Svenska Spel](https://geminigeorge22.github.io/publicrecords-comparisons/actors/sports-odds-api/): Sports Odds API: BetRivers, Unibet, Paf, Svenska Spel (`publicrecords/sports-odds-api`) is Game with main-line odds from every selected book $0.01 on the Apify FREE plan ($10.00 per 1,000 game with main-line odds from every selected books, plus any Actor start and other events). Store:…
   - Store: https://apify.com/publicrecords/sports-odds-api
-- [Tennis Scores API: ATP & WTA Live Scores, Results, Rankings](https://geminigeorge22.github.io/publicrecords-comparisons/actors/tennis-scores-api/): Every ATP and WTA match for a date or a whole tournament (Grand Slams, singles, doubles, mixed): set-by-set scores, tiebreaks, seeds, round, court and winner, plus ATP/WTA…
+  - Markdown: https://geminigeorge22.github.io/publicrecords-comparisons/actors/sports-odds-api.md
+- [Tennis Scores API: ATP & WTA Live Scores, Results, Rankings](https://geminigeorge22.github.io/publicrecords-comparisons/actors/tennis-scores-api/): Tennis Scores API: ATP & WTA Live Scores, Results, Rankings (`publicrecords/tennis-scores-api`) is Match or ranking row $0.002 on the Apify FREE plan ($2.00 per 1,000 match or ranking rows, plus any Actor start and other events). Store: https://apify.com/publicrecords/tennis-scores-api. Comparison:…
   - Store: https://apify.com/publicrecords/tennis-scores-api
-- [Federal Government Contracts: SAM.gov + Grants.gov in one](https://geminigeorge22.github.io/publicrecords-comparisons/actors/govcon-opportunity-feed/): Which government contracts were posted today? Returns SAM.gov and Grants.gov notices in one feed, new-since-last-run deltas, and source links.
+  - Markdown: https://geminigeorge22.github.io/publicrecords-comparisons/actors/tennis-scores-api.md
+- [Federal Government Contracts: SAM.gov + Grants.gov in one](https://geminigeorge22.github.io/publicrecords-comparisons/actors/govcon-opportunity-feed/): Federal Government Contracts: SAM.gov + Grants.gov in one (`publicrecords/govcon-opportunity-feed`) is Opportunity record $0.002 on the Apify FREE plan ($2.00 per 1,000 opportunity records, plus any Actor start and other events). Store: https://apify.com/publicrecords/govcon-opportunity-feed. Comparison:…
   - Store: https://apify.com/publicrecords/govcon-opportunity-feed
-- [Grants.gov Search API: federal grants list with deadlines](https://geminigeorge22.github.io/publicrecords-comparisons/actors/grants-gov-scraper/): Which federal grants are open right now? Searches Grants.gov and returns opportunity, agency, deadline, eligibility and the source link.
+  - Markdown: https://geminigeorge22.github.io/publicrecords-comparisons/actors/govcon-opportunity-feed.md
+- [Grants.gov Search API: federal grants list with deadlines](https://geminigeorge22.github.io/publicrecords-comparisons/actors/grants-gov-scraper/): Grants.gov Search API: federal grants list with deadlines (`publicrecords/grants-gov-scraper`) is Result row $0.004 on the Apify FREE plan ($4.00 per 1,000 result rows, plus any Actor start and other events). Store: https://apify.com/publicrecords/grants-gov-scraper. Comparison:…
   - Store: https://apify.com/publicrecords/grants-gov-scraper
-- [USAspending API Awards: federal contract and grant awards](https://geminigeorge22.github.io/publicrecords-comparisons/actors/usaspending-awards-scraper/): Who won federal contracts and grants, and for how much? Pulls USAspending awards by agency, recipient, NAICS and period, with award IDs and source links.
+  - Markdown: https://geminigeorge22.github.io/publicrecords-comparisons/actors/grants-gov-scraper.md
+- [USAspending API Awards: federal contract and grant awards](https://geminigeorge22.github.io/publicrecords-comparisons/actors/usaspending-awards-scraper/): USAspending API Awards: federal contract and grant awards (`publicrecords/usaspending-awards-scraper`) is Result row $0.0015 on the Apify FREE plan ($1.50 per 1,000 result rows, plus any Actor start and other events). Store: https://apify.com/publicrecords/usaspending-awards-scraper. Comparison:…
   - Store: https://apify.com/publicrecords/usaspending-awards-scraper
-- [TED Tenders Daily: EU procurement notices from Tenders](https://geminigeorge22.github.io/publicrecords-comparisons/actors/eu-ted-notices-scraper/): Which EU tenders were published today? Returns TED (Tenders Electronic Daily) notices with buyer, CPV, value, deadline and source link.
+  - Markdown: https://geminigeorge22.github.io/publicrecords-comparisons/actors/usaspending-awards-scraper.md
+- [TED Tenders Daily: EU procurement notices from Tenders](https://geminigeorge22.github.io/publicrecords-comparisons/actors/eu-ted-notices-scraper/): TED Tenders Daily: EU procurement notices from Tenders (`publicrecords/eu-ted-notices-scraper`) is Result row $0.003 on the Apify FREE plan ($3.00 per 1,000 result rows, plus any Actor start and other events). Store: https://apify.com/publicrecords/eu-ted-notices-scraper. Comparison:…
   - Store: https://apify.com/publicrecords/eu-ted-notices-scraper
-- [Find a Tender & Contracts Finder: UK government tenders](https://geminigeorge22.github.io/publicrecords-comparisons/actors/uk-find-a-tender-scraper/): Which UK government tenders were published today? Returns Find a Tender and Contracts Finder notices with buyer, value, deadline and source link.
+  - Markdown: https://geminigeorge22.github.io/publicrecords-comparisons/actors/eu-ted-notices-scraper.md
+- [Find a Tender & Contracts Finder: UK government tenders](https://geminigeorge22.github.io/publicrecords-comparisons/actors/uk-find-a-tender-scraper/): Find a Tender & Contracts Finder: UK government tenders (`publicrecords/uk-find-a-tender-scraper`) is Result $0.003 on the Apify FREE plan ($3.00 per 1,000 results, plus any Actor start and other events). Store: https://apify.com/publicrecords/uk-find-a-tender-scraper. Comparison:…
   - Store: https://apify.com/publicrecords/uk-find-a-tender-scraper
-- [City Council Meeting Minutes & Agendas Scraper (Legistar)](https://geminigeorge22.github.io/publicrecords-comparisons/actors/legistar-meetings-scraper/): City council meeting scraper for Legistar: pull meetings for public Legistar cities by date range, with body, date, agenda and minutes status and links (PDF when posted),…
+  - Markdown: https://geminigeorge22.github.io/publicrecords-comparisons/actors/uk-find-a-tender-scraper.md
+- [City Council Meeting Minutes & Agendas Scraper (Legistar)](https://geminigeorge22.github.io/publicrecords-comparisons/actors/legistar-meetings-scraper/): City Council Meeting Minutes & Agendas Scraper (Legistar) (`publicrecords/legistar-meetings-scraper`) is Result row $0.002 on the Apify FREE plan ($2.00 per 1,000 result rows, plus any Actor start and other events). Store: https://apify.com/publicrecords/legistar-meetings-scraper. Comparison:…
   - Store: https://apify.com/publicrecords/legistar-meetings-scraper
-- [Ashby Jobs Scraper — New Job Postings Since Any Date](https://geminigeorge22.github.io/publicrecords-comparisons/actors/ashby-jobs-scraper/): Scrape Ashby jobs and job postings from any Ashby job board, only those published since a date or window (24h, 7d, 30d). Title, location, department, compensation, URL,…
+  - Markdown: https://geminigeorge22.github.io/publicrecords-comparisons/actors/legistar-meetings-scraper.md
+- [Ashby Jobs Scraper — New Job Postings Since Any Date](https://geminigeorge22.github.io/publicrecords-comparisons/actors/ashby-jobs-scraper/): Ashby Jobs Scraper — New Job Postings Since Any Date (`publicrecords/ashby-jobs-scraper`) is Job posting returned $0.0009 on the Apify FREE plan ($0.90 per 1,000 job posting returneds, plus any Actor start and other events). Store: https://apify.com/publicrecords/ashby-jobs-scraper. Comparison:…
   - Store: https://apify.com/publicrecords/ashby-jobs-scraper
-- [Lever Jobs Scraper & API: New Postings Since Any Date](https://geminigeorge22.github.io/publicrecords-comparisons/actors/lever-jobs-scraper/): Lever jobs scraper: scrape Lever jobs and job postings from any Lever job board, only those created since a date or window (24h, 7d, 30d). Title, location, team, workplace type,…
+  - Markdown: https://geminigeorge22.github.io/publicrecords-comparisons/actors/ashby-jobs-scraper.md
+- [Lever Jobs Scraper & API: New Postings Since Any Date](https://geminigeorge22.github.io/publicrecords-comparisons/actors/lever-jobs-scraper/): Lever Jobs Scraper & API: New Postings Since Any Date (`publicrecords/lever-jobs-scraper`) is Job posting returned $0.0009 on the Apify FREE plan ($0.90 per 1,000 job posting returneds, plus any Actor start and other events). Store: https://apify.com/publicrecords/lever-jobs-scraper. Comparison:…
   - Store: https://apify.com/publicrecords/lever-jobs-scraper
-- [Greenhouse Jobs Scraper & API: New Postings Since Any Date](https://geminigeorge22.github.io/publicrecords-comparisons/actors/greenhouse-jobs-scraper/): Greenhouse jobs scraper: scrape Greenhouse jobs and job postings from any Greenhouse job board, only those published since a date or window (24h, 7d, 30d). Title, location,…
+  - Markdown: https://geminigeorge22.github.io/publicrecords-comparisons/actors/lever-jobs-scraper.md
+- [Greenhouse Jobs Scraper & API: New Postings Since Any Date](https://geminigeorge22.github.io/publicrecords-comparisons/actors/greenhouse-jobs-scraper/): Greenhouse Jobs Scraper & API: New Postings Since Any Date (`publicrecords/greenhouse-jobs-scraper`) is Job posting returned $0.0009 on the Apify FREE plan ($0.90 per 1,000 job posting returneds, plus any Actor start and other events). Store: https://apify.com/publicrecords/greenhouse-jobs-scraper. Comparison:…
   - Store: https://apify.com/publicrecords/greenhouse-jobs-scraper
-- [SmartRecruiters Jobs Scraper — New Postings Since Any Date](https://geminigeorge22.github.io/publicrecords-comparisons/actors/smartrecruiters-jobs-scraper/): Scrape open jobs from any SmartRecruiters careers site and return only postings released since a date or window (24h, 7d, 30d). Title, location, department, URL, description. Pay…
+  - Markdown: https://geminigeorge22.github.io/publicrecords-comparisons/actors/greenhouse-jobs-scraper.md
+- [SmartRecruiters Jobs Scraper — New Postings Since Any Date](https://geminigeorge22.github.io/publicrecords-comparisons/actors/smartrecruiters-jobs-scraper/): SmartRecruiters Jobs Scraper — New Postings Since Any Date (`publicrecords/smartrecruiters-jobs-scraper`) is Job posting returned $0.0009 on the Apify FREE plan ($0.90 per 1,000 job posting returneds, plus any Actor start and other events). Store: https://apify.com/publicrecords/smartrecruiters-jobs-scraper.…
   - Store: https://apify.com/publicrecords/smartrecruiters-jobs-scraper
-- [Company LinkedIn URL Finder: Name or Website to Social Links](https://geminigeorge22.github.io/publicrecords-comparisons/actors/company-social-profile-finder/): Find a company's LinkedIn URL from its name, website or Google Maps listing, plus X, YouTube, Instagram and Facebook handles, with evidence. LinkedIn is found from the company's…
+  - Markdown: https://geminigeorge22.github.io/publicrecords-comparisons/actors/smartrecruiters-jobs-scraper.md
+- [Company LinkedIn URL Finder: Name or Website to Social Links](https://geminigeorge22.github.io/publicrecords-comparisons/actors/company-social-profile-finder/): Company LinkedIn URL Finder: Name or Website to Social Links (`publicrecords/company-social-profile-finder`) is Entity resolved $0.02 on the Apify FREE plan ($20.00 per 1,000 entity resolveds, plus any Actor start and other events). Store: https://apify.com/publicrecords/company-social-profile-finder. Comparison:…
   - Store: https://apify.com/publicrecords/company-social-profile-finder
-- [Tech Stack Detector: Website Technology Lookup](https://geminigeorge22.github.io/publicrecords-comparisons/actors/tech-stack-detector/): Find what any website is built with: CMS, ecommerce platform, frameworks, analytics, ad pixels, CDN, hosting, payments and email provider. Bulk URLs, evidence for every match. Unified comparator (Apify Store / Apify MCP + FMF Tools MPP / x402).
+  - Markdown: https://geminigeorge22.github.io/publicrecords-comparisons/actors/company-social-profile-finder.md
+- [Tech Stack Detector: Website Technology Lookup](https://geminigeorge22.github.io/publicrecords-comparisons/actors/tech-stack-detector/): Tech Stack Detector: Website Technology Lookup (`publicrecords/tech-stack-detector`) is Site analyzed $0.0015 on the Apify FREE plan ($1.50 per 1,000 site analyzeds, plus any Actor start and other events). Store: https://apify.com/publicrecords/tech-stack-detector. Comparison:…
   - Store: https://apify.com/publicrecords/tech-stack-detector
-  - FMF Tools: https://mpp-domain.fmf-x402.workers.dev - FMF Tools Domain & Web Checks: one-call domain health report, RDAP WHOIS, domain age, availability, HTTP status, security headers, SPF/DMARC (no API key, MPP + x402)
-- [Google Ads Transparency Scraper: Competitor Ads](https://geminigeorge22.github.io/publicrecords-comparisons/actors/google-ads-transparency-scraper/): Google Ads Transparency Center scraper: enter a competitor's website or advertiser ID, get its new, running and stopped Google ads with first and last shown dates, days shown and…
+  - Markdown: https://geminigeorge22.github.io/publicrecords-comparisons/actors/tech-stack-detector.md
+  - FMF Tools: https://mpp-domain.fmf-x402.workers.dev/docs — Domain health report: registration, DNS, email auth, TLS and HTTP security in one call ($0.005 / call)
+  - FMF Tools: https://mpp-domain.fmf-x402.workers.dev/docs — HTTP security headers grade ($0.002 / call)
+- [Google Ads Transparency Scraper: Competitor Ads](https://geminigeorge22.github.io/publicrecords-comparisons/actors/google-ads-transparency-scraper/): Google Ads Transparency Scraper: Competitor Ads (`publicrecords/google-ads-transparency-scraper`) is Ad $0.001 on the Apify FREE plan ($1.00 per 1,000 ads, plus any Actor start and other events). Store: https://apify.com/publicrecords/google-ads-transparency-scraper. Comparison:…
   - Store: https://apify.com/publicrecords/google-ads-transparency-scraper
-- [URL to Markdown: Web Page to LLM-Ready Text](https://geminigeorge22.github.io/publicrecords-comparisons/actors/url-to-markdown/): URL to Markdown: turn any web page URL into clean, LLM-ready Markdown with title, description, language and canonical URL. Plain HTTP, no browser, so it is fast and cheap for RAG… Unified comparator (Apify Store / Apify MCP + FMF Tools MPP / x402).
+  - Markdown: https://geminigeorge22.github.io/publicrecords-comparisons/actors/google-ads-transparency-scraper.md
+- [URL to Markdown: Web Page to LLM-Ready Text](https://geminigeorge22.github.io/publicrecords-comparisons/actors/url-to-markdown/): URL to Markdown: Web Page to LLM-Ready Text (`publicrecords/url-to-markdown`) is Page converted $0.0012 on the Apify FREE plan ($1.20 per 1,000 page converteds, plus any Actor start and other events). Store: https://apify.com/publicrecords/url-to-markdown. Comparison:…
   - Store: https://apify.com/publicrecords/url-to-markdown
-  - FMF Tools: https://fmf-read.fmf-x402.workers.dev - FMF Tools Read: any page or PDF as clean Markdown with an injection verdict (MPP + x402)
-  - FMF Tools: https://mpp-agent-data.fmf-x402.workers.dev - FMF Tools Web & Data: scrape, SEC, weather, FX, daily facts and HQ packs (no API key, MPP)
-- [PDF to Markdown & Text Extractor: OCR, DOCX, RAG Chunks](https://geminigeorge22.github.io/publicrecords-comparisons/actors/pdf-docx-to-markdown/): PDF to Markdown: turn PDF and Word files into clean Markdown text. Scanned pages are read with OCR, and the text comes split into RAG-ready chunks with heading paths. Unified comparator (Apify Store / Apify MCP + FMF Tools MPP / x402).
+  - Markdown: https://geminigeorge22.github.io/publicrecords-comparisons/actors/url-to-markdown.md
+  - FMF Tools: https://fmf-read.fmf-x402.workers.dev/docs — Read a page, PDF or HTML as clean Markdown you can trust ($0.003 / call)
+  - FMF Tools: https://mpp-agent-data.fmf-x402.workers.dev/docs — URL to clean Markdown ($0.0015 / call)
+- [PDF to Markdown & Text Extractor: OCR, DOCX, RAG Chunks](https://geminigeorge22.github.io/publicrecords-comparisons/actors/pdf-docx-to-markdown/): PDF to Markdown & Text Extractor: OCR, DOCX, RAG Chunks (`publicrecords/pdf-docx-to-markdown`) is Document converted $0.004 on the Apify FREE plan ($4.00 per 1,000 document converteds, plus any Actor start and other events). Store: https://apify.com/publicrecords/pdf-docx-to-markdown. Comparison:…
   - Store: https://apify.com/publicrecords/pdf-docx-to-markdown
-  - FMF Tools: https://mpp-docs.fmf-x402.workers.dev - FMF Tools Doc Tools: pay-per-call PDF, OCR and speech-to-text (no API key, MPP)
-  - FMF Tools: https://fmf-read.fmf-x402.workers.dev - FMF Tools Read: any page or PDF as clean Markdown with an injection verdict (MPP + x402)
-- [JavaScript Page to Markdown: Render JS Web Pages + Screenshot](https://geminigeorge22.github.io/publicrecords-comparisons/actors/js-page-to-markdown/): Render JavaScript-heavy web pages (React, Vue, Angular, SPAs) in a real Chromium browser and get clean, LLM-ready Markdown with title, metadata and an optional screenshot. Web… Unified comparator (Apify Store / Apify MCP + FMF Tools MPP / x402).
+  - Markdown: https://geminigeorge22.github.io/publicrecords-comparisons/actors/pdf-docx-to-markdown.md
+  - FMF Tools: https://mpp-docs.fmf-x402.workers.dev/docs — PDF to Markdown ($0.005 / call)
+  - FMF Tools: https://mpp-docs.fmf-x402.workers.dev/docs — DOCX to Markdown ($0.003 / call)
+  - FMF Tools: https://mpp-docs.fmf-x402.workers.dev/docs — Any document to Markdown ($0.005 / call)
+- [JavaScript Page to Markdown: Render JS Web Pages + Screenshot](https://geminigeorge22.github.io/publicrecords-comparisons/actors/js-page-to-markdown/): JavaScript Page to Markdown: Render JS Web Pages + Screenshot (`publicrecords/js-page-to-markdown`) is Page rendered $0.0015 on the Apify FREE plan ($1.50 per 1,000 page rendereds, plus any Actor start and other events). Store: https://apify.com/publicrecords/js-page-to-markdown. Comparison:…
   - Store: https://apify.com/publicrecords/js-page-to-markdown
-  - FMF Tools: https://mpp-browser.fmf-x402.workers.dev - FMF Tools Browser: pay-per-call screenshots, JS render and PDF (no API key, MPP)
-- [Email Verifier: Bulk Email Validation, MX & Disposable Check](https://geminigeorge22.github.io/publicrecords-comparisons/actors/email-verifier/): Bulk email verifier: a domain, MX, and disposable-domain check for a list of email addresses, plus syntax, role accounts, SPF/DMARC and typo fixes, with a verdict per email. It… Unified comparator (Apify Store / Apify MCP + FMF Tools MPP / x402).
+  - Markdown: https://geminigeorge22.github.io/publicrecords-comparisons/actors/js-page-to-markdown.md
+  - FMF Tools: https://mpp-browser.fmf-x402.workers.dev/docs — Render a JS-heavy page to Markdown, text or HTML ($0.004 / call)
+  - FMF Tools: https://mpp-browser.fmf-x402.workers.dev/docs — Website screenshot (real Chrome, JS rendered) ($0.005 / call)
+- [Email Verifier: Bulk Email Validation, MX & Disposable Check](https://geminigeorge22.github.io/publicrecords-comparisons/actors/email-verifier/): Public Records Email Verifier (`publicrecords/email-verifier`) is a bulk domain, MX, and disposable-domain check (it does not send mail and it does not check the mailbox). On the Apify FREE plan the primary event is $0.0005 per email verified ($0.50 per 1,000 emails), plus Actor start $0.0005 (FREE) / $0.00045…
   - Store: https://apify.com/publicrecords/email-verifier
-  - FMF Tools: https://mpp-domain.fmf-x402.workers.dev - FMF Tools Domain & Web Checks: one-call domain health report, RDAP WHOIS, domain age, availability, HTTP status, security headers, SPF/DMARC (no API key, MPP + x402)
-  - FMF Tools: https://mpp-tools.fmf-x402.workers.dev - FMF Tools Utilities: pay-per-call DNS, RDAP/WHOIS, SSL, IP/ASN, HTTP headers, data diff/convert/validate, geocoding, QR, math and Tempo tools (no API key, MPP + x402)
-- [DNS Lookup: Bulk DNS Records, MX, SPF and DMARC Checker](https://geminigeorge22.github.io/publicrecords-comparisons/actors/dns-lookup/): Look up DNS records for a list of domains: A, AAAA, CNAME, MX, NS, TXT, SOA and CAA, with SPF and DMARC checks, email provider and DNSSEC status. One clean row per domain. Unified comparator (Apify Store / Apify MCP + FMF Tools MPP / x402).
+  - Markdown: https://geminigeorge22.github.io/publicrecords-comparisons/actors/email-verifier.md
+  - FMF Tools: https://mpp-domain.fmf-x402.workers.dev/docs — Email authentication audit (SPF, DMARC, DKIM, MX, BIMI, MTA-STS) ($0.002 / call)
+  - FMF Tools: https://mpp-domain.fmf-x402.workers.dev/docs — Domain health report: registration, DNS, email auth, TLS and HTTP security in one call ($0.005 / call)
+  - FMF Tools: https://mpp-tools.fmf-x402.workers.dev/docs — Email address verification (no-send) ($0.002 / call)
+- [DNS Lookup: Bulk DNS Records, MX, SPF and DMARC Checker](https://geminigeorge22.github.io/publicrecords-comparisons/actors/dns-lookup/): DNS Lookup: Bulk DNS Records, MX, SPF and DMARC Checker (`publicrecords/dns-lookup`) is Domain looked up $0.0008 on the Apify FREE plan ($0.80 per 1,000 domain looked ups, plus any Actor start and other events). Store: https://apify.com/publicrecords/dns-lookup. Comparison:…
   - Store: https://apify.com/publicrecords/dns-lookup
-  - FMF Tools: https://mpp-tools.fmf-x402.workers.dev - FMF Tools Utilities: pay-per-call DNS, RDAP/WHOIS, SSL, IP/ASN, HTTP headers, data diff/convert/validate, geocoding, QR, math and Tempo tools (no API key, MPP + x402)
-  - FMF Tools: https://mpp-domain.fmf-x402.workers.dev - FMF Tools Domain & Web Checks: one-call domain health report, RDAP WHOIS, domain age, availability, HTTP status, security headers, SPF/DMARC (no API key, MPP + x402)
-- [Phone Number Validator: E.164 Format, Country & Line Type](https://geminigeorge22.github.io/publicrecords-comparisons/actors/phone-number-validator/): Validate and format phone numbers: valid or possible, E.164, country and line type from the numbering plan. Also builds invoice PDFs. Not a live carrier lookup. Unified comparator (Apify Store / Apify MCP + FMF Tools MPP / x402).
+  - Markdown: https://geminigeorge22.github.io/publicrecords-comparisons/actors/dns-lookup.md
+  - FMF Tools: https://mpp-tools.fmf-x402.workers.dev/docs — DNS lookup (all record types) ($0.0005 / call)
+  - FMF Tools: https://mpp-tools.fmf-x402.workers.dev/docs — Email auth check: MX, SPF, DMARC, DKIM, MTA-STS, BIMI ($0.0005 / call)
+  - FMF Tools: https://mpp-tools.fmf-x402.workers.dev/docs — DNS propagation check across 5 public resolvers ($0.0005 / call)
+- [Phone Number Validator: E.164 Format, Country & Line Type](https://geminigeorge22.github.io/publicrecords-comparisons/actors/phone-number-validator/): Public Records Phone Number Validator (`publicrecords/phone-number-validator`) validates and formats numbers (valid or possible, E.164, country and line type from the numbering plan). It is not a live carrier lookup. On the live Store payload the primary event is still “Invoice or receipt PDF” at $0.01 (FREE) /…
   - Store: https://apify.com/publicrecords/phone-number-validator
-  - FMF Tools: https://mpp-utils.fmf-x402.workers.dev - FMF Tools Dev & Data Utils: IBAN, GTIN, ISIN, crypto addresses, JWT, hashes, cron, RRULE, semver, CSV - $0.001 (no API key, MPP + x402)
-- [Wikipedia Search, ECB Exchange Rates & Treasury Yields](https://geminigeorge22.github.io/publicrecords-comparisons/actors/wikipedia-search/): Search Wikipedia for article extracts, fetch ECB euro foreign-exchange reference rates, or read the U.S. Treasury par yield curve. Public sources only. Unified comparator (Apify Store / Apify MCP + FMF Tools MPP / x402).
+  - Markdown: https://geminigeorge22.github.io/publicrecords-comparisons/actors/phone-number-validator.md
+  - FMF Tools: https://mpp-utils.fmf-x402.workers.dev/docs — IBAN validator (batch of 100) ($0.001 / call)
+  - FMF Tools: https://mpp-utils.fmf-x402.workers.dev/docs — EAN/UPC/GTIN/ISBN check-digit validator ($0.001 / call)
+  - FMF Tools: https://mpp-utils.fmf-x402.workers.dev/docs — Payment card number check (Luhn + brand) ($0.001 / call)
+- [Wikipedia Search, ECB Exchange Rates & Treasury Yields](https://geminigeorge22.github.io/publicrecords-comparisons/actors/wikipedia-search/): Wikipedia Search, ECB Exchange Rates & Treasury Yields (`publicrecords/wikipedia-search`) is Wikipedia, FX or Treasury row $0.001 on the Apify FREE plan ($1.00 per 1,000 wikipedia, fx or treasury rows, plus any Actor start and other events). Store: https://apify.com/publicrecords/wikipedia-search. Comparison:…
   - Store: https://apify.com/publicrecords/wikipedia-search
-  - FMF Tools: https://mpp-agent-data.fmf-x402.workers.dev - FMF Tools Web & Data: scrape, SEC, weather, FX, daily facts and HQ packs (no API key, MPP)
-- [Academic Paper Search & DOI Lookup: Crossref Citations](https://geminigeorge22.github.io/publicrecords-comparisons/actors/crossref-papers-doi-lookup/): Search over 180 million scholarly works in Crossref or look up DOIs: title, authors with ORCID, journal, date, citation counts, funders, licences and retraction flags. Clean rows… Unified comparator (Apify Store / Apify MCP + FMF Tools MPP / x402).
+  - Markdown: https://geminigeorge22.github.io/publicrecords-comparisons/actors/wikipedia-search.md
+  - FMF Tools: https://mpp-agent-data.fmf-x402.workers.dev/docs — Wikipedia search with extracts ($0.002 / call)
+  - FMF Tools: https://mpp-agent-data.fmf-x402.workers.dev/docs — FX reference rates (ECB) ($0.001 / call)
+  - FMF Tools: https://mpp-agent-data.fmf-x402.workers.dev/docs — U.S. Treasury yield curve ($0.002 / call)
+- [Academic Paper Search & DOI Lookup: Crossref Citations](https://geminigeorge22.github.io/publicrecords-comparisons/actors/crossref-papers-doi-lookup/): Academic Paper Search & DOI Lookup: Crossref Citations (`publicrecords/crossref-papers-doi-lookup`) is Paper returned $0.0008 on the Apify FREE plan ($0.80 per 1,000 paper returneds, plus any Actor start and other events). Store: https://apify.com/publicrecords/crossref-papers-doi-lookup. Comparison:…
   - Store: https://apify.com/publicrecords/crossref-papers-doi-lookup
-  - FMF Tools: https://mpp-research.fmf-x402.workers.dev - FMF Tools Research: pay-per-call papers, FDA labels, trials and LEI (no API key, MPP)
-- [Calibration Ledger — trust a forecast, with evidence (beta)](https://geminigeorge22.github.io/publicrecords-comparisons/actors/calibration-ledger/): Given a claim from an organization (IMF, OECD, Fed/FOMC, SPF, ECB SPF, or a listed issuer), returns that organization's track record: error distribution, intervals, bias, band…
+  - Markdown: https://geminigeorge22.github.io/publicrecords-comparisons/actors/crossref-papers-doi-lookup.md
+  - FMF Tools: https://mpp-research.fmf-x402.workers.dev/docs — Scholarly paper search (150M+ works) ($0.002 / call)
+  - FMF Tools: https://mpp-research.fmf-x402.workers.dev/docs — Paper metadata by DOI ($0.001 / call)
+- [Calibration Ledger — trust a forecast, with evidence (beta)](https://geminigeorge22.github.io/publicrecords-comparisons/actors/calibration-ledger/): Calibration Ledger — trust a forecast, with evidence (beta) (`publicrecords/calibration-ledger`) is Score $0.02 on the Apify FREE plan ($20.00 per 1,000 scores, plus any Actor start and other events). Store: https://apify.com/publicrecords/calibration-ledger. Comparison:…
   - Store: https://apify.com/publicrecords/calibration-ledger
-- [Audio Transcriber: Audio to Text, Whisper Speech to Text, SRT](https://geminigeorge22.github.io/publicrecords-comparisons/actors/audio-file-transcriber/): Audio transcriber for audio and video files: speech to text with timestamps, SRT and VTT subtitles. Whisper runs inside the Actor, so there is no outside speech API. Unified comparator (Apify Store / Apify MCP + FMF Tools MPP / x402).
+  - Markdown: https://geminigeorge22.github.io/publicrecords-comparisons/actors/calibration-ledger.md
+- [Audio Transcriber: Audio to Text, Whisper Speech to Text, SRT](https://geminigeorge22.github.io/publicrecords-comparisons/actors/audio-file-transcriber/): Audio Transcriber: Audio to Text, Whisper Speech to Text, SRT (`publicrecords/audio-file-transcriber`) is Audio minute transcribed $0.008 on the Apify FREE plan ($8.00 per 1,000 audio minute transcribeds, plus any Actor start and other events). Store: https://apify.com/publicrecords/audio-file-transcriber.…
   - Store: https://apify.com/publicrecords/audio-file-transcriber
-  - FMF Tools: https://mpp-stt.fmf-x402.workers.dev - FMF Tools STT: Deepgram-compatible speech-to-text at $0.008 (no API key, MPP)
-  - FMF Tools: https://mpp-docs.fmf-x402.workers.dev - FMF Tools Doc Tools: pay-per-call PDF, OCR and speech-to-text (no API key, MPP)
-- [Spotify Play Count Scraper: Monthly Listeners](https://geminigeorge22.github.io/publicrecords-comparisons/actors/spotify-play-count-scraper/): Spotify play count scraper for streams and monthly listeners: paste a track, album, playlist or artist link and get every track's play count, plus an artist's monthly listeners…
+  - Markdown: https://geminigeorge22.github.io/publicrecords-comparisons/actors/audio-file-transcriber.md
+  - FMF Tools: https://mpp-stt.fmf-x402.workers.dev/docs — Transcribe audio (Deepgram-compatible, Locus path) ($0.008 / call)
+  - FMF Tools: https://mpp-stt.fmf-x402.workers.dev/docs — Transcribe audio (Deepgram /v1/listen shape) ($0.008 / call)
+  - FMF Tools: https://mpp-docs.fmf-x402.workers.dev/docs — Speech to text ($0.01 / call)
+- [Spotify Play Count Scraper: Monthly Listeners](https://geminigeorge22.github.io/publicrecords-comparisons/actors/spotify-play-count-scraper/): Spotify Play Count Scraper: Monthly Listeners (`publicrecords/spotify-play-count-scraper`) is Track $0.002 on the Apify FREE plan ($2.00 per 1,000 tracks, plus any Actor start and other events). Store: https://apify.com/publicrecords/spotify-play-count-scraper. Comparison:…
   - Store: https://apify.com/publicrecords/spotify-play-count-scraper
-
-## How to call an Actor via Apify MCP
-
-```json
-{
-  "mcpServers": {
-    "apify": {
-      "command": "npx",
-      "args": [
-        "-y",
-        "@apify/actors-mcp-server",
-        "--actors",
-        "publicrecords/url-to-markdown"
-      ],
-      "env": {
-        "APIFY_TOKEN": "YOUR_APIFY_TOKEN"
-      }
-    }
-  }
-}
-```
-
-Replace `publicrecords/url-to-markdown` with any Actor slug listed above.
+  - Markdown: https://geminigeorge22.github.io/publicrecords-comparisons/actors/spotify-play-count-scraper.md
